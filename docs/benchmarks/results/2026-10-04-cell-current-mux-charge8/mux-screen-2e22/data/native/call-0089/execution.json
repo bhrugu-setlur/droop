@@ -1,0 +1,17 @@
+{
+  "event": 13,
+  "slew": 0,
+  "load": 5,
+  "kind": "calibration_final_control",
+  "level": 2,
+  "name": "native/call-0089",
+  "deck_sha256": "94efd7089b0b20c3687521cfefae263361562ffd536d3f6808326a027e87881a",
+  "source_deck_sha256": "ba26499a7b78577d2f16a68986cf84ff98f1e32266499251017bc28894859dac",
+  "charge_override_c": 2e-22,
+  "breakpoint_guard_override_s": 8e-14,
+  "exit_code": null,
+  "seconds": 0,
+  "resource_failure": "pilot stopped before launch",
+  "deck.cir_sha256": "94efd7089b0b20c3687521cfefae263361562ffd536d3f6808326a027e87881a",
+  "deck.cir_bytes": 3341
+}

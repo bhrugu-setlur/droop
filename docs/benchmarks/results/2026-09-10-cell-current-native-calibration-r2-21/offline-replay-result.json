@@ -1,0 +1,236 @@
+{
+  "all_per_level_controls_passed": true,
+  "checks": [
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration",
+        "level": 0,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 1.5369048564145233e-14, initial_endpoint_a: 1.1345301801307689e-11, final_endpoint_a: 1.5938426500872123e-9, signed_excess_energy_j: 1.534593385763804e-14, activity_charge_c: 8.525577599813801e-15, maximum_absolute_excess_current_a: 7.224022864445996e-5, peak_current_a: 7.224182248711005e-5, peak_time_s: 8.333333333333408e-12, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration",
+        "level": 1,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 1.5368705423394542e-14, initial_endpoint_a: 1.1345338287563396e-11, final_endpoint_a: 1.593844858115232e-9, signed_excess_energy_j: 1.5345590684566344e-14, activity_charge_c: 8.525386948302176e-15, maximum_absolute_excess_current_a: 7.224023148889703e-5, peak_current_a: 7.224182533375514e-5, peak_time_s: 8.333333333333408e-12, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration",
+        "level": 2,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 1.5368618546761893e-14, initial_endpoint_a: 1.1345333788055671e-11, final_endpoint_a: 1.5938454131715615e-9, signed_excess_energy_j: 1.5345503800005674e-14, activity_charge_c: 8.525338679156704e-15, maximum_absolute_excess_current_a: 7.224023186628678e-5, peak_current_a: 7.224182571169994e-5, peak_time_s: 8.333333333331754e-12, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 3.267450055951229e-19, initial_endpoint_a: 1.1345301801307689e-11, final_endpoint_a: 1.1345301801307689e-11, signed_excess_energy_j: 3.1371746142146055e-25, activity_charge_c: 2.924794070780566e-25, maximum_absolute_excess_current_a: 1.5858676005287722e-16, peak_current_a: 1.1345369108348085e-11, peak_time_s: 1.4096588827109718e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 3.2674545913718764e-19, initial_endpoint_a: 1.1345338287563396e-11, final_endpoint_a: 1.1345338287563396e-11, signed_excess_energy_j: -2.835446382066174e-25, activity_charge_c: 2.753908009589942e-25, maximum_absolute_excess_current_a: 1.8266432128048425e-16, peak_current_a: 1.134539720327864e-11, peak_time_s: 3.1266999480876212e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 3.2674569982014405e-19, initial_endpoint_a: 1.134533378805567e-11, final_endpoint_a: 1.134533378805567e-11, signed_excess_energy_j: 8.672414072491201e-26, activity_charge_c: 2.844010645230778e-25, maximum_absolute_excess_current_a: 1.8095942437189218e-16, peak_current_a: 1.1345421730178972e-11, peak_time_s: -2.3629574382122047e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 2.7489431841000374e-17, initial_endpoint_a: 4.006665233146885e-10, final_endpoint_a: 4.006665233146885e-10, signed_excess_energy_j: 1.595023596953734e-17, activity_charge_c: 8.866581312480311e-18, maximum_absolute_excess_current_a: 3.91420307261753e-9, peak_current_a: 4.3148695959322185e-9, peak_time_s: -8e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 2.748966816139577e-17, initial_endpoint_a: 4.0066706602377257e-10, final_endpoint_a: 4.0066706602377257e-10, signed_excess_energy_j: 1.5950456659911118e-17, activity_charge_c: 8.86670392684575e-18, maximum_absolute_excess_current_a: 3.914354442318098e-9, peak_current_a: 4.31502150834187e-9, peak_time_s: -8e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    },
+    {
+      "key": {
+        "event": 16,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "load_index": 0,
+        "phase": "calibration",
+        "slew_index": 0
+      },
+      "measurement": "Ok(Measurements { window: Window { start_s: -8e-9, end_s: 8e-9 }, total_signed_energy_j: 2.7489925198197856e-17, initial_endpoint_a: 4.0066757038192935e-10, final_endpoint_a: 4.0066757038192935e-10, signed_excess_energy_j: 1.595069917119829e-17, activity_charge_c: 8.866838670971088e-18, maximum_absolute_excess_current_a: 3.914526009330035e-9, peak_current_a: 4.315193579711964e-9, peak_time_s: -8e-9, activity_timing: Unavailable })",
+      "reference_validation": "Ok(())"
+    }
+  ],
+  "method": "Unchanged offline production replay of attempt 21 failed condition. No native invocation or altered acceptance limits.",
+  "raw_pair_errors": [
+    [
+      1.7418629905558095e-6,
+      3.001499203475492e-19
+    ],
+    [
+      3.006479510574037e-6,
+      1.492881181907323e-19
+    ]
+  ],
+  "reconstructions": [
+    {
+      "corners": [
+        -8.333333333333408e-12,
+        8.333333333333408e-12
+      ],
+      "raw_adaptive_resampling": {
+        "error": [
+          9.90731248016792e-7,
+          9.834857173452113e-19
+        ],
+        "points": 4160
+      },
+      "reconstruction": {
+        "report": {
+          "absolute_residual_charge_c": 1.2118657739319258e-22,
+          "jumps": [
+            {
+              "left_a": 1.1373386171272234e-11,
+              "right_a": 0.000015631862480796465,
+              "time_s": -8.333333333333408e-12
+            },
+            {
+              "left_a": 0.00007224182248711005,
+              "right_a": 0.00006111102309748622,
+              "time_s": 8.333333333333408e-12
+            }
+          ],
+          "maximum_residual_current_a": 0.000015631851124148807,
+          "raw_excursions": [],
+          "signed_residual_charge_c": 7.698296674369911e-23
+        }
+      }
+    },
+    {
+      "corners": [
+        -8.333333333333408e-12,
+        8.333333333333408e-12
+      ],
+      "raw_adaptive_resampling": {
+        "error": [
+          9.907429348844182e-7,
+          9.869304258893266e-19
+        ],
+        "points": 4160
+      },
+      "reconstruction": {
+        "report": {
+          "absolute_residual_charge_c": 1.8005777418440716e-22,
+          "jumps": [
+            {
+              "left_a": 1.1373468155461226e-11,
+              "right_a": 0.000015631862729781596,
+              "time_s": -8.333333333333408e-12
+            },
+            {
+              "left_a": 0.00007224182533375514,
+              "right_a": 0.00006111102980234842,
+              "time_s": 8.333333333333408e-12
+            },
+            {
+              "left_a": 0.00003309315104793876,
+              "right_a": 0.00003173283417710171,
+              "time_s": 1.2380463113463628e-10
+            }
+          ],
+          "maximum_residual_current_a": 0.000015631851373051953,
+          "raw_excursions": [],
+          "signed_residual_charge_c": 2.1664338734234466e-23
+        }
+      }
+    },
+    {
+      "corners": [
+        -8.333333333335062e-12,
+        8.333333333331754e-12
+      ],
+      "raw_adaptive_resampling": {
+        "error": [
+          9.428873470388397e-7,
+          9.809044326258137e-19
+        ],
+        "points": 4160
+      },
+      "reconstruction": {
+        "report": {
+          "absolute_residual_charge_c": 1.5569652792612424e-22,
+          "jumps": [
+            {
+              "left_a": 1.1375997962640997e-11,
+              "right_a": 0.000015631812699112644,
+              "time_s": -8.333333333335062e-12
+            },
+            {
+              "left_a": 0.00007224182571169994,
+              "right_a": 0.0000611109567630447,
+              "time_s": 8.333333333331754e-12
+            },
+            {
+              "left_a": 0.0000330941476558671,
+              "right_a": 0.00003172776516736946,
+              "time_s": 1.2380595887247094e-10
+            }
+          ],
+          "maximum_residual_current_a": 0.000015631801339853587,
+          "raw_excursions": [],
+          "signed_residual_charge_c": 5.0577329422205745e-23
+        }
+      }
+    }
+  ],
+  "refinement_failure": "case error: smooth current difference exceeds its inclusive budget"
+}

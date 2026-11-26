@@ -1,0 +1,7 @@
+doAnalyses: TRAN:  Timestep too small; time = 9.37083e-09, timestep = 3.125e-25: trouble with node "v_in_b#branch"
+
+
+run simulation(s) aborted
+Error: incomplete or empty netlist
+       or no ".plot", ".print", or ".fourier" lines in batch mode;
+no simulations run!

@@ -1,0 +1,119 @@
+{
+  "scope": "calibration diagnostic and saved-trace screen; not official calibration or held-out acceptance",
+  "candidate_profile_sha256": "ac65277c420207e6bf7f10c1eee9113c453acf77d0b021402a6ecba1d9b02026",
+  "implementation_commit": "7c771875d20d1607e80a3ad310521ab16ab9efa0",
+  "mux_conditions_validated": 83,
+  "mux_native_calls": 747,
+  "unchanged_other_cell_conditions_validated": 520,
+  "exact_profile_replay_conditions": 603,
+  "exact_profile_replay_validated": 603,
+  "new_timing_policy": true,
+  "other_cell_raw_metrics_match_prior_profile": true,
+  "other_cell_timing_reports_changed": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      34,
+      2,
+      0
+    ],
+    [
+      47,
+      3,
+      0
+    ],
+    [
+      47,
+      3,
+      3
+    ],
+    [
+      50,
+      0,
+      3
+    ],
+    [
+      50,
+      0,
+      4
+    ],
+    [
+      50,
+      4,
+      2
+    ],
+    [
+      62,
+      1,
+      1
+    ],
+    [
+      70,
+      2,
+      2
+    ],
+    [
+      71,
+      2,
+      6
+    ],
+    [
+      71,
+      3,
+      3
+    ],
+    [
+      74,
+      3,
+      3
+    ],
+    [
+      77,
+      3,
+      3
+    ],
+    [
+      78,
+      3,
+      3
+    ],
+    [
+      78,
+      4,
+      0
+    ]
+  ],
+  "comparison_rules_changed": true,
+  "pass_limits_changed": false,
+  "held_out_references_generated": false,
+  "rejected_2e22_candidate": {
+    "pilot_validated": 2,
+    "wider_screen_conditions_completed": 9,
+    "wider_screen_validated": 8,
+    "failure": [
+      13,
+      0,
+      0
+    ],
+    "native_calls_before_intentional_stop": 84
+  },
+  "rejected_charge_only_8e22_candidate": {
+    "conditions_completed": 45,
+    "validated": 44,
+    "failure": [
+      27,
+      2,
+      4
+    ],
+    "native_simulations_started_before_stop": 410
+  },
+  "limitations": [
+    "83 of 1176 multiplexer grid conditions sampled",
+    "Full 4116-condition calibration still required; this screen is not a full-grid pass",
+    "Separate runtime changes are outside this checked source",
+    "Official clean build and measurement admission still required"
+  ]
+}

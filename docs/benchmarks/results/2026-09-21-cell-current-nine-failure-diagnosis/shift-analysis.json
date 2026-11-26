@@ -1,0 +1,335 @@
+[
+  {
+    "case": [
+      52,
+      0,
+      0
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 2.099916029728209,
+    "peak_time_ps": -8.333189586735246,
+    "local_zero_shift_uA": 2.099916029728208,
+    "best_local_residual_uA": 2.099916029728208,
+    "best_shift_fs": 0.0,
+    "nearby_anchors_ps": [
+      [
+        -8.333333333335062,
+        -8.333333333335062
+      ],
+      [
+        8.333333333331753,
+        8.333333333331753
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      55,
+      0,
+      2
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.0148748520348376,
+    "peak_time_ps": 100.54759085624255,
+    "local_zero_shift_uA": 1.0148748520348434,
+    "best_local_residual_uA": 0.8698558471346303,
+    "best_shift_fs": 0.019999999999999574,
+    "nearby_anchors_ps": [
+      [
+        100.54778042160616,
+        100.54758088412414
+      ],
+      [
+        101.67712448521316,
+        101.67708473100888
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      55,
+      0,
+      2
+    ],
+    "kind": "jump",
+    "bad_jumps": [
+      {
+        "left_limits": [
+          -2.7059583158283906e-05,
+          -2.8314809912401377e-05
+        ],
+        "right_limits": [
+          -3.008388608766204e-05,
+          -3.003062560508354e-05
+        ],
+        "times": [
+          5.486918994428871e-12,
+          5.488251630153794e-12
+        ],
+        "difference_uA": 1.2552267541174704
+      }
+    ]
+  },
+  {
+    "case": [
+      65,
+      0,
+      1
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.1036841072451087,
+    "peak_time_ps": -0.8117694531388471,
+    "local_zero_shift_uA": 1.1036841072451153,
+    "best_local_residual_uA": 0.3394042001293869,
+    "best_shift_fs": 0.08000000000000185,
+    "nearby_anchors_ps": [
+      [
+        -0.8118106146230281,
+        -0.8118106146230281
+      ],
+      [
+        8.333333333331753,
+        8.333333333333409
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      70,
+      0,
+      0
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.0173670030591624,
+    "peak_time_ps": 106.42678343448246,
+    "local_zero_shift_uA": 1.0173670030591637,
+    "best_local_residual_uA": 0.28144304399359044,
+    "best_shift_fs": 3.719999999999999,
+    "nearby_anchors_ps": [
+      [
+        78.59269357223533,
+        78.59323185381923
+      ],
+      [
+        106.43845990510756,
+        106.43416841419321
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      70,
+      0,
+      0
+    ],
+    "kind": "smooth",
+    "index": 1,
+    "production_peak_uA": 1.127295565664389,
+    "peak_time_ps": 106.43782140956013,
+    "local_zero_shift_uA": 1.1272955656643902,
+    "best_local_residual_uA": 0.4467201394805471,
+    "best_shift_fs": -0.05999999999999872,
+    "nearby_anchors_ps": [
+      [
+        106.43781145126839,
+        106.43781145126839
+      ],
+      [
+        8000.000000000001,
+        8000.000000000001
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      70,
+      0,
+      1
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.2601087677610856,
+    "peak_time_ps": 106.43048761463727,
+    "local_zero_shift_uA": 1.260108767761082,
+    "best_local_residual_uA": 0.5337285225986861,
+    "best_shift_fs": -0.5999999999999979,
+    "nearby_anchors_ps": [
+      [
+        78.59267319748314,
+        78.59322445297225
+      ],
+      [
+        106.43443657728952,
+        106.43443657728952
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      70,
+      0,
+      2
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.221685736756455,
+    "peak_time_ps": 106.4378945764299,
+    "local_zero_shift_uA": 1.2216857367564486,
+    "best_local_residual_uA": 0.4189908239855811,
+    "best_shift_fs": 7.399999999999999,
+    "nearby_anchors_ps": [
+      [
+        106.43841329973684,
+        106.4304481804642
+      ],
+      [
+        8000.000000000001,
+        8000.000000000001
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      78,
+      0,
+      0
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.2436629936437784,
+    "peak_time_ps": 24.16875698308597,
+    "local_zero_shift_uA": 1.2436629936437669,
+    "best_local_residual_uA": 0.4316570278633378,
+    "best_shift_fs": -0.14000000000000057,
+    "nearby_anchors_ps": [
+      [
+        24.168735973471826,
+        24.168735973471826
+      ],
+      [
+        183.12960366865173,
+        183.12929673920993
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      78,
+      1,
+      0
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.1564374722237845,
+    "peak_time_ps": 430.7123967673162,
+    "local_zero_shift_uA": 1.1564374722237787,
+    "best_local_residual_uA": 0.9979400208455687,
+    "best_shift_fs": 0.379999999999999,
+    "nearby_anchors_ps": [
+      [
+        430.7125986067748,
+        430.7123861812067
+      ],
+      [
+        431.4350716420967,
+        431.43504268137434
+      ]
+    ],
+    "local_jump_counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "case": [
+      82,
+      0,
+      2
+    ],
+    "kind": "smooth",
+    "index": 0,
+    "production_peak_uA": 1.0601212428806643,
+    "peak_time_ps": 24.175386786172012,
+    "local_zero_shift_uA": 1.060121242880669,
+    "best_local_residual_uA": 0.44294216787852747,
+    "best_shift_fs": 0.019999999999999574,
+    "nearby_anchors_ps": [
+      [
+        24.17564622127815,
+        24.175370615144512
+      ],
+      [
+        8000.000000000001,
+        8000.000000000001
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": [
+      82,
+      0,
+      2
+    ],
+    "kind": "smooth",
+    "index": 1,
+    "production_peak_uA": 1.095273620400333,
+    "peak_time_ps": 24.175291179452557,
+    "local_zero_shift_uA": 1.0952736204003486,
+    "best_local_residual_uA": 0.5671207896980803,
+    "best_shift_fs": -0.019999999999999574,
+    "nearby_anchors_ps": [
+      [
+        24.175370615144512,
+        24.175280926499237
+      ],
+      [
+        8000.000000000001,
+        8000.000000000001
+      ]
+    ],
+    "local_jump_counts": [
+      0,
+      0
+    ]
+  }
+]

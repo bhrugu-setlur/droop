@@ -1,0 +1,68 @@
+{
+ "cell_types": {
+  "sky130_fd_sc_hd__mux2_2": 10,
+  "sky130_fd_sc_hd__dfrtp_1": 10,
+  "sky130_fd_sc_hd__clkbuf_16": 3,
+  "sky130_fd_sc_hd__clkbuf_1": 1,
+  "sky130_fd_sc_hd__buf_4": 3,
+  "sky130_fd_sc_hd__buf_12": 1
+ },
+ "grid": {
+  "resistors": 9310,
+  "supply_points": 160,
+  "nodes": 8859,
+  "reduced_resistors": 406,
+  "reduction_check_v": 2.3201926491189795e-15
+ },
+ "edges": {
+  "edge-0261-rise": {
+   "input_changes": 16,
+   "droop_events": 16,
+   "event_kinds": {
+    "c": 12,
+    "m": 4
+   },
+   "ground_events": 16,
+   "ground_event_kinds": {
+    "c": 15,
+    "t": 1
+   }
+  },
+  "edge-0253-rise": {
+   "input_changes": 17,
+   "droop_events": 17,
+   "event_kinds": {
+    "c": 14,
+    "m": 3
+   },
+   "ground_events": 17,
+   "ground_event_kinds": {
+    "c": 17
+   }
+  },
+  "edge-0245-rise": {
+   "input_changes": 15,
+   "droop_events": 15,
+   "event_kinds": {
+    "c": 12,
+    "m": 3
+   },
+   "ground_events": 15,
+   "ground_event_kinds": {
+    "c": 15
+   }
+  },
+  "edge-0230-fall": {
+   "input_changes": 14,
+   "droop_events": 14,
+   "event_kinds": {
+    "c": 11,
+    "m": 3
+   },
+   "ground_events": 14,
+   "ground_event_kinds": {
+    "c": 14
+   }
+  }
+ }
+}

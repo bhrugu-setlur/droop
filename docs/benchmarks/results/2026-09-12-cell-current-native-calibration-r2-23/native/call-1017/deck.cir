@@ -1,0 +1,54 @@
+* PowerScope controlled cell-current experiment
+* nominal_event_origin_s=1.00000000000000002e-8
+.option scale=1.0u
+.include "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice"
+.include "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice"
+.include "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+.include "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice"
+.include "sources/hd/cells/inv/sky130_fd_sc_hd__inv_1.spice"
+.include "sources/hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice"
+.include "sources/hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice"
+.include "sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice"
+.include "sources/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice"
+.temp 25
+.option method=gear reltol=1.00000000000000008e-5 abstol=9.99999999999999980e-13
+.option chgtol=4.99999999999999954e-22 vntol=9.99999999999999955e-7 trtol=1.00000000000000000e0
+.option itl4=100
+V_VPWR VPWR 0 DC 1.80000000000000004e0
+V_VPB VPB VPWR DC 0
+V_VGND VGND 0 DC 0
+V_VNB VNB VGND DC 0
+V_IN_A0 A0 0 PWL(0.00000000000000000e0 0.00000000000000000e0 9.37082833333333376e-9 0.00000000000000000e0 9.37083333333333370e-9 0.00000000000000000e0 9.37083833333333364e-9 7.15231788070815402e-6 1.06291616666666668e-8 1.79999284768211920e0 1.06291666666666667e-8 1.80000000000000004e0 1.06291716666666667e-8 1.80000000000000004e0 1.80000000000000024e-8 1.80000000000000004e0)
+V_IN_A1 A1 0 PWL(0.00000000000000000e0 0.00000000000000000e0 9.89994999999999744e-10 0.00000000000000000e0 9.89999999999999683e-10 0.00000000000000000e0 9.90004999999999623e-10 8.99999999989112309e-4 9.99994999999999709e-10 1.79910000000001102e0 9.99999999999999649e-10 1.80000000000000004e0 1.00000499999999959e-9 1.80000000000000004e0 1.80000000000000024e-8 1.80000000000000004e0)
+V_IN_S S 0 DC 0.00000000000000000e0
+XUUT A0 A1 S VGND VNB VPB VPWR OUT sky130_fd_sc_hd__mux2_2
+C_LOAD OUT 0 2.97556000000000010e-13
+XPOWERSCOPE_N_SCALE 0 0 0 0 sky130_fd_pr__nfet_01v8 l=1 w=1
+XPOWERSCOPE_P_SCALE 0 0 0 0 sky130_fd_pr__pfet_01v8_hvt l=1 w=1
+.tran 9.99999999999999980e-13 1.80000000000000024e-8 0.00000000000000000e0 9.99999999999999980e-13
+.control
+set filetype=ascii
+set rawfileprec=17
+set altshow
+run
+echo POWERSCOPE_NATIVE_DIAGNOSTIC_BEGIN
+echo POWERSCOPE_NATIVE_VERSION
+version -v
+echo POWERSCOPE_NATIVE_OPTIONS
+option
+echo POWERSCOPE_NATIVE_COMPATIBILITY
+echo $ngbehavior
+echo POWERSCOPE_NATIVE_SCALE
+echo $scale
+echo POWERSCOPE_NATIVE_N_SHOW
+show m.xpowerscope_n_scale.msky130_fd_pr__nfet_01v8 : l w nf
+echo POWERSCOPE_NATIVE_P_SHOW
+show m.xpowerscope_p_scale.msky130_fd_pr__pfet_01v8_hvt : l w nf
+echo POWERSCOPE_NATIVE_N_SHOWMOD
+showmod m.xpowerscope_n_scale.msky130_fd_pr__nfet_01v8 : version tnom u0
+echo POWERSCOPE_NATIVE_P_SHOWMOD
+showmod m.xpowerscope_p_scale.msky130_fd_pr__pfet_01v8_hvt : version tnom u0
+echo POWERSCOPE_NATIVE_DIAGNOSTIC_END
+write trace.raw time i(v_vpwr) v(out) v(a0) v(a1) v(s)
+.endc
+.end

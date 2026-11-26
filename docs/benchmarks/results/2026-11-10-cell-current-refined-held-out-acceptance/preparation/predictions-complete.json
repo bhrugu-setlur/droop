@@ -1,0 +1,11 @@
+{
+  "format": "droop-refined-held-out-prediction-complete-v1",
+  "at": "2026-11-09T22:34:47.527547+00:00",
+  "index_sha256": "1c9de33e3f83a131a5ba477d0b6f97a3f5ba1ee727c1b84ed5332badd9a2a93a",
+  "case_files": 336,
+  "bytes": 130167978,
+  "fill_adjacent": [],
+  "console_log_sha256": "aded28e1bfad03f1ced3f25e5dec319213b0dec20aeba17421f83a4943467740",
+  "source_clean_after": true,
+  "native_references_generated_for_these_coordinates": 0
+}

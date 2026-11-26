@@ -1,0 +1,80 @@
+{
+  "verified_at_utc": "2026-09-10T00:10:28.301394+00:00",
+  "sources": [
+    {
+      "relative_path": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "sha256": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+      "byte_len": 813
+    },
+    {
+      "relative_path": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "sha256": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+      "byte_len": 953
+    },
+    {
+      "relative_path": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "sha256": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+      "byte_len": 1719
+    },
+    {
+      "relative_path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+      "byte_len": 3504
+    },
+    {
+      "relative_path": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+      "byte_len": 3421
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+      "byte_len": 962
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+      "byte_len": 66384
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+      "byte_len": 1109307
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+      "byte_len": 1039
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+      "byte_len": 88134
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+      "byte_len": 1314282
+    },
+    {
+      "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+      "byte_len": 12800135
+    }
+  ],
+  "native_tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "readiness_summary_sha256": "7a038443d561a68479f896731ae20d51062fb2c867bfacb1ed9104239823e8de",
+  "build_identity": {
+    "implementation_commit": "0d386cfb3a09c07ba454406da807cee899348da1",
+    "runner_sha256": "f905301d58be7c2bc4a88aad8869df7a18772077b5bd7c19ef0710612f907fba",
+    "runner_byte_len": 2562272,
+    "input_manifest_sha256": "079305df3531e00ff2daae499ad42e24826a5f117af325f5e591624b997a25a3",
+    "profile_sha256": "0248aead6e10243fa352edd6c627d55adb4a892e6ce42c1374c94967650955d2",
+    "build_command": "cargo build --release --bin cell_current --offline",
+    "build_passed": true,
+    "build_duration_s": 31.092287249979563
+  },
+  "free_storage_bytes": 349793353728,
+  "required_peak_bytes": 150827172096,
+  "label_and_prefixes_absent": true
+}

@@ -1,0 +1,10 @@
+Standby current (mean over the first and last ns of [-2, 10] ns) in nA; accepted = cpu_droop curve at the same point.
+default = level-0 deck as used; strict = vntol 1.25e-7, trtol 0.5, bypass off (the accepted clkbuf_16 settings); bypass0 = bypass off only.
+p0-event34-L0 accepted [-9.228, 4.838]
+   default [0.05, 0.04] charge 295.8336 fC
+   strict [0.05, 0.04] charge 295.8336 fC
+   bypass0 [0.05, 0.04] charge 295.8336 fC
+p1-event35-L0 accepted [1.459, 0.769]
+   default [0.04, 0.05] charge 46.0626 fC
+   strict [0.04, 0.05] charge 46.0626 fC
+   bypass0 [0.04, 0.05] charge 46.0626 fC

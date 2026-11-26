@@ -1,0 +1,185 @@
+{
+ "format": "droop-cpu-droop-report-v1",
+ "rail": "vss",
+ "windows": 444,
+ "step_ps": 1,
+ "window_ps": 10000,
+ "worst": {
+  "edge": "edge-0237-rise",
+  "droop_mv": 15.404442793136885,
+  "time_after_edge_ps": 1877,
+  "node": "ITermNode_li1_465060_726240",
+  "position_um": [
+   465.06,
+   726.24
+  ]
+ },
+ "rising_edges": {
+  "edges": 222,
+  "median_mv": 3.8683622621227096,
+  "max_mv": 15.404442793136885
+ },
+ "falling_edges": {
+  "edges": 222,
+  "median_mv": 8.448623114976266,
+  "max_mv": 8.448624429189826
+ },
+ "top_edges": [
+  {
+   "edge": "edge-0237-rise",
+   "droop_mv": 15.404442793136885
+  },
+  {
+   "edge": "edge-0155-rise",
+   "droop_mv": 15.404442437107628
+  },
+  {
+   "edge": "edge-0355-rise",
+   "droop_mv": 15.40444240843427
+  },
+  {
+   "edge": "edge-0269-rise",
+   "droop_mv": 15.404442183946381
+  },
+  {
+   "edge": "edge-0083-rise",
+   "droop_mv": 15.404442182192902
+  },
+  {
+   "edge": "edge-0253-rise",
+   "droop_mv": 11.397109123958021
+  },
+  {
+   "edge": "edge-0397-rise",
+   "droop_mv": 11.397109123254422
+  },
+  {
+   "edge": "edge-0059-rise",
+   "droop_mv": 11.397109121479506
+  },
+  {
+   "edge": "edge-0197-rise",
+   "droop_mv": 11.397109110365475
+  },
+  {
+   "edge": "edge-0311-rise",
+   "droop_mv": 11.397108901805789
+  }
+ ],
+ "largest_settle_uv": 0.028914478150047208,
+ "charge": {
+  "total_pc": 31591.047088462845,
+  "accepted_model_share": 0.0,
+  "step5_table_share": 0.9526557035908273,
+  "rough_share": 0.04734429640917258,
+  "average_current_ma": 1.4230201391199482
+ },
+ "top_cell_types_by_charge": [
+  {
+   "cell": "clkbuf_16",
+   "kind": "step 5 table",
+   "events": 254412,
+   "charge_pc": 19943.62732708508
+  },
+  {
+   "cell": "edfxtp_1",
+   "kind": "step 5 table",
+   "events": 964247,
+   "charge_pc": 4799.932275256348
+  },
+  {
+   "cell": "dfrtp_1",
+   "kind": "step 5 table",
+   "events": 715117,
+   "charge_pc": 3553.5102726883265
+  },
+  {
+   "cell": "bufinv_16",
+   "kind": "step 5 table",
+   "events": 17316,
+   "charge_pc": 1060.9275105343095
+  },
+  {
+   "cell": "buf_4",
+   "kind": "rough",
+   "events": 3946,
+   "charge_pc": 616.4200760032832
+  },
+  {
+   "cell": "clkbuf_8",
+   "kind": "step 5 table",
+   "events": 21756,
+   "charge_pc": 409.91309918644583
+  },
+  {
+   "cell": "dfstp_2",
+   "kind": "rough",
+   "events": 15669,
+   "charge_pc": 177.5328389254129
+  },
+  {
+   "cell": "clkbuf_1",
+   "kind": "step 5 table",
+   "events": 55056,
+   "charge_pc": 148.00275337648247
+  },
+  {
+   "cell": "clkinv_2",
+   "kind": "rough",
+   "events": 33767,
+   "charge_pc": 83.49041730300112
+  },
+  {
+   "cell": "o21ai_0",
+   "kind": "rough",
+   "events": 10114,
+   "charge_pc": 57.94408104466997
+  },
+  {
+   "cell": "clkinv_1",
+   "kind": "rough",
+   "events": 32448,
+   "charge_pc": 47.31877680135328
+  },
+  {
+   "cell": "inv_16",
+   "kind": "step 5 table",
+   "events": 3996,
+   "charge_pc": 41.681582587567476
+  },
+  {
+   "cell": "a21oi_1",
+   "kind": "rough",
+   "events": 7388,
+   "charge_pc": 37.43591428415018
+  },
+  {
+   "cell": "clkinv_8",
+   "kind": "step 5 table",
+   "events": 6216,
+   "charge_pc": 33.77370135287636
+  },
+  {
+   "cell": "mux4_2",
+   "kind": "step 5 table",
+   "events": 14589,
+   "charge_pc": 28.98546927681181
+  }
+ ],
+ "capacitance_sensitivity": {
+  "0.5": {
+   "windows": 12,
+   "worst_mv": 15.404396024857535,
+   "ratio_min": 0.9999943513525796,
+   "ratio_max": 1.0000967578373883
+  },
+  "2": {
+   "windows": 12,
+   "worst_mv": 15.40453042750679,
+   "ratio_min": 0.9998023888284837,
+   "ratio_max": 1.0000112789581834
+  }
+ },
+ "die_um": 1092.73,
+ "map_basis": "10 busiest rising and 2 falling clock edges"
+}

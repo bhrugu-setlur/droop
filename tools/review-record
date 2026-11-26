@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+# Packages a supplied independent review and exact run files into a version-2 record.
+
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import stat
+import subprocess
+import sys
+
+
+MIB = 1024 * 1024
+SPEC_SHA256 = "78440f85e979c690bb2f35cd0782546f5a21e77ffd412e9f107fafcec5d5456a"
+APPROVAL_SHA256 = "46775f67adde07e350887f7b11e9e042f323d8d5cb185cc8fe578b0ce5f87ebd"
+
+
+# Refuse special files and links, read at most the cap, and detect changes during reading.
+def read_regular(path, cap):
+    descriptor = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+    with os.fdopen(descriptor, "rb") as source:
+        before = os.fstat(source.fileno())
+        if not stat.S_ISREG(before.st_mode) or not 0 < before.st_size <= cap:
+            raise ValueError(f"{path}: must be a nonempty regular file of at most {cap} bytes")
+        data = source.read(cap + 1)
+        after = os.fstat(source.fileno())
+        if (before.st_size, before.st_mtime_ns, before.st_ctime_ns) != (
+            after.st_size, after.st_mtime_ns, after.st_ctime_ns
+        ) or len(data) != before.st_size:
+            raise ValueError(f"{path}: file changed while reading")
+        return data
+
+
+# Hash the exact bytes used by the runtime, including original JSON whitespace.
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+# Reject duplicate JSON keys so the helper and runtime cannot select different identities.
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key}")
+        result[key] = value
+    return result
+
+
+# Run read-only Git checks against this checkout without inherited Git directory overrides.
+def git(root, *arguments):
+    environment = {key: value for key, value in os.environ.items() if not key.startswith("GIT_")}
+    result = subprocess.run(
+        ["git", "--no-optional-locks", "-C", str(root), *arguments],
+        env=environment, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=30,
+    )
+    if result.returncode:
+        raise ValueError(f"Git check failed: {result.stderr.decode(errors='replace').strip()}")
+    return result.stdout
+
+
+# Bind the operator's explicit commit to the clean checkout containing this helper.
+def verify_checkout(root, commit):
+    if re.fullmatch(r"[0-9a-f]{40}", commit) is None:
+        raise ValueError("reviewed commit must be exactly 40 lowercase hexadecimal characters")
+    if Path(os.fsdecode(git(root, "rev-parse", "--show-toplevel").strip())).resolve() != root:
+        raise ValueError("helper must be inside its own Git project root")
+    if git(root, "rev-parse", "--verify", "HEAD").decode().strip() != commit:
+        raise ValueError("HEAD does not match the explicitly reviewed commit")
+    if git(root, "status", "--porcelain=v1", "--untracked-files=all", "--ignore-submodules=none"):
+        raise ValueError("reviewed checkout must be clean, including non-ignored untracked files")
+
+
+# Create a new external record through an opened parent directory without overwriting any path.
+def write_record(path, root, record):
+    parent = path.parent.resolve(strict=True)
+    if parent == root or root in parent.parents:
+        raise ValueError("output must be outside the reviewed checkout")
+    data = (json.dumps(record, indent=2) + "\n").encode()
+    if len(data) > 64 * 1024:
+        raise ValueError("review record exceeds 64 KiB")
+    directory = os.open(parent, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    try:
+        descriptor = os.open(
+            path.name, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW,
+            0o600, dir_fd=directory,
+        )
+        with os.fdopen(descriptor, "wb") as output:
+            output.write(data)
+            output.flush()
+            os.fsync(output.fileno())
+    finally:
+        os.close(directory)
+
+
+# Package only the supplied review assertion; this helper cannot authenticate its reviewer.
+def main():
+    root = Path(__file__).resolve().parent.parent
+    parser = argparse.ArgumentParser(description=(
+        "Package a supplied approved independent review; does not authenticate the reviewer "
+        "or grant permission to run measurements."
+    ))
+    parser.add_argument("--approved-review-artifact", type=Path, required=True,
+                        help="actual independent review supplied by the operator as approved")
+    parser.add_argument("--reviewed-commit", required=True, help="full lowercase reviewed commit")
+    parser.add_argument("--runner", type=Path, required=True, help="built readiness executable")
+    parser.add_argument("--output", type=Path, required=True, help="new path outside the checkout")
+    parser.add_argument("--input-manifest", type=Path,
+                        default=root / "fixtures/cell-current/input-manifest-r2-readiness.json")
+    parser.add_argument("--profile", type=Path,
+                        default=root / "fixtures/cell-current/reference-profile-r2-readiness-provisional.json")
+    parser.add_argument("--native-recipe-spec", type=Path,
+                        default=root / "docs/superpowers/specs/2026-08-29-cell-current-native-recipe.md")
+    parser.add_argument("--native-recipe-approval", type=Path,
+                        default=root / "docs/benchmarks/results/2026-08-29-cell-current-native-recipe-approval.md")
+    args = parser.parse_args()
+    try:
+        verify_checkout(root, args.reviewed_commit)
+        review = read_regular(args.approved_review_artifact, MIB)
+        manifest_bytes = read_regular(args.input_manifest, MIB)
+        profile_bytes = read_regular(args.profile, 4 * MIB)
+        manifest = json.loads(manifest_bytes, object_pairs_hook=unique_object)
+        profile = json.loads(profile_bytes, object_pairs_hook=unique_object)
+        if profile["input_manifest_sha256"] != sha256(manifest_bytes):
+            raise ValueError("profile does not bind the exact input manifest bytes")
+        native_digest = manifest["ngspice"]["executable_sha256"]
+        if not isinstance(native_digest, str) or re.fullmatch(r"[0-9a-f]{64}", native_digest) is None:
+            raise ValueError("manifest native executable digest must be 64 lowercase hex characters")
+        for path, expected in [(args.native_recipe_spec, SPEC_SHA256),
+                               (args.native_recipe_approval, APPROVAL_SHA256)]:
+            if sha256(read_regular(path, MIB)) != expected:
+                raise ValueError(f"{path}: does not match the preserved approved R2 digest")
+        runner = read_regular(args.runner, 64 * MIB)
+        record = {
+            "format_version": 2,
+            "implementation_commit": args.reviewed_commit,
+            "independent_code_review_sha256": sha256(review),
+            "reviewer": "independent",
+            "verdict": "approved",
+            "native_recipe_spec_sha256": SPEC_SHA256,
+            "native_recipe_approval_sha256": APPROVAL_SHA256,
+            "reviewed_non_build_untracked_allowlist": [],
+            "run_identity": {
+                "input_manifest_sha256": sha256(manifest_bytes),
+                "profile_sha256": sha256(profile_bytes),
+                "native_tool_sha256": native_digest,
+                "executable_sha256": sha256(runner),
+                "executable_byte_len": len(runner),
+            },
+        }
+        verify_checkout(root, args.reviewed_commit)
+        write_record(args.output, root, record)
+    except (OSError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired) as error:
+        print(f"Review record refused: {error}", file=sys.stderr)
+        return 1
+    print(f"Packaged supplied review in {args.output}. This does not authenticate the reviewer "
+          "or authorize measurements.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

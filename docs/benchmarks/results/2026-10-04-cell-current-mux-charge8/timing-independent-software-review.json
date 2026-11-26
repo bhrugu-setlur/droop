@@ -1,0 +1,20 @@
+{
+  "scope": "independent software review of timing revision; not official measurement approval",
+  "result": "APPROVED; no actionable findings",
+  "base_commit": "2faf521f1",
+  "implementation_commit": "7c771875d",
+  "profile_sha256": "ac65277c420207e6bf7f10c1eee9113c453acf77d0b021402a6ecba1d9b02026",
+  "findings": [],
+  "verified": [
+    "Independent unique crossing and isolation conditions; no selection based on waveform error",
+    "Original current, timing, jump, corner and topology checks preserved",
+    "Old profiles retain behavior; native settings and numerical limits unchanged",
+    "Regression,882-deck,runtime and review-binding tests",
+    "Full checks and all50recorded source identities"
+  ],
+  "limitations": [
+    "Broader numerical replay still in progress at review time",
+    "Separate runtime changes require integration checks",
+    "Not an official measurement approval; charge-only candidate rejected"
+  ]
+}

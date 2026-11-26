@@ -1,0 +1,14 @@
+{
+  "format": "droop-refined-held-out-prediction-start-v1",
+  "at": "2026-11-09T22:31:55.379409+00:00",
+  "implementation_commit": "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+  "clean": true,
+  "checkout": ".worktrees/native-refined-predictions-build",
+  "route": "POWERSCOPE_UNEVEN_PREDICTION_SET=refined cargo test --release --lib uneven_held_out_prediction_preparation -- --ignored",
+  "model_archive": "native-refined-aligned-model-build/scratch/cell-current-models/uneven-refined-aligned-model-20261109-r2-1",
+  "model_assembly_summary_sha256": "932c26dd0890ebaa1bfb738a3f99a1abc209adb0151d286e5d067b0ebef485b4",
+  "model_sha256": "34d48aab3d368452573ddc7c3e896345eff35f7c656a1be352108642c0d42764",
+  "held_out_set": "refined_drawn",
+  "held_out_coordinates_sha256": "f6ea39d5c26e9487c1d7b0baaa312f7929589ae21ec4c547b4a97bc644e543e5",
+  "native_references_generated_for_these_coordinates": 0
+}

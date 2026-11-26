@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "user_approved": true,
+  "user_approval_text": "I approve, keep going until a full calibration has started.",
+  "authorized_objective": "Resolve calibration blockers, verify the correction and start a full calibration after actual independent admission.",
+  "stage": "fixed-six-condition-clock-truncation-three-quarter-diagnostic",
+  "label": "full51-clock-truncation-three-quarter-20261015-r2-1",
+  "coordinates": [
+    [
+      13,
+      0,
+      1
+    ],
+    [
+      34,
+      1,
+      3
+    ],
+    [
+      34,
+      1,
+      6
+    ],
+    [
+      34,
+      3,
+      3
+    ],
+    [
+      47,
+      6,
+      4
+    ],
+    [
+      71,
+      1,
+      1
+    ]
+  ],
+  "roles": [
+    "calibration",
+    "calibration_initial_control",
+    "calibration_final_control"
+  ],
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "requests": 54,
+  "fresh_calls": 54,
+  "profile_sha256": "5f0c6261367f705e9264a9a883087d82d8a10cecdc2a5c4d892386616c1ffb9d",
+  "matrix_sha256": "2288b1396f66ffcdd4d2b0b133af4b297bd55543096afa09367122bc9a50ae94",
+  "only_numerical_change_from_completed_baseline": "TRTOL 0.5 to 0.75 for Clkbuf16 only, all roles/levels. Edfxtp1 keeps0.5; othercells keep1. RELTOL stays7.5e-7. Compared with the exact prior five-pass recipe; include the newly timed-out34/3/3 condition.",
+  "baseline_archive_seal_sha256": "7b46386418e98795d2fedc3a2aaf67cbf8c528371d4893cf5a1899b0b95e6659",
+  "physical_inputs_unchanged": true,
+  "accuracy_rules_unchanged": true,
+  "require_actual_independent_admission": true,
+  "workers": 4,
+  "child_wall_limit_s": 120,
+  "arm_wall_limit_s": 1800,
+  "attempt_byte_cap": 4294967296,
+  "raw_byte_cap": 33554432,
+  "raw_sample_cap": 1000000,
+  "stream_and_case_byte_cap": 1048576,
+  "terminal_byte_cap": 8388608,
+  "free_disk_floor_bytes": 42949672960,
+  "conservative_storage_estimate_bytes": 12884901888,
+  "batches": [
+    36,
+    18
+  ],
+  "ac_power_and_open_lid_required": true,
+  "aliases_allowed": false,
+  "retry_or_resume_allowed": false,
+  "runtime_overrides_allowed": false,
+  "broader_routes_allowed_for_this_profile": false,
+  "held_out_authorized": false,
+  "next_stage": "Only after all six conditions pass unchanged accuracy and resource gates and independent evidence review: explicitly promote the exact recipe, rerun the unchanged690qualification, then separately admit full calibration. No full/model/heldout permission is granted by this diagnostic profile.",
+  "distinct_decks": 48,
+  "stopped_qualification_label": "cell-truncation-qualification-20261014-r2-1",
+  "stopped_qualification_initiating_failure": {
+    "event": 34,
+    "slew": 3,
+    "load": 3,
+    "kind": "calibration",
+    "level": 2,
+    "recorded_timeout_s": 120.003988167
+  },
+  "same_bytes_are_still_fresh_calls": true,
+  "required_timeout_prerequisite_sha256": {
+    "terminal": "96479ca711cd64a34832921a870ed79aa8ce24cefb4e0637e32d2a03f59e3a0e",
+    "initiating_process_failure": "a06cdbd39ed4cc7d7f1196efae505d124bf9a6d767ef25bbe8927ff5f03938e9",
+    "strict_replay": "e5afc3331a2e4491734b1dcb5f7892cd4631361fe00a6553fbcb8170d21962f3",
+    "strict_replay_verification": "2fedba734226e478c40fb149394c3f7a4213c3f40aec716996bdf8e340b1bb36"
+  }
+}

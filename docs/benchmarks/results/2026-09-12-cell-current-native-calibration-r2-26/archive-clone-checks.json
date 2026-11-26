@@ -1,0 +1,7 @@
+{
+  "independent_equal_copy": true,
+  "private_write_preserves_source": true,
+  "occupied_destination_refused_and_unchanged": true,
+  "symlink_and_directory_sources_refused": true,
+  "required_free_bytes": 159417106688
+}

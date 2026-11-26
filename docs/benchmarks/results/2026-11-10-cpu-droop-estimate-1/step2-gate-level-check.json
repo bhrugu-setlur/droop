@@ -1,0 +1,33 @@
+{
+ "format": "droop-cpu-droop-step2-v1",
+ "inputs": {
+  "netlist_sha256": "861852dd317f00ce6f9ea6ea05ebc3f585d98bf7ef272ef9e4a593b1f0de9193",
+  "program_sha256": "eae26c6e131571c9cf6700551184da5ffb3e8198df9b41720b74cbfd8c708054",
+  "liberty_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "design_sha256": {
+   "cpu_top": "70e0387d324e587063c4cb13afa32912925b82bb650ac8492515b057fa79cdda",
+   "mmu": "1e4d76c6511112f5c56526e129114fcbaff2c54aae9a03153830eb5e07315230",
+   "tlb": "97718024a6c3ae9be8942950d6cecb6dc58a36e88b20af7467a9382169c8ee8b",
+   "datapath": "561d8e6745f7a85264cecf68115bc0b8ccff191cbb67cb3ec803ef8afa0c4b9a",
+   "cache_hierarchy": "f9777d33fca06b98d6a49bd4f379c59428c04fa1bc6fe7c7f42b09eca0919d31",
+   "l1_cache": "452e4735fd018bf2c82cfc449ff4232fe7048a1925035fd3e21a5db090fbf110",
+   "l2_cache": "cdf737c9fdc7d7f33bc066ccdb0736bc23833b6ad5b2594dc020a593d102487d",
+   "dmem": "4a0d514b08e2f6387777441961f3b6b59f49bc16bf4ea059e719a03dc17afee7",
+   "pc": "2617ec670d1c682533c6caf37eefc363f3cef966ebf8d0f99863cc93b6c7ff3f",
+   "imem": "d95967b470d1af0884dfa5d5ce718634723e273de0335b6c80c37c61c1da411b",
+   "control": "fea9f102c24a089a9cd0ffc44b768f712f0c2050a4101555f890565e849ca8ea",
+   "reg_file": "baeddd6b16a849d73843788701f6a92f34da91639d881815cc92cce23b0a312f",
+   "alu": "f84a5fb4e9802c61886ffd97231b2e618e69d46a4db911da527c144ee84974a8"
+  }
+ },
+ "cell_types": 146,
+ "period_ps": 100000,
+ "cycles": {
+  "design": 222,
+  "gate": 222
+ },
+ "match": true,
+ "first_mismatch": null,
+ "final": "TRACE 221 rst=0 pc=0d halt=0 fault=1 va=40 stall=1 z=0 req=0 we=0 addr=40 instr=7e00 r0=00 r1=f4 r2=40 r3=5a",
+ "vcd_bytes": 13530856
+}

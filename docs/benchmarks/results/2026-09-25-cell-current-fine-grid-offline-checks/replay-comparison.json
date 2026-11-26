@@ -1,0 +1,9 @@
+{
+  "shared_conditions": 756,
+  "shared_states": {
+    "validated": 756
+  },
+  "event_convergence_bit_identical_to_attempt_37": 756,
+  "new_coordinate_rows_seen": 1820,
+  "new_coordinate_rows_all_not_run": true
+}

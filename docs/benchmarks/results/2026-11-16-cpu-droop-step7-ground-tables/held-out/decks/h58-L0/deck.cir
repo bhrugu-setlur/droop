@@ -1,0 +1,29 @@
+* droop cell_char: sky130_fd_sc_hd__mux4_2 S1 fall slew 1.258074e-10 s load 2.750813e-14 F level 0
+.option scale=1.0u
+.include "../../sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice"
+.include "../../sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice"
+.include "../../sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+.include "../../sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice"
+.include "../../sources/hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice"
+.temp 25
+.option method=gear reltol=7.5e-7 abstol=1e-12 chgtol=4e-22 vntol=1e-6 trtol=1
+.option itl4=1000000
+V_VPWR VPWR 0 DC 1.8
+V_VPB VPB VPWR DC 0
+V_VGND VGND 0 DC 0
+V_VNB VNB VGND DC 0
+V_IN_A0 IN_A0 0 PWL(0.00000000000000000e+00 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+V_IN_A1 IN_A1 0 PWL(0.00000000000000000e+00 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+V_IN_A2 IN_A2 0 PWL(0.00000000000000000e+00 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+V_IN_A3 IN_A3 0 PWL(0.00000000000000000e+00 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+V_IN_S0 IN_S0 0 PWL(0.00000000000000000e+00 1.80000000000000004e+00 2.99999999999999973e-08 1.80000000000000004e+00)
+V_IN_S1 IN_S1 0 PWL(0.00000000000000000e+00 1.80000000000000004e+00 1.88951605415662275e-08 1.80000000000000004e+00 1.91048394584337753e-08 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+XUUT IN_A0 IN_A1 IN_A2 IN_A3 IN_S0 IN_S1 VGND VNB VPB VPWR OUT_X sky130_fd_sc_hd__mux4_2
+C_LOAD_X OUT_X 0 2.75081303582907403e-14
+.tran 2.500000e-13 3.000000e-08 0 2.500000e-13
+.control
+set filetype=binary
+run
+write trace.raw time i(v_vpwr) i(v_vgnd) v(out_x) v(in_a0) v(in_a1) v(in_a2) v(in_a3) v(in_s0) v(in_s1)
+.endc
+.end

@@ -1,0 +1,34 @@
+{
+ "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]": {
+  "count": 2,
+  "charge_c": 6.652917447699245e-13,
+  "slew_ns": [
+   0.141089,
+   0.220451
+  ],
+  "load_pf": [
+   0.137802,
+   0.232226
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "note": "step 8: the rough classes of the worst-squeeze block (place2585, place2589 and place2595), 0.8 to 1.25 times their slew and load; count and charge are those block events (charge of the buf_12 event: its VDD side is already tabled)"
+ },
+ "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]": {
+  "count": 1,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.321746,
+   0.502727
+  ],
+  "load_pf": [
+   0.320334,
+   0.500522
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "note": "step 8: the rough classes of the worst-squeeze block (place2585, place2589 and place2595), 0.8 to 1.25 times their slew and load; count and charge are those block events (charge of the buf_12 event: its VDD side is already tabled)"
+ }
+}

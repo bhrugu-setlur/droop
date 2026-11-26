@@ -1,0 +1,24 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "recorded_at_utc": "2026-09-08T18:33:17.582744+00:00",
+  "attempt_label": "calibration-20260908-r2-5",
+  "implementation_commit": "826d13da45189c44b03129d9dac5458639264f73",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "fea7d239d7b6f74a647d716311cca7194dcdab490a7e6b30b6be803cc301f677",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  }
+}

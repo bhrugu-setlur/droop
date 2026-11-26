@@ -1,0 +1,23 @@
+{
+  "event": 32,
+  "slew": 3,
+  "load": 3,
+  "kind": "calibration_initial_control",
+  "level": 2,
+  "name": "native/call-0302",
+  "deck_sha256": "795a5b32a044cce06164fcfb02182319194b1b1e0c57deea085cac44da2ed345",
+  "source_deck_sha256": "522ae8bec202f48c80b43679c5a8ef71ffb6509ac6d1bb806d692fef4a93d780",
+  "charge_override_c": 8e-22,
+  "breakpoint_guard_override_s": 8e-14,
+  "exit_code": 0,
+  "seconds": 7.917,
+  "resource_failure": null,
+  "deck.cir_sha256": "795a5b32a044cce06164fcfb02182319194b1b1e0c57deea085cac44da2ed345",
+  "deck.cir_bytes": 2995,
+  "stdout.txt_sha256": "498effa54040b8653ecbde65cebc290af6ab23ab401e2f1262bd7a07b30288fe",
+  "stdout.txt_bytes": 4328,
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr.txt_bytes": 0,
+  "trace.raw_sha256": "8e10f5a5eb1b749dae2c9f5b822295defd5b3cb92a5c0dace1b2a847f0e0c51b",
+  "trace.raw_bytes": 13998937
+}

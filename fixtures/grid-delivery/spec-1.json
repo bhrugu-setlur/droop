@@ -1,0 +1,116 @@
+{
+ "format": "droop-grid-delivery-spec-v1",
+ "name": "grid-delivery-1",
+ "grid": {
+  "rows": 8,
+  "cols": 8,
+  "vdd_v": 1.8,
+  "r_segment_ohm": 30.0,
+  "r_strap_ohm": 10.0,
+  "strap_row": 0,
+  "c_node_f": 3e-12
+ },
+ "time": {
+  "stop_s": 3e-09,
+  "output_step_s": 1e-12,
+  "reference_max_step_s": 2e-14
+ },
+ "sources": [
+  {
+   "case": "case-0000.json",
+   "row": 3,
+   "col": 0,
+   "start_s": 2e-10
+  },
+  {
+   "case": "case-0006.json",
+   "row": 4,
+   "col": 3,
+   "start_s": 3.2e-10
+  },
+  {
+   "case": "case-0009.json",
+   "row": 5,
+   "col": 6,
+   "start_s": 4.4e-10
+  },
+  {
+   "case": "case-0022.json",
+   "row": 6,
+   "col": 1,
+   "start_s": 5.6e-10
+  },
+  {
+   "case": "case-0038.json",
+   "row": 7,
+   "col": 4,
+   "start_s": 6.8e-10
+  },
+  {
+   "case": "case-0041.json",
+   "row": 3,
+   "col": 7,
+   "start_s": 8e-10
+  },
+  {
+   "case": "case-0070.json",
+   "row": 4,
+   "col": 2,
+   "start_s": 9.2e-10
+  },
+  {
+   "case": "case-0102.json",
+   "row": 5,
+   "col": 5,
+   "start_s": 1.04e-09
+  },
+  {
+   "case": "case-0134.json",
+   "row": 6,
+   "col": 0,
+   "start_s": 1.16e-09
+  },
+  {
+   "case": "case-0137.json",
+   "row": 7,
+   "col": 3,
+   "start_s": 1.28e-09
+  },
+  {
+   "case": "case-0143.json",
+   "row": 3,
+   "col": 6,
+   "start_s": 1.4e-09
+  },
+  {
+   "case": "case-0144.json",
+   "row": 4,
+   "col": 1,
+   "start_s": 1.52e-09
+  },
+  {
+   "case": "case-0192.json",
+   "row": 5,
+   "col": 4,
+   "start_s": 1.64e-09
+  },
+  {
+   "case": "case-0240.json",
+   "row": 6,
+   "col": 7,
+   "start_s": 1.76e-09
+  },
+  {
+   "case": "case-0288.json",
+   "row": 7,
+   "col": 2,
+   "start_s": 1.88e-09
+  },
+  {
+   "case": "case-0335.json",
+   "row": 3,
+   "col": 5,
+   "start_s": 2e-09
+  }
+ ]
+}

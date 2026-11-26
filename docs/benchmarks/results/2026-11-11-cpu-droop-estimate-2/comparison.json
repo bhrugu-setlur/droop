@@ -1,0 +1,102 @@
+{
+ "format": "droop-cpu-droop-comparison-v1",
+ "worst_mv": [
+  6.869955051377552,
+  6.869955050352816
+ ],
+ "worst_node": [
+  "ITermNode_li1_96140_424320",
+  "ITermNode_li1_96140_424320"
+ ],
+ "rising_edges_max_mv": [
+  6.869955051377552,
+  6.869955050352816
+ ],
+ "falling_edges_max_mv": [
+  5.925934154899171,
+  4.4846837989669375
+ ],
+ "total_charge_pc": [
+  36687.938802788056,
+  31854.6497071549
+ ],
+ "average_current_ma": [
+  1.652609855981444,
+  1.4348941309529235
+ ],
+ "shares": {
+  "estimate_1": {
+   "accepted_model": 0.671862712258865,
+   "rough": 0.32813728774113504
+  },
+  "estimate_2": {
+   "accepted_model_share": 0.773804085049849,
+   "step5_table_share": 0.1594258192391762,
+   "rough_share": 0.06677009571097482
+  }
+ },
+ "map_spots_over_12_windows": {
+  "clkbuf_6_8_0_clk": {
+   "cell": "clkbuf_16",
+   "current": "accepted model in both",
+   "node": "ITermNode_li1_96140_424320",
+   "estimate_1_mv": 6.869955051377552,
+   "estimate_2_mv": 6.869955050352816
+  },
+  "clkload2": {
+   "cell": "clkinv_16",
+   "current": "rough, now step 5 table",
+   "node": "ITermNode_li1_150420_206720",
+   "estimate_1_mv": 5.925934154899171,
+   "estimate_2_mv": 2.2814996695790235
+  },
+  "clkload8": {
+   "cell": "inv_6",
+   "current": "rough, now step 5 table",
+   "node": "ITermNode_li1_95910_511360",
+   "estimate_1_mv": 5.914553991221982,
+   "estimate_2_mv": 5.688161510369882
+  },
+  "clkload62": {
+   "cell": "bufinv_16",
+   "current": "rough, now step 5 table",
+   "node": "ITermNode_li1_231380_179520",
+   "estimate_1_mv": 5.433479660952756,
+   "estimate_2_mv": 5.198984915986582
+  },
+  "clkload40": {
+   "cell": "inv_16",
+   "current": "rough in both",
+   "node": "ITermNode_li1_422740_968320",
+   "estimate_1_mv": 4.487054442048555,
+   "estimate_2_mv": 4.484683749431451
+  }
+ },
+ "characterized_cells_charge": {
+  "dfrtp_1": {
+   "estimate_1_rough_pc": 8080.851276065172,
+   "estimate_2_table_pc": 3557.5619418558426,
+   "estimate_2_rough_pc": 23.397507259330798
+  },
+  "bufinv_16": {
+   "estimate_1_rough_pc": 1280.5484303845776,
+   "estimate_2_table_pc": 1060.9276322257251,
+   "estimate_2_rough_pc": 0.0
+  },
+  "clkbuf_8": {
+   "estimate_1_rough_pc": 496.09791983941574,
+   "estimate_2_table_pc": 409.91281816538094,
+   "estimate_2_rough_pc": 0.0
+  },
+  "clkinv_16": {
+   "estimate_1_rough_pc": 37.66835873324974,
+   "estimate_2_table_pc": 24.070788295043975,
+   "estimate_2_rough_pc": 0.0
+  },
+  "inv_6": {
+   "estimate_1_rough_pc": 39.974244003396635,
+   "estimate_2_table_pc": 25.980445597905288,
+   "estimate_2_rough_pc": 0.0
+  }
+ }
+}

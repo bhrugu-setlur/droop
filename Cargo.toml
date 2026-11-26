@@ -1,0 +1,19 @@
+[package]
+name = "droop"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.97"
+license = "MIT"
+
+[dependencies]
+faer = { version = "0.24.4", default-features = false, features = ["std", "linalg", "rayon", "sparse", "sparse-linalg"] }
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+signal-hook = "0.3"
+
+# Test builds are optimized: calibration tests render all 6,804 native decks
+# repeatedly, which is several times slower unoptimized. Release is unchanged.
+[profile.test]
+opt-level = 2

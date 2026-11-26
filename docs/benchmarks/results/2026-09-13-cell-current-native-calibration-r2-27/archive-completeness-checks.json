@@ -1,0 +1,18 @@
+{
+  "validator_sha256": "3af0bf8aa01ec926178f5b5a6967fe21d5045c047576000a7ce411e7e6a548ae",
+  "complete_archive_accepted": true,
+  "refusals": [
+    "missing trace.raw",
+    "altered trace.raw",
+    "symlink trace.raw",
+    "missing deck.cir",
+    "altered deck.cir",
+    "symlink deck.cir",
+    "missing summary artifact",
+    "different native summary bytes",
+    "missing returned identity",
+    "wrong raw byte count"
+  ],
+  "native_summary_unchanged": true,
+  "probe_removed": true
+}

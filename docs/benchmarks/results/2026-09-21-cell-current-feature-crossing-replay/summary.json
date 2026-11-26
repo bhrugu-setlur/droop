@@ -1,0 +1,162 @@
+{
+  "mode": "offline retained-trace replay; not native calibration or held-out acceptance",
+  "profile_sha256": "c9f0d2c88965dce0677b415677494c1dcce507ac021eddf7cba9a91ecbfd35e5",
+  "baseline_states": {
+    "validated": 747,
+    "invalid": 9
+  },
+  "production_states": {
+    "validated": 751,
+    "invalid": 5
+  },
+  "recovered": [
+    [
+      65,
+      0,
+      1
+    ],
+    [
+      70,
+      0,
+      0
+    ],
+    [
+      78,
+      0,
+      0
+    ],
+    [
+      82,
+      0,
+      2
+    ]
+  ],
+  "regressions": [],
+  "remaining": [
+    {
+      "case": [
+        52,
+        0,
+        0
+      ],
+      "failures": [
+        "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+      ],
+      "smooth_failure_peaks": [
+        {
+          "fine_current_at_peak_a": -9.848610704293621e-06,
+          "maximum_smooth_difference_a": 2.099916029728209e-06,
+          "peak_knot_difference_a": 2.099916029728209e-06,
+          "peak_time_s": -8.333189586735246e-12
+        }
+      ]
+    },
+    {
+      "case": [
+        55,
+        0,
+        2
+      ],
+      "failures": [
+        "event levels 1/2: case error: jump one-sided current difference exceeds its inclusive budget"
+      ],
+      "smooth_failure_peaks": []
+    },
+    {
+      "case": [
+        70,
+        0,
+        1
+      ],
+      "failures": [
+        "event levels 0/1: case error: smooth current difference exceeds its inclusive budget"
+      ],
+      "smooth_failure_peaks": [
+        {
+          "fine_current_at_peak_a": 4.6031007334464084e-05,
+          "maximum_smooth_difference_a": 1.2601087677610855e-06,
+          "peak_knot_difference_a": 1.2601087677610855e-06,
+          "peak_time_s": 1.0643048761463727e-10
+        }
+      ]
+    },
+    {
+      "case": [
+        70,
+        0,
+        2
+      ],
+      "failures": [
+        "event levels 0/1: case error: smooth current difference exceeds its inclusive budget"
+      ],
+      "smooth_failure_peaks": [
+        {
+          "fine_current_at_peak_a": 4.6143577343781976e-05,
+          "maximum_smooth_difference_a": 1.2217066464443902e-06,
+          "peak_knot_difference_a": 1.2217066464443902e-06,
+          "peak_time_s": 1.0643789457642989e-10
+        }
+      ]
+    },
+    {
+      "case": [
+        78,
+        1,
+        0
+      ],
+      "failures": [
+        "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+      ],
+      "smooth_failure_peaks": [
+        {
+          "fine_current_at_peak_a": 3.908927147854825e-05,
+          "maximum_smooth_difference_a": 1.1564374722237844e-06,
+          "peak_knot_difference_a": 1.1564374722237844e-06,
+          "peak_time_s": 4.3071239676731617e-10
+        }
+      ]
+    }
+  ],
+  "production_matches_complete_prototype_states_and_failures": true,
+  "prototype_ringing_states": {
+    "invalid": 73,
+    "validated": 3
+  },
+  "prototype_ringing_validated": [
+    [
+      15,
+      0,
+      2
+    ],
+    [
+      22,
+      0,
+      2
+    ],
+    [
+      27,
+      1,
+      0
+    ]
+  ],
+  "original_revision12_full_replay_sha256": "a6a7e467f0aa7bab6800bea3e834192a31c5cfa7c9f57a2a2151e09b465c5332",
+  "files": {
+    "prototype-ringing-replay.jsonl": "a5d39f4b3f1bbc3c819819175ba87c707911fe8b923e11210b18f4d4849d3c74",
+    "production-replay.jsonl": "03d4c3641e8eca0144ec41d557cbb8f7ae177e47d09ff3b4fb81e247695c7613",
+    "baseline-states.jsonl": "bbf8ae87797f7fb430bbda8cb3b508de147da17ee6ae1dcba117237dba7ad017",
+    "tested-prototype-helper.rs.txt": "7fb89ea06d72f1cb25842c3556ff133552e9c5ed0422176a6ad92df351ac47b1",
+    "prototype-source-identities.json": "3274c19b0bf7659b68395129484eabf575ca4cf901d8b438712bf30e00a708fc",
+    "source-identities.json": "e40957d616ab2821a0adebe29d958efb659075ae24340f15a9895b4daf396060",
+    "jump-stencil-diagnostic.json": "65938bfa7c829b2a8adc4dd824e432adb653d4755b450b17f1a3366db8ac5e63",
+    "independent-code-review.md": "894b29c6c61a5492dd430b6b6d9fcfda1d0a2d187510042ad41372f219f5b893"
+  },
+  "numerical_helper_matches_ringing_tested_prototype_after_metadata_field_rename": true,
+  "checks": {
+    "rust_passed": 1026,
+    "rust_ignored": 5,
+    "python_passed": 21,
+    "format_and_whitespace": "passed",
+    "full_check_log": "target/check-logs/full-u7oh3n36",
+    "independent_software_review": "no actionable or blocking findings; not native approval"
+  }
+}

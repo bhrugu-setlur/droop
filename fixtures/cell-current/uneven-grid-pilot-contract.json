@@ -1,0 +1,31 @@
+{
+  "format": "powerscope-uneven-grid-pilot-contract-v1",
+  "status": "proposed_calibration_only_design_pilot_not_native_approval",
+  "decision": "user-approved direction, October 23, 2026: uneven grid at fast slew and light load, longer heavy-load window, calibration-only pilot first",
+  "design": "docs/development/uneven-grid-design.md",
+  "label": "uneven-grid-pilot-20261023-r2-1",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "pilot_policy_sha256": "ebbe9740c3b0f7ea4f85cf5b93687998750e51cbcca11aef445641220b87ace0",
+  "deck_matrix_sha256": "1c5798384bc7752cbf1147c56bbe35d27ccc8272449aaadf9820ffaefc3c521c",
+  "events": [
+    1,
+    3,
+    5,
+    12,
+    42
+  ],
+  "conditions": 145,
+  "requests": 1305,
+  "distinct_decks": 795,
+  "within_attempt_reuses": 510,
+  "limits": {
+    "per_child_wall_timeout_s": 120,
+    "total_attempt_wall_timeout_s": 28800,
+    "raw_byte_cap": 50331648,
+    "attempt_byte_cap": 68719476736,
+    "maximum_child_invocations": 1305
+  },
+  "retry_resume_subsets_and_overrides": "forbidden",
+  "claims": "calibration-only design data for grid spacing and window length; no model, calibration, qualification, held-out reference or acceptance result"
+}

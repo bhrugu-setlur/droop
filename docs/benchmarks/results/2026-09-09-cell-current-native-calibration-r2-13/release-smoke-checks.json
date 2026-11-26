@@ -1,0 +1,32 @@
+{
+  "implementation_commit": "d9281f275e311b9446c064ed8c79751e7a4688d2",
+  "runner_sha256": "a60a3051e680c68826bee60f901abf3f569fa3df863f9c3f7cf1288b79633a82",
+  "checks": [
+    {
+      "arguments": [],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "cell_current readiness failed: stage=arguments code=invalid_command: expected the readiness command\n"
+    },
+    {
+      "arguments": [
+        "calibrate"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "cell_current calibrate failed: stage=arguments code=missing_flag: missing required --attempt\n"
+    },
+    {
+      "arguments": [
+        "calibrate",
+        "--inputs",
+        "fixtures/cell-current/input-manifest-r2-calibration.json",
+        "--profile",
+        "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-prepared-provisional.json"
+      ],
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "cell_current calibrate failed: stage=arguments code=missing_flag: missing required --attempt\n"
+    }
+  ]
+}

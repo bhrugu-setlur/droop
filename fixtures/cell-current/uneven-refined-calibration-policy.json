@@ -1,0 +1,16 @@
+{
+  "format": "powerscope-uneven-refined-calibration-policy-v1",
+  "status": "calibration_profile_for_the_refined_uneven_grid_not_held_out_evidence",
+  "decisions": "user choice, November 3, 2026 (docs/development/uneven-grid-refined-sizing.md, option A; plan docs/development/uneven-grid-refined-plan.md): the uneven grid plus the geometric midpoint of each of its five factor-2 slew cells and of every load cell; every other setting is the uneven-grid calibration's",
+  "uneven_grid_policy_sha256": "0a69877f3210ff13a693337f1f7969a70e9931b7afc1211b30f28557268df33c",
+  "input_manifest_sha256": "8182cf6035436b57b32c8e47e3f64987047f605e268d12089dbd112c828ccb74",
+  "base_input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "analysis_window_end_s": 1.6e-8,
+  "final_settling_window_s": [1.5e-8, 1.6e-8],
+  "raw_byte_cap": 50331648,
+  "maximum_samples": 1000000,
+  "recipes": "candidate54 calibration recipe of the same event and role, without its 7 x 7 coordinate overrides, as on the uneven grid",
+  "conditions": 31872,
+  "requests": 286848
+}

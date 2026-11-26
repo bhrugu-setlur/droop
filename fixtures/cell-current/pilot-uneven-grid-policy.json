@@ -1,0 +1,14 @@
+{
+  "format": "powerscope-uneven-grid-pilot-policy-v1",
+  "status": "calibration_only_design_pilot_not_calibration_held_out_or_model_evidence",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "events": [1, 3, 5, 12, 42],
+  "slew_ladder": "legal minimum times sqrt(2)^k for k = 0..10, at minimum load",
+  "load_ladder": "legal minimum times sqrt(2)^k for k = 1..12, at minimum slew",
+  "heavy_points": "uniform-sixths loads 5 and 6 at minimum, center and maximum slew",
+  "analysis_window_end_s": 1.6e-8,
+  "final_settling_window_s": [1.5e-8, 1.6e-8],
+  "recipes": "candidate54 calibration recipe of the same event and role",
+  "requests": 1305
+}

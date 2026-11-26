@@ -1,0 +1,27 @@
+# Independent calibration time/grid/breakpoint review
+
+Date: September 7, 2026
+Reviewer: independent code-review agent, separate from the implementing/building agent
+Reviewed commit: `35d11b7f3505082a18bcaae9f28f867a80835252`
+Comparison base: `18ca453bf5ca456beaf86d3df76b79fd59086117`
+Verdict: **approved** for the reviewed software correction and the documented calibration time/grid and breakpoint amendments. No blocking correctness or scientific-contract findings were identified.
+
+## Scope
+
+This review covers the complete source and contract diff from the previously reviewed calibration build: parsed time-origin provenance, reference-input revalidation, exact profile admission, grid selection, collinear source rendering, regression tests and test-only timeout allowances. I read current project guidance and the readiness-review, calibration-time-grid and calibration-breakpoints amendments, and checked the relevant R2 design requirements. The reviewed snapshot was clean. The prior calibration implementation review remains the baseline; this record does not rewrite its artifact or approve a different commit.
+
+## Findings and contract assessment
+
+The parser continues to align event traces to their measured changed-input 50% crossing. The new opaque parsed proof retains that same finite origin for subsequent validation. Emitted and observed inputs are compared on the same relative axis, using the existing boundary-roundoff rule, instead of adding back an inconsistent nominal origin. The initial raw-input validation, observed-crossing bound, strict sample ordering, breakpoint checks and numerical voltage limits remain enforced. The origin is private parser-owned provenance tied to the raw/context/component identities; callers do not gain a new origin override.
+
+Both new profiles change only the per-event signature grids. I independently compared their parsed contents against the original calibration profile and confirmed all other fields remain identical. The grid-selection procedure uses saved calibration/readiness event traces, not held-out data; the production resampling criterion remains unchanged. The selection audit binds 255 contributing raw identities and records a largest saved-trace residual of approximately 0.249546 microampere. Selection on calibration data before held-out freezing is consistent with the R2 design. This is not evidence that every unmeasured condition will pass.
+
+The breakpoint renderer activates only for the exact new manifest/profile binding. It retains original knots and adds points five femtoseconds on either side of each interior knot, with voltages evaluated on the original piecewise-linear curve. The explicit interval checks and strict Curve construction fail closed if guards cannot fit. The emitted waveform object supplies both the deck and its canonical provenance, and 17-digit scientific formatting retains floating-point values. All refinement levels receive the same source waveform. Supply, slew, load, duration, method, tolerances and maximum timestep settings remain unchanged; no native current samples are removed or adjusted. The numerical-execution change is explicitly documented and bound to new reviewed profile/implementation identities.
+
+Exact admission accepts the original and the two individually identified calibration profiles, while readiness admission remains separate. The active profile is `reference-profile-r2-calibration-breakpoint-provisional.json`, SHA-256 `f629ce6b10047890137a81b59cb12010b5e5e333859ad6b76e41b653303c26a3`, length 4,150,850 bytes, below the existing 4 MiB ceiling. Its 84 grids are finite and strictly increasing, span the unchanged [-8,+8] ns window, and contain 4,140–4,211 points each. I independently verified these properties and all five archived grid-analysis/replay/script identity records. The manifest, native call/storage/time caps, measured READY prerequisite and fail-on-first-error behavior are unchanged. The 60-second allowance changes occur only in synthetic process tests; production limits are unaffected.
+
+## Verification and limitations
+
+I inspected the completed full-check logs in `target/check-logs/full-9zky6rnz`: 927 Rust tests passed, four were intentionally ignored, and all 18 Python tests passed. Added tests cover the measured-origin roundoff on both sides of nominal, exact profile rejection, all 6,804 original/refined-grid decks, and breakpoint waveform/non-input-deck preservation across the complete calibration inventory and all three levels. I independently ran profile/hash/grid comparisons, archive identity checks, a clean-status check and a whitespace check of the reviewed diff; all passed. I did not duplicate the full suite, change the implementation, or launch the simulator.
+
+Native convergence for the breakpoint execution remains to be demonstrated by a new uniquely identified attempt. The proposed simulator sampling mechanism is a reason to test this execution, not proof of its result. Calibration may still stop on refinement, settling, resampling or resource limits, and the code must retain that refusal without relaxing limits. This review is of the stated source commit; the version-2 operator record must separately bind the actual release executable and selected profile. Execution remains subject to current issue/source/tool/readiness/resource checks and the user's continuing calibration authorization. This record makes no held-out accuracy claim and does not authorize held-out references, Task 10, Docker or final-4.

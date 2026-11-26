@@ -1,0 +1,12 @@
+{
+ "windows": 444,
+ "events": 2255284,
+ "rough_ground_rule": "supply triangle less C*V (rising output) or plus C*V (falling)",
+ "counts": {
+  "ground curve": 2061869,
+  "curve on VDD, class left rough on ground": 20298,
+  "rough": 193173
+ },
+ "nodes_with_capacitance": 13980,
+ "total_capacitance_f": 1.01495707e-10
+}

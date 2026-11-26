@@ -1,0 +1,249 @@
+[
+  {
+    "landmark_probes": {},
+    "case": [
+      13,
+      0,
+      4
+    ],
+    "levels": [
+      1,
+      2
+    ],
+    "local_trace_details": [
+      {
+        "level": 0,
+        "origin_s": 1.0000000000000002e-08,
+        "local_samples": 38,
+        "largest_steps": [
+          {
+            "start_s": -8.816538393561349e-14,
+            "end_s": -8.814557999924986e-14,
+            "width_s": 1.9803936363632187e-17,
+            "current_change_a": 1.3611231009291315e-06,
+            "output_start_v": 1.8002572214417039,
+            "output_end_v": 1.8002572222259907
+          },
+          {
+            "start_s": -8.81856838114221e-14,
+            "end_s": -8.816538393561349e-14,
+            "width_s": 2.0299875808610805e-17,
+            "current_change_a": 1.1287012450725688e-06,
+            "output_start_v": 1.8002572205351497,
+            "output_end_v": 1.8002572214417039
+          },
+          {
+            "start_s": -8.814557999924986e-14,
+            "end_s": -8.81186473922431e-14,
+            "width_s": 2.6932607006755006e-17,
+            "current_change_a": -5.688133756140052e-07,
+            "output_start_v": 1.8002572222259907,
+            "output_end_v": 1.8002572232927654
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "origin_s": 1.0000000000000002e-08,
+        "local_samples": 38,
+        "largest_steps": [
+          {
+            "start_s": -8.816529480359377e-14,
+            "end_s": -8.814553787755871e-14,
+            "width_s": 1.9756926035059573e-17,
+            "current_change_a": 1.3913773281645436e-06,
+            "output_start_v": 1.8002572214464316,
+            "output_end_v": 1.8002572222288584
+          },
+          {
+            "start_s": -8.818693177054045e-14,
+            "end_s": -8.816529480359377e-14,
+            "width_s": 2.163696694668847e-17,
+            "current_change_a": 1.0978198468312926e-06,
+            "output_start_v": 1.800257220476498,
+            "output_end_v": 1.8002572214464316
+          },
+          {
+            "start_s": -8.814553787755871e-14,
+            "end_s": -8.811835737775726e-14,
+            "width_s": 2.7180499801447347e-17,
+            "current_change_a": -5.682089180575621e-07,
+            "output_start_v": 1.8002572222288584,
+            "output_end_v": 1.8002572233054541
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "origin_s": 1.0000000000000002e-08,
+        "local_samples": 16,
+        "largest_steps": [
+          {
+            "start_s": -8.846458353258736e-14,
+            "end_s": -8.745797063520717e-14,
+            "width_s": 1.0066128973801877e-15,
+            "current_change_a": 1.3850221186619718e-06,
+            "output_start_v": 1.8002572072664529,
+            "output_end_v": 1.8002572496518512
+          },
+          {
+            "start_s": -8.745797063520717e-14,
+            "end_s": -8.723167151282826e-14,
+            "width_s": 2.262991223789141e-16,
+            "current_change_a": 6.528497622515584e-07,
+            "output_start_v": 1.8002572496518512,
+            "output_end_v": 1.8002572586006111
+          },
+          {
+            "start_s": -8.723167151282826e-14,
+            "end_s": -8.717832337768746e-14,
+            "width_s": 5.334813514079699e-17,
+            "current_change_a": -1.0611596774689558e-07,
+            "output_start_v": 1.8002572586006111,
+            "output_end_v": 1.8002572607100231
+          }
+        ]
+      }
+    ],
+    "unshifted_local_maximum_a": 2.0500614588902933e-06,
+    "exploratory_best_translation_s": 6.060949999999999e-16,
+    "exploratory_best_translation_residual_a": 1.2161212389753714e-06,
+    "caveat": "Error-minimizing translation is a diagnostic only; it is not permitted production alignment and does not establish an official pass."
+  },
+  {
+    "landmark_probes": {
+      "current_minimum": {
+        "times_s": [
+          1.630850325451666e-10,
+          1.6308538224429548e-10
+        ],
+        "shift_s": 3.496991288801854e-16,
+        "local_maximum_a": 1.0177993171484406e-06
+      },
+      "existing_half_amplitude_crossing": {
+        "times_s": [
+          1.630850316105242e-10,
+          1.6308538212341606e-10
+        ],
+        "shift_s": 3.50512891847721e-16,
+        "local_maximum_a": 6.558518186248387e-07
+      },
+      "output_zero_crossing": {
+        "times_s": [
+          1.6308503150880452e-10,
+          1.630853820532567e-10
+        ],
+        "shift_s": 3.5054445217436054e-16,
+        "local_maximum_a": 6.938271114775697e-07
+      }
+    },
+    "case": [
+      27,
+      2,
+      0
+    ],
+    "levels": [
+      0,
+      1
+    ],
+    "local_trace_details": [
+      {
+        "level": 0,
+        "origin_s": 1e-08,
+        "local_samples": 64,
+        "largest_steps": [
+          {
+            "start_s": 1.6308503173516652e-10,
+            "end_s": 1.630850325451666e-10,
+            "width_s": 8.100000712303013e-19,
+            "current_change_a": -6.011128473828493e-07,
+            "output_start_v": 1.121366486350015e-09,
+            "output_end_v": 5.011378735957018e-09
+          },
+          {
+            "start_s": 1.6308503124230088e-10,
+            "end_s": 1.6308503173516652e-10,
+            "width_s": 4.928656418223709e-19,
+            "current_change_a": -5.93045734254592e-07,
+            "output_start_v": -1.320222500938261e-09,
+            "output_end_v": 1.121366486350015e-09
+          },
+          {
+            "start_s": 1.630850325451666e-10,
+            "end_s": 1.6308503280754994e-10,
+            "width_s": 2.623833446630455e-19,
+            "current_change_a": 2.944961744619711e-07,
+            "output_start_v": 5.011378735957018e-09,
+            "output_end_v": 6.271457576951542e-09
+          }
+        ]
+      },
+      {
+        "level": 1,
+        "origin_s": 1e-08,
+        "local_samples": 53,
+        "largest_steps": [
+          {
+            "start_s": 1.6308538206296756e-10,
+            "end_s": 1.6308538224429548e-10,
+            "width_s": 1.813279164389743e-19,
+            "current_change_a": -1.2025766312168216e-06,
+            "output_start_v": 4.9328800477029597e-11,
+            "output_end_v": 9.202351158885422e-10
+          },
+          {
+            "start_s": 1.6308538224429548e-10,
+            "end_s": 1.6308538238240982e-10,
+            "width_s": 1.3811434687797903e-19,
+            "current_change_a": 3.4483179315761514e-07,
+            "output_start_v": 9.202351158885422e-10,
+            "output_end_v": 1.5835881107098001e-09
+          },
+          {
+            "start_s": 1.6308538178869432e-10,
+            "end_s": 1.6308538206296756e-10,
+            "width_s": 2.742732387878827e-19,
+            "current_change_a": -4.220434334772775e-08,
+            "output_start_v": -1.3439100884432e-09,
+            "output_end_v": 4.9328800477029597e-11
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "origin_s": 1e-08,
+        "local_samples": 59,
+        "largest_steps": [
+          {
+            "start_s": 1.6308562358429109e-10,
+            "end_s": 1.6308562383288533e-10,
+            "width_s": 2.485942438517865e-19,
+            "current_change_a": -9.331793333126103e-07,
+            "output_start_v": 3.8620597288559583e-10,
+            "output_end_v": 1.5802575273144608e-09
+          },
+          {
+            "start_s": 1.6308562383288533e-10,
+            "end_s": 1.6308562403024235e-10,
+            "width_s": 1.9735702234902687e-19,
+            "current_change_a": 2.6575722009114614e-07,
+            "output_start_v": 1.5802575273144608e-09,
+            "output_end_v": 2.5282028019451575e-09
+          },
+          {
+            "start_s": 1.630856231449126e-10,
+            "end_s": 1.6308562358429109e-10,
+            "width_s": 4.39378489053467e-19,
+            "current_change_a": -2.325606169652588e-07,
+            "output_start_v": -1.827467893197857e-09,
+            "output_end_v": 3.8620597288559583e-10
+          }
+        ]
+      }
+    ],
+    "unshifted_local_maximum_a": 1.1940526910634832e-06,
+    "exploratory_best_translation_s": 3.5034562499999996e-16,
+    "exploratory_best_translation_residual_a": 5.299854063993496e-07,
+    "caveat": "Error-minimizing translation is a diagnostic only; it is not permitted production alignment and does not establish an official pass."
+  }
+]

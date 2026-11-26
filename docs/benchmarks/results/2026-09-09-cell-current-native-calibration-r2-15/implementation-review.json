@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "implementation_commit": "b8ea11bb690a22c37e6a88fcfe5ddb9d3fad67c4",
+  "independent_code_review_sha256": "abd26b9a335d4848b1764fd92dbecac8f38ca844be97b19922ea8cfd5a2b85ef",
+  "reviewer": "independent",
+  "verdict": "approved",
+  "native_recipe_spec_sha256": "78440f85e979c690bb2f35cd0782546f5a21e77ffd412e9f107fafcec5d5456a",
+  "native_recipe_approval_sha256": "46775f67adde07e350887f7b11e9e042f323d8d5cb185cc8fe578b0ce5f87ebd",
+  "reviewed_non_build_untracked_allowlist": [],
+  "run_identity": {
+    "input_manifest_sha256": "079305df3531e00ff2daae499ad42e24826a5f117af325f5e591624b997a25a3",
+    "profile_sha256": "f7fa111fb0e2a5c5d0cc953574c1ce06ee3e3c0c338cea4cd5376c84fb66bef3",
+    "native_tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+    "executable_sha256": "95986681724bdb0f9b7276daf7891f615f0ebeef7254016b52cb14a40295f4a7",
+    "executable_byte_len": 2562384
+  }
+}

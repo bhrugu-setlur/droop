@@ -1,0 +1,29 @@
+{
+  "closure_verified": true,
+  "streams": [
+    {
+      "byte_cap": 1048576,
+      "eof": true,
+      "error": null,
+      "observed_bytes": 16,
+      "observed_sha256": "bfc85091e4d604957cd1ca777f16378e71c51077da7085742cf9bc3b8acbb862",
+      "overflow": false,
+      "path": "runner-stdout.txt",
+      "retained_bytes": 16,
+      "retained_sha256": "bfc85091e4d604957cd1ca777f16378e71c51077da7085742cf9bc3b8acbb862",
+      "truncated": false
+    },
+    {
+      "byte_cap": 1048576,
+      "eof": true,
+      "error": null,
+      "observed_bytes": 0,
+      "observed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "overflow": false,
+      "path": "runner-stderr.txt",
+      "retained_bytes": 0,
+      "retained_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    }
+  ]
+}

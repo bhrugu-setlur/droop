@@ -1,0 +1,423 @@
+* PowerScope fixture B - 10x10 PDN mesh, transient droop
+* FROZEN 2026-08-20. Do not edit: this file is gate evidence.
+* 10x10 mesh, R_seg=1.0 ohm, C_node=200 pF, straps on row 0 via 0.2 ohm, 5 loads x 20 mA
+
+Vdd vdd 0 DC 1.8
+
+* Supply straps along the top edge (row 0)
+Rstrap0 vdd n0_0 0.2
+Rstrap1 vdd n0_1 0.2
+Rstrap2 vdd n0_2 0.2
+Rstrap3 vdd n0_3 0.2
+Rstrap4 vdd n0_4 0.2
+Rstrap5 vdd n0_5 0.2
+Rstrap6 vdd n0_6 0.2
+Rstrap7 vdd n0_7 0.2
+Rstrap8 vdd n0_8 0.2
+Rstrap9 vdd n0_9 0.2
+
+* Horizontal mesh segments
+Rh0_0 n0_0 n0_1 1.0
+Rh0_1 n0_1 n0_2 1.0
+Rh0_2 n0_2 n0_3 1.0
+Rh0_3 n0_3 n0_4 1.0
+Rh0_4 n0_4 n0_5 1.0
+Rh0_5 n0_5 n0_6 1.0
+Rh0_6 n0_6 n0_7 1.0
+Rh0_7 n0_7 n0_8 1.0
+Rh0_8 n0_8 n0_9 1.0
+Rh1_0 n1_0 n1_1 1.0
+Rh1_1 n1_1 n1_2 1.0
+Rh1_2 n1_2 n1_3 1.0
+Rh1_3 n1_3 n1_4 1.0
+Rh1_4 n1_4 n1_5 1.0
+Rh1_5 n1_5 n1_6 1.0
+Rh1_6 n1_6 n1_7 1.0
+Rh1_7 n1_7 n1_8 1.0
+Rh1_8 n1_8 n1_9 1.0
+Rh2_0 n2_0 n2_1 1.0
+Rh2_1 n2_1 n2_2 1.0
+Rh2_2 n2_2 n2_3 1.0
+Rh2_3 n2_3 n2_4 1.0
+Rh2_4 n2_4 n2_5 1.0
+Rh2_5 n2_5 n2_6 1.0
+Rh2_6 n2_6 n2_7 1.0
+Rh2_7 n2_7 n2_8 1.0
+Rh2_8 n2_8 n2_9 1.0
+Rh3_0 n3_0 n3_1 1.0
+Rh3_1 n3_1 n3_2 1.0
+Rh3_2 n3_2 n3_3 1.0
+Rh3_3 n3_3 n3_4 1.0
+Rh3_4 n3_4 n3_5 1.0
+Rh3_5 n3_5 n3_6 1.0
+Rh3_6 n3_6 n3_7 1.0
+Rh3_7 n3_7 n3_8 1.0
+Rh3_8 n3_8 n3_9 1.0
+Rh4_0 n4_0 n4_1 1.0
+Rh4_1 n4_1 n4_2 1.0
+Rh4_2 n4_2 n4_3 1.0
+Rh4_3 n4_3 n4_4 1.0
+Rh4_4 n4_4 n4_5 1.0
+Rh4_5 n4_5 n4_6 1.0
+Rh4_6 n4_6 n4_7 1.0
+Rh4_7 n4_7 n4_8 1.0
+Rh4_8 n4_8 n4_9 1.0
+Rh5_0 n5_0 n5_1 1.0
+Rh5_1 n5_1 n5_2 1.0
+Rh5_2 n5_2 n5_3 1.0
+Rh5_3 n5_3 n5_4 1.0
+Rh5_4 n5_4 n5_5 1.0
+Rh5_5 n5_5 n5_6 1.0
+Rh5_6 n5_6 n5_7 1.0
+Rh5_7 n5_7 n5_8 1.0
+Rh5_8 n5_8 n5_9 1.0
+Rh6_0 n6_0 n6_1 1.0
+Rh6_1 n6_1 n6_2 1.0
+Rh6_2 n6_2 n6_3 1.0
+Rh6_3 n6_3 n6_4 1.0
+Rh6_4 n6_4 n6_5 1.0
+Rh6_5 n6_5 n6_6 1.0
+Rh6_6 n6_6 n6_7 1.0
+Rh6_7 n6_7 n6_8 1.0
+Rh6_8 n6_8 n6_9 1.0
+Rh7_0 n7_0 n7_1 1.0
+Rh7_1 n7_1 n7_2 1.0
+Rh7_2 n7_2 n7_3 1.0
+Rh7_3 n7_3 n7_4 1.0
+Rh7_4 n7_4 n7_5 1.0
+Rh7_5 n7_5 n7_6 1.0
+Rh7_6 n7_6 n7_7 1.0
+Rh7_7 n7_7 n7_8 1.0
+Rh7_8 n7_8 n7_9 1.0
+Rh8_0 n8_0 n8_1 1.0
+Rh8_1 n8_1 n8_2 1.0
+Rh8_2 n8_2 n8_3 1.0
+Rh8_3 n8_3 n8_4 1.0
+Rh8_4 n8_4 n8_5 1.0
+Rh8_5 n8_5 n8_6 1.0
+Rh8_6 n8_6 n8_7 1.0
+Rh8_7 n8_7 n8_8 1.0
+Rh8_8 n8_8 n8_9 1.0
+Rh9_0 n9_0 n9_1 1.0
+Rh9_1 n9_1 n9_2 1.0
+Rh9_2 n9_2 n9_3 1.0
+Rh9_3 n9_3 n9_4 1.0
+Rh9_4 n9_4 n9_5 1.0
+Rh9_5 n9_5 n9_6 1.0
+Rh9_6 n9_6 n9_7 1.0
+Rh9_7 n9_7 n9_8 1.0
+Rh9_8 n9_8 n9_9 1.0
+
+* Vertical mesh segments
+Rv0_0 n0_0 n1_0 1.0
+Rv0_1 n0_1 n1_1 1.0
+Rv0_2 n0_2 n1_2 1.0
+Rv0_3 n0_3 n1_3 1.0
+Rv0_4 n0_4 n1_4 1.0
+Rv0_5 n0_5 n1_5 1.0
+Rv0_6 n0_6 n1_6 1.0
+Rv0_7 n0_7 n1_7 1.0
+Rv0_8 n0_8 n1_8 1.0
+Rv0_9 n0_9 n1_9 1.0
+Rv1_0 n1_0 n2_0 1.0
+Rv1_1 n1_1 n2_1 1.0
+Rv1_2 n1_2 n2_2 1.0
+Rv1_3 n1_3 n2_3 1.0
+Rv1_4 n1_4 n2_4 1.0
+Rv1_5 n1_5 n2_5 1.0
+Rv1_6 n1_6 n2_6 1.0
+Rv1_7 n1_7 n2_7 1.0
+Rv1_8 n1_8 n2_8 1.0
+Rv1_9 n1_9 n2_9 1.0
+Rv2_0 n2_0 n3_0 1.0
+Rv2_1 n2_1 n3_1 1.0
+Rv2_2 n2_2 n3_2 1.0
+Rv2_3 n2_3 n3_3 1.0
+Rv2_4 n2_4 n3_4 1.0
+Rv2_5 n2_5 n3_5 1.0
+Rv2_6 n2_6 n3_6 1.0
+Rv2_7 n2_7 n3_7 1.0
+Rv2_8 n2_8 n3_8 1.0
+Rv2_9 n2_9 n3_9 1.0
+Rv3_0 n3_0 n4_0 1.0
+Rv3_1 n3_1 n4_1 1.0
+Rv3_2 n3_2 n4_2 1.0
+Rv3_3 n3_3 n4_3 1.0
+Rv3_4 n3_4 n4_4 1.0
+Rv3_5 n3_5 n4_5 1.0
+Rv3_6 n3_6 n4_6 1.0
+Rv3_7 n3_7 n4_7 1.0
+Rv3_8 n3_8 n4_8 1.0
+Rv3_9 n3_9 n4_9 1.0
+Rv4_0 n4_0 n5_0 1.0
+Rv4_1 n4_1 n5_1 1.0
+Rv4_2 n4_2 n5_2 1.0
+Rv4_3 n4_3 n5_3 1.0
+Rv4_4 n4_4 n5_4 1.0
+Rv4_5 n4_5 n5_5 1.0
+Rv4_6 n4_6 n5_6 1.0
+Rv4_7 n4_7 n5_7 1.0
+Rv4_8 n4_8 n5_8 1.0
+Rv4_9 n4_9 n5_9 1.0
+Rv5_0 n5_0 n6_0 1.0
+Rv5_1 n5_1 n6_1 1.0
+Rv5_2 n5_2 n6_2 1.0
+Rv5_3 n5_3 n6_3 1.0
+Rv5_4 n5_4 n6_4 1.0
+Rv5_5 n5_5 n6_5 1.0
+Rv5_6 n5_6 n6_6 1.0
+Rv5_7 n5_7 n6_7 1.0
+Rv5_8 n5_8 n6_8 1.0
+Rv5_9 n5_9 n6_9 1.0
+Rv6_0 n6_0 n7_0 1.0
+Rv6_1 n6_1 n7_1 1.0
+Rv6_2 n6_2 n7_2 1.0
+Rv6_3 n6_3 n7_3 1.0
+Rv6_4 n6_4 n7_4 1.0
+Rv6_5 n6_5 n7_5 1.0
+Rv6_6 n6_6 n7_6 1.0
+Rv6_7 n6_7 n7_7 1.0
+Rv6_8 n6_8 n7_8 1.0
+Rv6_9 n6_9 n7_9 1.0
+Rv7_0 n7_0 n8_0 1.0
+Rv7_1 n7_1 n8_1 1.0
+Rv7_2 n7_2 n8_2 1.0
+Rv7_3 n7_3 n8_3 1.0
+Rv7_4 n7_4 n8_4 1.0
+Rv7_5 n7_5 n8_5 1.0
+Rv7_6 n7_6 n8_6 1.0
+Rv7_7 n7_7 n8_7 1.0
+Rv7_8 n7_8 n8_8 1.0
+Rv7_9 n7_9 n8_9 1.0
+Rv8_0 n8_0 n9_0 1.0
+Rv8_1 n8_1 n9_1 1.0
+Rv8_2 n8_2 n9_2 1.0
+Rv8_3 n8_3 n9_3 1.0
+Rv8_4 n8_4 n9_4 1.0
+Rv8_5 n8_5 n9_5 1.0
+Rv8_6 n8_6 n9_6 1.0
+Rv8_7 n8_7 n9_7 1.0
+Rv8_8 n8_8 n9_8 1.0
+Rv8_9 n8_9 n9_9 1.0
+
+* Per-node decoupling capacitance
+C0_0 n0_0 0 200p
+C0_1 n0_1 0 200p
+C0_2 n0_2 0 200p
+C0_3 n0_3 0 200p
+C0_4 n0_4 0 200p
+C0_5 n0_5 0 200p
+C0_6 n0_6 0 200p
+C0_7 n0_7 0 200p
+C0_8 n0_8 0 200p
+C0_9 n0_9 0 200p
+C1_0 n1_0 0 200p
+C1_1 n1_1 0 200p
+C1_2 n1_2 0 200p
+C1_3 n1_3 0 200p
+C1_4 n1_4 0 200p
+C1_5 n1_5 0 200p
+C1_6 n1_6 0 200p
+C1_7 n1_7 0 200p
+C1_8 n1_8 0 200p
+C1_9 n1_9 0 200p
+C2_0 n2_0 0 200p
+C2_1 n2_1 0 200p
+C2_2 n2_2 0 200p
+C2_3 n2_3 0 200p
+C2_4 n2_4 0 200p
+C2_5 n2_5 0 200p
+C2_6 n2_6 0 200p
+C2_7 n2_7 0 200p
+C2_8 n2_8 0 200p
+C2_9 n2_9 0 200p
+C3_0 n3_0 0 200p
+C3_1 n3_1 0 200p
+C3_2 n3_2 0 200p
+C3_3 n3_3 0 200p
+C3_4 n3_4 0 200p
+C3_5 n3_5 0 200p
+C3_6 n3_6 0 200p
+C3_7 n3_7 0 200p
+C3_8 n3_8 0 200p
+C3_9 n3_9 0 200p
+C4_0 n4_0 0 200p
+C4_1 n4_1 0 200p
+C4_2 n4_2 0 200p
+C4_3 n4_3 0 200p
+C4_4 n4_4 0 200p
+C4_5 n4_5 0 200p
+C4_6 n4_6 0 200p
+C4_7 n4_7 0 200p
+C4_8 n4_8 0 200p
+C4_9 n4_9 0 200p
+C5_0 n5_0 0 200p
+C5_1 n5_1 0 200p
+C5_2 n5_2 0 200p
+C5_3 n5_3 0 200p
+C5_4 n5_4 0 200p
+C5_5 n5_5 0 200p
+C5_6 n5_6 0 200p
+C5_7 n5_7 0 200p
+C5_8 n5_8 0 200p
+C5_9 n5_9 0 200p
+C6_0 n6_0 0 200p
+C6_1 n6_1 0 200p
+C6_2 n6_2 0 200p
+C6_3 n6_3 0 200p
+C6_4 n6_4 0 200p
+C6_5 n6_5 0 200p
+C6_6 n6_6 0 200p
+C6_7 n6_7 0 200p
+C6_8 n6_8 0 200p
+C6_9 n6_9 0 200p
+C7_0 n7_0 0 200p
+C7_1 n7_1 0 200p
+C7_2 n7_2 0 200p
+C7_3 n7_3 0 200p
+C7_4 n7_4 0 200p
+C7_5 n7_5 0 200p
+C7_6 n7_6 0 200p
+C7_7 n7_7 0 200p
+C7_8 n7_8 0 200p
+C7_9 n7_9 0 200p
+C8_0 n8_0 0 200p
+C8_1 n8_1 0 200p
+C8_2 n8_2 0 200p
+C8_3 n8_3 0 200p
+C8_4 n8_4 0 200p
+C8_5 n8_5 0 200p
+C8_6 n8_6 0 200p
+C8_7 n8_7 0 200p
+C8_8 n8_8 0 200p
+C8_9 n8_9 0 200p
+C9_0 n9_0 0 200p
+C9_1 n9_1 0 200p
+C9_2 n9_2 0 200p
+C9_3 n9_3 0 200p
+C9_4 n9_4 0 200p
+C9_5 n9_5 0 200p
+C9_6 n9_6 0 200p
+C9_7 n9_7 0 200p
+C9_8 n9_8 0 200p
+C9_9 n9_9 0 200p
+
+* Pulsed switching loads
+Il0 n7_3 0 PULSE(0 0.02 200p 100p 100p 300p 2n)
+Il1 n7_4 0 PULSE(0 0.02 200p 100p 100p 300p 2n)
+Il2 n8_4 0 PULSE(0 0.02 200p 100p 100p 300p 2n)
+Il3 n8_5 0 PULSE(0 0.02 200p 100p 100p 300p 2n)
+Il4 n9_4 0 PULSE(0 0.02 200p 100p 100p 300p 2n)
+
+* Converged reference: tightest tolerances, trapezoidal integration.
+* The reference is NOT configured to imitate backward Euler --
+* PowerScope must match the true solution, not a matching error.
+.options method=trap reltol=1e-7 abstol=1e-14 vntol=1e-11 trtol=1
+.tran 0.02p 1.5n
+.control
+run
+* Peak droop and its time at every mesh node. The full waveform is
+* not dumped: it is hundreds of megabytes and the metric needs only
+* these two numbers per node.
+meas tran vmin_0_0 MIN v(n0_0) from=0 to=1.5n
+meas tran vmin_0_1 MIN v(n0_1) from=0 to=1.5n
+meas tran vmin_0_2 MIN v(n0_2) from=0 to=1.5n
+meas tran vmin_0_3 MIN v(n0_3) from=0 to=1.5n
+meas tran vmin_0_4 MIN v(n0_4) from=0 to=1.5n
+meas tran vmin_0_5 MIN v(n0_5) from=0 to=1.5n
+meas tran vmin_0_6 MIN v(n0_6) from=0 to=1.5n
+meas tran vmin_0_7 MIN v(n0_7) from=0 to=1.5n
+meas tran vmin_0_8 MIN v(n0_8) from=0 to=1.5n
+meas tran vmin_0_9 MIN v(n0_9) from=0 to=1.5n
+meas tran vmin_1_0 MIN v(n1_0) from=0 to=1.5n
+meas tran vmin_1_1 MIN v(n1_1) from=0 to=1.5n
+meas tran vmin_1_2 MIN v(n1_2) from=0 to=1.5n
+meas tran vmin_1_3 MIN v(n1_3) from=0 to=1.5n
+meas tran vmin_1_4 MIN v(n1_4) from=0 to=1.5n
+meas tran vmin_1_5 MIN v(n1_5) from=0 to=1.5n
+meas tran vmin_1_6 MIN v(n1_6) from=0 to=1.5n
+meas tran vmin_1_7 MIN v(n1_7) from=0 to=1.5n
+meas tran vmin_1_8 MIN v(n1_8) from=0 to=1.5n
+meas tran vmin_1_9 MIN v(n1_9) from=0 to=1.5n
+meas tran vmin_2_0 MIN v(n2_0) from=0 to=1.5n
+meas tran vmin_2_1 MIN v(n2_1) from=0 to=1.5n
+meas tran vmin_2_2 MIN v(n2_2) from=0 to=1.5n
+meas tran vmin_2_3 MIN v(n2_3) from=0 to=1.5n
+meas tran vmin_2_4 MIN v(n2_4) from=0 to=1.5n
+meas tran vmin_2_5 MIN v(n2_5) from=0 to=1.5n
+meas tran vmin_2_6 MIN v(n2_6) from=0 to=1.5n
+meas tran vmin_2_7 MIN v(n2_7) from=0 to=1.5n
+meas tran vmin_2_8 MIN v(n2_8) from=0 to=1.5n
+meas tran vmin_2_9 MIN v(n2_9) from=0 to=1.5n
+meas tran vmin_3_0 MIN v(n3_0) from=0 to=1.5n
+meas tran vmin_3_1 MIN v(n3_1) from=0 to=1.5n
+meas tran vmin_3_2 MIN v(n3_2) from=0 to=1.5n
+meas tran vmin_3_3 MIN v(n3_3) from=0 to=1.5n
+meas tran vmin_3_4 MIN v(n3_4) from=0 to=1.5n
+meas tran vmin_3_5 MIN v(n3_5) from=0 to=1.5n
+meas tran vmin_3_6 MIN v(n3_6) from=0 to=1.5n
+meas tran vmin_3_7 MIN v(n3_7) from=0 to=1.5n
+meas tran vmin_3_8 MIN v(n3_8) from=0 to=1.5n
+meas tran vmin_3_9 MIN v(n3_9) from=0 to=1.5n
+meas tran vmin_4_0 MIN v(n4_0) from=0 to=1.5n
+meas tran vmin_4_1 MIN v(n4_1) from=0 to=1.5n
+meas tran vmin_4_2 MIN v(n4_2) from=0 to=1.5n
+meas tran vmin_4_3 MIN v(n4_3) from=0 to=1.5n
+meas tran vmin_4_4 MIN v(n4_4) from=0 to=1.5n
+meas tran vmin_4_5 MIN v(n4_5) from=0 to=1.5n
+meas tran vmin_4_6 MIN v(n4_6) from=0 to=1.5n
+meas tran vmin_4_7 MIN v(n4_7) from=0 to=1.5n
+meas tran vmin_4_8 MIN v(n4_8) from=0 to=1.5n
+meas tran vmin_4_9 MIN v(n4_9) from=0 to=1.5n
+meas tran vmin_5_0 MIN v(n5_0) from=0 to=1.5n
+meas tran vmin_5_1 MIN v(n5_1) from=0 to=1.5n
+meas tran vmin_5_2 MIN v(n5_2) from=0 to=1.5n
+meas tran vmin_5_3 MIN v(n5_3) from=0 to=1.5n
+meas tran vmin_5_4 MIN v(n5_4) from=0 to=1.5n
+meas tran vmin_5_5 MIN v(n5_5) from=0 to=1.5n
+meas tran vmin_5_6 MIN v(n5_6) from=0 to=1.5n
+meas tran vmin_5_7 MIN v(n5_7) from=0 to=1.5n
+meas tran vmin_5_8 MIN v(n5_8) from=0 to=1.5n
+meas tran vmin_5_9 MIN v(n5_9) from=0 to=1.5n
+meas tran vmin_6_0 MIN v(n6_0) from=0 to=1.5n
+meas tran vmin_6_1 MIN v(n6_1) from=0 to=1.5n
+meas tran vmin_6_2 MIN v(n6_2) from=0 to=1.5n
+meas tran vmin_6_3 MIN v(n6_3) from=0 to=1.5n
+meas tran vmin_6_4 MIN v(n6_4) from=0 to=1.5n
+meas tran vmin_6_5 MIN v(n6_5) from=0 to=1.5n
+meas tran vmin_6_6 MIN v(n6_6) from=0 to=1.5n
+meas tran vmin_6_7 MIN v(n6_7) from=0 to=1.5n
+meas tran vmin_6_8 MIN v(n6_8) from=0 to=1.5n
+meas tran vmin_6_9 MIN v(n6_9) from=0 to=1.5n
+meas tran vmin_7_0 MIN v(n7_0) from=0 to=1.5n
+meas tran vmin_7_1 MIN v(n7_1) from=0 to=1.5n
+meas tran vmin_7_2 MIN v(n7_2) from=0 to=1.5n
+meas tran vmin_7_3 MIN v(n7_3) from=0 to=1.5n
+meas tran vmin_7_4 MIN v(n7_4) from=0 to=1.5n
+meas tran vmin_7_5 MIN v(n7_5) from=0 to=1.5n
+meas tran vmin_7_6 MIN v(n7_6) from=0 to=1.5n
+meas tran vmin_7_7 MIN v(n7_7) from=0 to=1.5n
+meas tran vmin_7_8 MIN v(n7_8) from=0 to=1.5n
+meas tran vmin_7_9 MIN v(n7_9) from=0 to=1.5n
+meas tran vmin_8_0 MIN v(n8_0) from=0 to=1.5n
+meas tran vmin_8_1 MIN v(n8_1) from=0 to=1.5n
+meas tran vmin_8_2 MIN v(n8_2) from=0 to=1.5n
+meas tran vmin_8_3 MIN v(n8_3) from=0 to=1.5n
+meas tran vmin_8_4 MIN v(n8_4) from=0 to=1.5n
+meas tran vmin_8_5 MIN v(n8_5) from=0 to=1.5n
+meas tran vmin_8_6 MIN v(n8_6) from=0 to=1.5n
+meas tran vmin_8_7 MIN v(n8_7) from=0 to=1.5n
+meas tran vmin_8_8 MIN v(n8_8) from=0 to=1.5n
+meas tran vmin_8_9 MIN v(n8_9) from=0 to=1.5n
+meas tran vmin_9_0 MIN v(n9_0) from=0 to=1.5n
+meas tran vmin_9_1 MIN v(n9_1) from=0 to=1.5n
+meas tran vmin_9_2 MIN v(n9_2) from=0 to=1.5n
+meas tran vmin_9_3 MIN v(n9_3) from=0 to=1.5n
+meas tran vmin_9_4 MIN v(n9_4) from=0 to=1.5n
+meas tran vmin_9_5 MIN v(n9_5) from=0 to=1.5n
+meas tran vmin_9_6 MIN v(n9_6) from=0 to=1.5n
+meas tran vmin_9_7 MIN v(n9_7) from=0 to=1.5n
+meas tran vmin_9_8 MIN v(n9_8) from=0 to=1.5n
+meas tran vmin_9_9 MIN v(n9_9) from=0 to=1.5n
+.endc
+.end

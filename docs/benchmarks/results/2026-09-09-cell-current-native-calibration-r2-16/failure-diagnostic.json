@@ -1,0 +1,18 @@
+{
+  "call": "call-0460",
+  "condition_index": 51,
+  "event": 5,
+  "cell": "sky130_fd_sc_hd__nand2_1",
+  "transition": "A fall; B high",
+  "slew_index": 2,
+  "load_index": 0,
+  "level": 1,
+  "validated_proof": false,
+  "native_stderr": "doAnalyses: TRAN:  Timestep too small; time = 8.75e-09, timestep = 6.25e-25: trouble with node \"v_in_b#branch\"\n\n\nrun simulation(s) aborted\nError: incomplete or empty netlist\n       or no \".plot\", \".print\", or \".fourier\" lines in batch mode;\nno simulations run!\n",
+  "partial_raw_last_time_s": 8.749999999999999e-09,
+  "partial_raw_rows": 19205,
+  "effective_chgtol_c": 5e-23,
+  "effective_itl4": 100,
+  "cause": "Unresolved: retained diagnostics do not distinguish nonlinear iteration failure from truncation-error step rejection.",
+  "comparison_with_attempt15": "Call459 and failed call460 Values sections are byte-identical; observed ITL4 changed from10 to100. This change did not alter this failure."
+}

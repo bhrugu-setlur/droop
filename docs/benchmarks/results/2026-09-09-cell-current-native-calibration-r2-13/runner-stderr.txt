@@ -1,0 +1,1 @@
+cell_current calibrate blocked: "case error: control refinement maximum current difference exceeds its inclusive budget"

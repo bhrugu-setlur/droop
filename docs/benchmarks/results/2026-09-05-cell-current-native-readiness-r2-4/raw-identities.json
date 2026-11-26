@@ -1,0 +1,47 @@
+[
+  {
+    "relative_path": "native/call-0000/trace.raw.gz",
+    "uncompressed_sha256": "671fa2d1d552cd1f839a4eaa3ac49f645f1244c2631f1f5f6d861eee3e8bb268",
+    "uncompressed_byte_len": 1933419
+  },
+  {
+    "relative_path": "native/call-0001/trace.raw.gz",
+    "uncompressed_sha256": "1cea4c85ffb046d204729f1805186dba5597ef64e69af6251516417219c01c6e",
+    "uncompressed_byte_len": 3876268
+  },
+  {
+    "relative_path": "native/call-0002/trace.raw.gz",
+    "uncompressed_sha256": "6b2e00b17628127183ec511d011702d9e8119aef58cdcc79931eff8b131c4037",
+    "uncompressed_byte_len": 7761644
+  },
+  {
+    "relative_path": "native/call-0003/trace.raw.gz",
+    "uncompressed_sha256": "f0576c3b570dc9924ed6941da63fa7b7966e65bd57683d11f89feff0ed3c0f65",
+    "uncompressed_byte_len": 1934032
+  },
+  {
+    "relative_path": "native/call-0004/trace.raw.gz",
+    "uncompressed_sha256": "55d699cd098a03819f43438bbbe97c37a3e18f3180a20df680975d664b003df9",
+    "uncompressed_byte_len": 3878032
+  },
+  {
+    "relative_path": "native/call-0005/trace.raw.gz",
+    "uncompressed_sha256": "1410f7099f71c2388950356f92e2950810db6f3972ab2d3954dddf05f051be06",
+    "uncompressed_byte_len": 7766032
+  },
+  {
+    "relative_path": "native/call-0006/trace.raw.gz",
+    "uncompressed_sha256": "f0cfa931220a45f8f590076aa10437116498855473bfe9b49ec24bf4dc2f42a5",
+    "uncompressed_byte_len": 1934881
+  },
+  {
+    "relative_path": "native/call-0007/trace.raw.gz",
+    "uncompressed_sha256": "64bd12d506e3be538abfe9215294045e76ff50f299f1ea2c7b11de0557b0206e",
+    "uncompressed_byte_len": 3878656
+  },
+  {
+    "relative_path": "native/call-0008/trace.raw.gz",
+    "uncompressed_sha256": "37cc5a67b6b9d7d9c24d533d15f896c8cb38e95d4191b564cab8bcaa2f8480f1",
+    "uncompressed_byte_len": 7766636
+  }
+]

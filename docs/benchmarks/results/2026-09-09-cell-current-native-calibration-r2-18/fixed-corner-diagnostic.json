@@ -1,0 +1,85 @@
+{
+  "method": "Diagnostic only: the unchanged \u00b10.5/\u00b11fs extrapolation evaluated at prescribed input corners instead of sample-cluster midpoints. The excluded-band raw comparison is diagnostic, not an acceptance result.",
+  "rows": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "diagnostic_raw_maximum_outside_fixed_half_fs_bands_a": 1.5764414617078877e-07,
+      "maximum_at_relative_s": 7.376337628468573e-11,
+      "fixed_corner_limits": [
+        {
+          "corner_relative_s": -8.333333333333334e-12,
+          "left_right_a": [
+            [
+              6.781720816668581e-10,
+              -3.4883739417115726e-06
+            ],
+            [
+              6.781719601341459e-10,
+              -3.4883738482218493e-06
+            ]
+          ],
+          "max_limit_difference_a": 9.348972334136119e-14,
+          "amplitude_difference_a": 9.361125605214971e-14
+        },
+        {
+          "corner_relative_s": 8.333333333333334e-12,
+          "left_right_a": [
+            [
+              -2.1619237340871532e-05,
+              -1.9728582478141158e-05
+            ],
+            [
+              -2.1619254415077023e-05,
+              -1.9728599569573187e-05
+            ]
+          ],
+          "max_limit_difference_a": 1.7091432029424716e-11,
+          "amplitude_difference_a": 1.722653934104791e-14
+        }
+      ]
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "diagnostic_raw_maximum_outside_fixed_half_fs_bands_a": 1.6570879302407943e-07,
+      "maximum_at_relative_s": 7.376445080776641e-11,
+      "fixed_corner_limits": [
+        {
+          "corner_relative_s": -8.333333333333334e-12,
+          "left_right_a": [
+            [
+              6.781719601341459e-10,
+              -3.4883738482218493e-06
+            ],
+            [
+              6.781742445103317e-10,
+              -3.4879837022753567e-06
+            ]
+          ],
+          "max_limit_difference_a": 3.901459464925771e-10,
+          "amplitude_difference_a": 3.901436621162926e-10
+        },
+        {
+          "corner_relative_s": 8.333333333333334e-12,
+          "left_right_a": [
+            [
+              -2.1619254415077023e-05,
+              -1.9728599569573187e-05
+            ],
+            [
+              -2.1619304788624322e-05,
+              -1.9728135050434226e-05
+            ]
+          ],
+          "max_limit_difference_a": 4.645191389608108e-10,
+          "amplitude_difference_a": 5.14892686260648e-10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "e55-h125-q2.5e-22-v2.5e-07",
+  "event": 55,
+  "slew": 0,
+  "load": 2,
+  "maximum_step_fs": 125.0,
+  "charge_tolerance_c": 2.5e-22,
+  "voltage_tolerance_v": 2.5e-07,
+  "deck_sha256": "14f9df1d43564afde7dded0bbda2f139e961b70f5d6f168c9ad9bc671178d696",
+  "baseline_level": null,
+  "exit_code": 0,
+  "seconds": 10.059,
+  "resource_failure": null,
+  "deck.cir_sha256": "14f9df1d43564afde7dded0bbda2f139e961b70f5d6f168c9ad9bc671178d696",
+  "stdout.txt_sha256": "6d70219302e253df4f325b181acf40cb0362509cabd0d67767c743d1dbf4f787",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "trace.raw_sha256": "a5b0b89e0eee0942a302396dac2eaa39320d0c33d741ba93ef7d221bfa962225"
+}

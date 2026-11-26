@@ -1,0 +1,34 @@
+{
+ "comparison.json": {
+  "bytes": 4307,
+  "sha256": "fa4292671969288491fb353e6d89210e83eccbf6d111ffb627c606b4ce98460b"
+ },
+ "droop-map.svg": {
+  "bytes": 1052626,
+  "sha256": "60f31ed12a0ea0126048c06f084f46a239ac613de1ef437445fb1fe3f77dc752"
+ },
+ "edges.csv": {
+  "bytes": 36736,
+  "sha256": "622935f3ce0c485e4a7a8492b2c2633193a34b5fafde1b2fde07c5b9004c4dd9"
+ },
+ "events-summary.json": {
+  "bytes": 399,
+  "sha256": "6b8687b872c567f966064718bdea60e50ed4fdd30b10136bab79668a20c1c67f"
+ },
+ "result.md": {
+  "bytes": 5728,
+  "sha256": "c5c442f772ac10499f4465c5d93d6163b7fceb14451d41de9cd37719d6a457b8"
+ },
+ "run-record.json": {
+  "bytes": 3296,
+  "sha256": "f87eda012a9f7cbf9451d80cf740f3c90606d4476477176edd199c8f10e2780e"
+ },
+ "summary.json": {
+  "bytes": 3557,
+  "sha256": "fb01b3b81c9f0ffed15f6ccc9a96d78bbc9b01c510e5896617e07c7ae9d94b11"
+ },
+ "tools/run-all.sh": {
+  "bytes": 1308,
+  "sha256": "f00c26153ee7019314bda2bbd06950c036691ecb7d612d9d656470723a22fd39"
+ }
+}

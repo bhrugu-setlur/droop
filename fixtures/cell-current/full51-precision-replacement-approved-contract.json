@@ -1,0 +1,78 @@
+{
+  "format_version": 1,
+  "scope_authorized": true,
+  "user_scope_approval_text": "yes",
+  "authorization_context": "Reply approving the replacement90-call test under fresh r2-2 labels, unchanged settings and limits, after the stopped attempt and checked correction.",
+  "original_approved_scope_sha256": "702a1cbfde55a960cf4d1966943b714b52aac48015e5cc6e210b4a7ec7963202",
+  "stopped_attempt_archive_seal_sha256": "dbf64060ff1fe602f6617a2553a4a21fbadf025df6b4755991557b2faea8c8e0",
+  "reviewed_replacement_proposal_sha256": "cf84ca9ee36c4241a1f5b245c84d87b04b2e42a9055a75d7388684e951e44e77",
+  "reviewed_fix_commit": "1b05a4a1080b4ff16a67d19c5da225e6457e705c",
+  "independent_fix_review_sha256": "93ac6e2bc7125868b7777dafb5b7d0f928d5a58042be7f697b73b5bf85163ec2",
+  "original_proposal_seal_sha256": "3270e84d18b75978dfe70a574640a30b9878a55e0d2cd91dd6f0bc158d0d8a46",
+  "proposal": {
+    "scope_authorization_required": true,
+    "native_execution_authorized": false,
+    "reason": "Original fixed protocol forbids retry and consumed baseline label cannot be reused.",
+    "proposed_baseline_label": "full51-precision-baseline-20261014-r2-2",
+    "proposed_tighter_label": "full51-precision-voltage-half-20261014-r2-2",
+    "conditions": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        34,
+        1,
+        3
+      ],
+      [
+        34,
+        1,
+        6
+      ],
+      [
+        47,
+        6,
+        4
+      ],
+      [
+        71,
+        1,
+        1
+      ]
+    ],
+    "calls_per_arm": 45,
+    "total_calls": 90,
+    "workers": 4,
+    "arm_wall_limit_s": 1800,
+    "native_total_limit_s": 3600,
+    "attempt_byte_cap": 4294967296,
+    "raw_byte_cap": 33554432,
+    "maximum_samples": 1000000,
+    "settings_and_accuracy_rules_unchanged": true,
+    "prior_output_reuse": false,
+    "automatic_retry": false,
+    "queue_batches_calls": [
+      36,
+      9
+    ],
+    "original_labels_remain_consumed_or_unstarted": true,
+    "held_out_authorized": false,
+    "full_calibration_authorized": false
+  },
+  "baseline_label": "full51-precision-baseline-20261014-r2-2",
+  "voltage_half_label": "full51-precision-voltage-half-20261014-r2-2",
+  "baseline_profile_sha256": "2e10a1cc78a4275e989b43731126056309300610e4cfd6340c2d2b41d97c3637",
+  "voltage_half_profile_sha256": "2b73db2787d026006243525d986bf93bf199b8d35d8b38ad5bbb6ee74cd6ba93",
+  "baseline_matrix_sha256": "efb923bf34a31e4548bbee48894fb2a31ac2f119ab5afe423e3e1dd06633b5d1",
+  "voltage_half_matrix_sha256": "5964cedc48becf96cbbbcd6fcfcd7f621e71e9395892bac92261f15cf1a0a334",
+  "baseline_expected_replay_sha256": "1348aede23e2e8d2324197205aa787c412678439b6aba6025928f1c98da54c34",
+  "baseline_exact_reproduction_required_before_half": true,
+  "automatic_retry": false,
+  "prior_output_reuse": false,
+  "held_out_authorized": false,
+  "full_calibration_authorized": false,
+  "launch_requires_checked_clean_build_and_independent_actual_admission": true,
+  "historical_proposal_pending_authorization_fields_are_preserved": true
+}

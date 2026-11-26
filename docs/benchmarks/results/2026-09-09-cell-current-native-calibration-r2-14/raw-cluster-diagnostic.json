@@ -1,0 +1,159 @@
+{
+  "method": "Read-only reproduction of revision2 local-slope candidate grouping and original raw full-window pair maxima; no native run, reconstruction change or passed-reference claim.",
+  "event": {
+    "id": 13,
+    "cell": "sky130_fd_sc_hd__mux2_2",
+    "changed": "a0",
+    "edge": "rise",
+    "before": [
+      {
+        "pin": "a0",
+        "bit": "low"
+      },
+      {
+        "pin": "a1",
+        "bit": "high"
+      },
+      {
+        "pin": "s",
+        "bit": "high"
+      }
+    ],
+    "q_before": null
+  },
+  "levels": [
+    {
+      "call": 1053,
+      "raw_sha256": "123a0166a922ef0651d1d96cdcc24d0f4746c8584e0523e1bd14a4748e4b484d",
+      "groups": [
+        {
+          "start_s": -8.333333333331754e-12,
+          "end_s": -8.333308047735645e-12,
+          "width_s": 2.5285596108572097e-17,
+          "candidates": [
+            {
+              "start_s": -8.333333333331754e-12,
+              "end_s": -8.333308047735645e-12,
+              "delta_a": -1.3727059950054426e-05,
+              "left_error_a": 1.3727059949679055e-05,
+              "right_error_a": 1.360133755428228e-05
+            }
+          ]
+        },
+        {
+          "start_s": 8.333333333331754e-12,
+          "end_s": 8.333378802884234e-12,
+          "width_s": 4.5469552480500945e-17,
+          "candidates": [
+            {
+              "start_s": 8.333333333331754e-12,
+              "end_s": 8.333378802884234e-12,
+              "delta_a": 1.9916385959158903e-05,
+              "left_error_a": 1.991643171987027e-05,
+              "right_error_a": 1.971600824375405e-05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "call": 1054,
+      "raw_sha256": "d0e1aba4d973616deeeee32c000d66364aae8b729d9820f34a588062dd3e052d",
+      "groups": [
+        {
+          "start_s": -8.333333333331754e-12,
+          "end_s": -8.333320690521292e-12,
+          "width_s": 1.2642810461995237e-17,
+          "candidates": [
+            {
+              "start_s": -8.333333333331754e-12,
+              "end_s": -8.333320690521292e-12,
+              "delta_a": -1.359104257522982e-05,
+              "left_error_a": 1.3591042575038592e-05,
+              "right_error_a": 1.3528024116840174e-05
+            }
+          ]
+        },
+        {
+          "start_s": 8.333333333331754e-12,
+          "end_s": 8.333378802697291e-12,
+          "width_s": 4.546936553768251e-17,
+          "candidates": [
+            {
+              "start_s": 8.333333333331754e-12,
+              "end_s": 8.333378802697291e-12,
+              "delta_a": 1.9916383074708047e-05,
+              "left_error_a": 1.991642990912734e-05,
+              "right_error_a": 1.971531973630452e-05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "call": 1055,
+      "raw_sha256": "0da4cfc45d196e37adbc3b51d3ad176df17d3f680ab4147e74a4277b03905dae",
+      "groups": [
+        {
+          "start_s": -8.333333333331754e-12,
+          "end_s": -8.33332701192156e-12,
+          "width_s": 6.321410194081294e-18,
+          "candidates": [
+            {
+              "start_s": -8.333333333331754e-12,
+              "end_s": -8.33332701192156e-12,
+              "delta_a": -1.3448647135428385e-05,
+              "left_error_a": 1.3448647135324845e-05,
+              "right_error_a": 1.3417142243312424e-05
+            }
+          ]
+        },
+        {
+          "start_s": -4.285591323090065e-14,
+          "end_s": -4.1605960210225077e-14,
+          "width_s": 1.2499530206755741e-15,
+          "candidates": [
+            {
+              "start_s": -4.285591323090065e-14,
+              "end_s": -4.224743959913184e-14,
+              "delta_a": 1.2934271138220283e-06,
+              "left_error_a": 1.2955684608791786e-06,
+              "right_error_a": 1.1621488080820805e-06
+            },
+            {
+              "start_s": -4.224743959913184e-14,
+              "end_s": -4.1605960210225077e-14,
+              "delta_a": 1.9843937561116735e-06,
+              "left_error_a": 1.6903349946061023e-06,
+              "right_error_a": 2.332927432497908e-06
+            }
+          ]
+        },
+        {
+          "start_s": 8.333333333331754e-12,
+          "end_s": 8.333377359561599e-12,
+          "width_s": 4.4026229845075544e-17,
+          "candidates": [
+            {
+              "start_s": 8.333333333331754e-12,
+              "end_s": 8.333377359561599e-12,
+              "delta_a": 1.990818151191992e-05,
+              "left_error_a": 1.9908230318810603e-05,
+              "right_error_a": 1.971230776807123e-05
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "raw_pairs": [
+    {
+      "maximum_difference_a": 6.727505862096718e-06,
+      "relative_time_s": -8.333320690521292e-12
+    },
+    {
+      "maximum_difference_a": 6.653120513235759e-06,
+      "relative_time_s": -8.33332701192156e-12
+    }
+  ]
+}

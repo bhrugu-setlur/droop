@@ -1,0 +1,69 @@
+{
+ "format": "droop-cell-char-toolcheck-v1",
+ "passed": true,
+ "points": [
+  {
+   "job": "p0-event34-L0",
+   "event": 34,
+   "slew_s": 1e-11,
+   "load_f": 5e-16,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 1.0658312042621662e-05,
+    "excess_energy": 1.0657447107604507e-05,
+    "integrated_current": 0.00018867973208126345,
+    "averaged_current": 0.00025557445013211437,
+    "initial_quiescent": 3.8458573072960183e-07,
+    "final_quiescent": 4.848149796871085e-07,
+    "timing": 0.00013926772313164576
+   },
+   "worst": "averaged_current",
+   "worst_ratio": 0.00025557445013211437,
+   "timing_status": "eligible",
+   "tool_charge_c": 3.653421313757532e-14,
+   "accepted_charge_c": 3.6534263401501094e-14
+  },
+  {
+   "job": "p1-event35-L0",
+   "event": 35,
+   "slew_s": 1e-11,
+   "load_f": 5e-16,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 2.1098541936306934e-05,
+    "excess_energy": 2.109676762580252e-05,
+    "integrated_current": 0.0002798172895482484,
+    "averaged_current": 0.00033969619503489487,
+    "initial_quiescent": 1.3176417394671334e-06,
+    "final_quiescent": 9.907335663106895e-07,
+    "timing": 5.338682265334214e-05
+   },
+   "worst": "averaged_current",
+   "worst_ratio": 0.00033969619503489487,
+   "timing_status": "eligible",
+   "tool_charge_c": 4.0985815891765355e-14,
+   "accepted_charge_c": 4.098572941888349e-14
+  },
+  {
+   "job": "p2-event36-L0",
+   "event": 36,
+   "slew_s": 1e-11,
+   "load_f": 5e-16,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.05935752630886362,
+    "excess_energy": 0.057232912191930316,
+    "integrated_current": 0.030302902245963773,
+    "averaged_current": 0.007639280723186778,
+    "initial_quiescent": 0.01147521045738229,
+    "final_quiescent": 0.12868193127398897,
+    "timing": 0.014998730820911802
+   },
+   "worst": "final_quiescent",
+   "worst_ratio": 0.12868193127398897,
+   "timing_status": "eligible",
+   "tool_charge_c": 4.067600526243252e-15,
+   "accepted_charge_c": 4.10291052931607e-15
+  }
+ ]
+}

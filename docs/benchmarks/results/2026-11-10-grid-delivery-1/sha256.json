@@ -1,0 +1,27 @@
+[
+{
+"path": "ngspice-half-step-stdout.txt",
+"byte_len": 10785,
+"sha256": "6d9def35a139db673d7cb152dde1016b9a23e3fb6ddef71a3e8584a6daafd99b"
+},
+{
+"path": "ngspice-main-stdout.txt",
+"byte_len": 9921,
+"sha256": "3e3062eb5cdcef03bacebf9c7a8ff1ec89502c8e6f685d8a585c7ea16b4e8563"
+},
+{
+"path": "report.txt",
+"byte_len": 4106,
+"sha256": "c90e347d4569c788c1a90a5ebea74a03be5f44cbff95f918999057738ddc32c7"
+},
+{
+"path": "result.md",
+"byte_len": 3166,
+"sha256": "b5dcccff43717ee702b4989999f39119cb43b6b1b1aa464f68e4ba9775dd7156"
+},
+{
+"path": "run-record.json",
+"byte_len": 1450,
+"sha256": "a56939d9cefd0eb2b4ae286f05319e1365ed38d83503d0471c887be13053d3ba"
+}
+]

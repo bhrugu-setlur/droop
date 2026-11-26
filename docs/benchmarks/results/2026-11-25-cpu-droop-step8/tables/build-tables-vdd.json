@@ -1,0 +1,43 @@
+{
+ "format": "droop-cell-char-tables-v1",
+ "start_s": -2e-09,
+ "step_s": 2.5e-13,
+ "bins": 48000,
+ "rail": "vdd",
+ "bin_sha256": "fade868ec955d519d37041941568f91d2e00216d0329d71262a6e8b81a1f2c5b",
+ "left_out": [
+  {
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "reason": "its VDD side is already tabled (step 5 follow-up 1, the whole CPU range); step 8 adds its ground side only"
+  }
+ ],
+ "classes": [
+  {
+   "id": 0,
+   "cell": "sky130_fd_sc_hd__buf_4",
+   "pin": "A",
+   "edge": "rise",
+   "before": {
+    "A": false
+   },
+   "stored": null,
+   "class_key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slews_s": [
+    1.2826272727272725e-10,
+    1.5682107045454546e-10,
+    1.8537941363636364e-10,
+    2.1393775681818183e-10,
+    2.4249610000000004e-10
+   ],
+   "loads_f": [
+    1.2527454545454545e-13,
+    1.578180590909091e-13,
+    1.903615727272727e-13,
+    2.2290508636363635e-13,
+    2.554486e-13
+   ],
+   "offset_values": 0
+  }
+ ]
+}

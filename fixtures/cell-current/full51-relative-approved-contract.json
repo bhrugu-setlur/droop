@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "scope_authorized": true,
+  "user_scope_approval_text": "ok go",
+  "authorization_context": "Reply approving the reviewed45-call RELTOL1e-6 to5e-7 test with unchanged accuracy/resource limits and30-minute maximum. Includes guarded implementation/checks, clean build, actual independent admission and bounded execution without repeated routine start permission.",
+  "proposal_sha256": "f5632c636ee8a89fa1c3d66674fca3176436042161aabaae9562e62dfa6f0b3e",
+  "proposal_archive_seal_sha256": "b8011a751bf70397265e65c0221d7c9afb72b503ee4f91fcd280f9f8a1283480",
+  "independent_proposal_review_sha256": "3d403ef348808064e9006e86fa8ec8d45635591da6759c8de0b84839e2fab223",
+  "profile_sha256": "c5fa21e8a3a51e0bcc1f9c18cb64a7209d41601448fbf76177a7d6e083695c5e",
+  "matrix_sha256": "c71855529f0d190201df28f919810129dac1b5765a1d985eba280f112437f921",
+  "baseline_terminal_sha256": "e6b88216472c5a3f23aa1372eb5a4583b790ce6c795951bb27534e89bdb33296",
+  "baseline_implementation_commit": "afa309b6756db5353ee29e5f3dd96667f93e6a0e",
+  "proposal": {
+    "format_version": 1,
+    "phase": "proposal_only",
+    "scope_authorized": false,
+    "native_execution_authorized": false,
+    "reason_new_scope_required": "RELTOL refinement is outside the completed approved VNTOL comparison. Existing executable admission remains unchanged.",
+    "proposed_attempt_label": "full51-relative-half-20261014-r2-1",
+    "conditions": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        34,
+        1,
+        3
+      ],
+      [
+        34,
+        1,
+        6
+      ],
+      [
+        47,
+        6,
+        4
+      ],
+      [
+        71,
+        1,
+        1
+      ]
+    ],
+    "roles": [
+      "calibration",
+      "calibration_initial_control",
+      "calibration_final_control"
+    ],
+    "levels": [
+      0,
+      1,
+      2
+    ],
+    "fresh_distinct_native_calls": 45,
+    "only_native_setting_change": {
+      "relative_tolerance": {
+        "baseline": 1e-06,
+        "candidate": 5e-07
+      }
+    },
+    "baseline_profile_sha256": "2e10a1cc78a4275e989b43731126056309300610e4cfd6340c2d2b41d97c3637",
+    "comparison_baseline_archive_seal_sha256": "79e5ee0b25d31e549294920d77aaccf70f759d8f2941fff369619afdd50fefc0",
+    "comparison_baseline_detailed_replay_sha256": "1348aede23e2e8d2324197205aa787c412678439b6aba6025928f1c98da54c34",
+    "comparison_uses_retained_baseline_only": true,
+    "prior_output_reuse_for_native_invocations": false,
+    "baseline_source_tool_and_physical_input_identity_required": true,
+    "candidate_matrix_sha256": "c71855529f0d190201df28f919810129dac1b5765a1d985eba280f112437f921",
+    "candidate_decks_are_prepared_byte_variants": true,
+    "canonical_render_and_clean_identified_executable_required_before_launch": true,
+    "actual_independent_native_admission_required": true,
+    "same_physical_inputs_gates_model_and_representation": true,
+    "resources": {
+      "workers": 4,
+      "child_wall_timeout_s": 120,
+      "total_wall_timeout_s": 1800,
+      "attempt_byte_cap": 4294967296,
+      "raw_byte_cap": 33554432,
+      "maximum_samples": 1000000,
+      "per_stream_byte_cap": 1048576,
+      "terminal_byte_cap": 8388608,
+      "maximum_requests": 45,
+      "free_disk_floor_bytes": 42949672960,
+      "conditions_per_batch": 4
+    },
+    "new_runtime_unestablished": true,
+    "all_45_calls_preserved_on_numeric_failure": true,
+    "operational_failure_stops_with_closed_partial_evidence": true,
+    "automatic_retry": false,
+    "held_out_authorized": false,
+    "qualification_authorized": false,
+    "full_calibration_authorized": false,
+    "model_update_authorized": false,
+    "requires_ac_power_and_open_lid": true,
+    "requires_strict_saved_replay_and_closed_capture_and_independent_evidence_review": true,
+    "claim_limit": "Only these five conditions; no unique solver cause, new model, full-grid pass or held-out accuracy."
+  },
+  "historical_pending_authorization_fields_preserved": true,
+  "actual_independent_launch_admission_required": true,
+  "retries_authorized": false,
+  "model_update_authorized": false,
+  "held_out_authorized": false,
+  "full_calibration_authorized": false
+}

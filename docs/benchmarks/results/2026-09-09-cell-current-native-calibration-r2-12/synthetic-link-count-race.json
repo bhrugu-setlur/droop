@@ -1,0 +1,11 @@
+{
+  "format": "powerscope-synthetic-private-link-count-race-v1",
+  "observations": {
+    "not_found": 7,
+    "1": 28,
+    "0": 1
+  },
+  "elapsed_s": 0.000447375001385808,
+  "writer_errors": [],
+  "scope": "Synthetic create/unlink under task-owned scratch; no simulator or reference generation."
+}

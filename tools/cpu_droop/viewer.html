@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root {
+  --page: #e9edf1;
+  --panel: #f7f9fb;
+  --ink: #1c2532;
+  --ink-soft: #4f5b6b;
+  --line: #b9c3ce;
+  --die: #dfe5ec;
+  --dip: #c8304f;
+  --bounce: #12707f;
+  --both: #5b3fa8;
+  --focus: #2b59c3;
+  --ramp-0: #f4e4c1;
+  --ramp-1: #f0bf72;
+  --ramp-2: #e0743c;
+  --ramp-3: #b02a4a;
+  --ramp-4: #4a1458;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #18202b;
+    --panel: #212b38;
+    --ink: #e6ebf1;
+    --ink-soft: #a9b5c4;
+    --line: #4a5869;
+    --die: #2a3544;
+    --dip: #f06f8b;
+    --bounce: #4fc3d6;
+    --both: #b39cf2;
+    --focus: #8fb3ff;
+    --ramp-0: #4d4438;
+    --ramp-1: #7c5236;
+    --ramp-2: #c4563c;
+    --ramp-3: #f29a52;
+    --ramp-4: #ffe9a8;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 16px/1.5 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main { max-width: 1240px; margin: 0 auto; padding: 28px 24px 48px; }
+h1 { font-size: 30px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 8px; max-width: 36ch; }
+h2 { font-size: 19px; line-height: 1.3; font-weight: 600; margin: 0 0 10px; }
+h3 { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+p { margin: 0 0 10px; max-width: 72ch; }
+a { color: var(--focus); }
+.lead { color: var(--ink-soft); margin-bottom: 10px; }
+#lead-2 { margin-bottom: 22px; }
+.dip { color: var(--dip); }
+.bounce { color: var(--bounce); }
+.both { color: var(--both); }
+.hidden-label { position: absolute; left: -9999px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-areas: "map card" "spots card"; gap: 24px; align-items: start; }
+.map-panel { grid-area: map; }
+.card { grid-area: card; }
+.spots-panel { grid-area: spots; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.switch { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; }
+.switch button { font: inherit; font-size: 15px; border: 0; background: transparent; color: var(--ink); padding: 6px 12px; cursor: pointer; }
+.switch button:first-child { border-radius: 5px 0 0 5px; }
+.switch button:last-child { border-radius: 0 5px 5px 0; }
+.switch button + button { border-left: 1px solid var(--line); }
+.switch button[aria-pressed="true"] { background: var(--ink); color: var(--page); }
+button:focus-visible, input:focus-visible, canvas:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.switch button:focus-visible { outline-offset: -3px; }
+.search { display: flex; gap: 6px; flex: 1 1 240px; }
+.search input { font: inherit; font-size: 15px; flex: 1; min-width: 0; padding: 5px 9px; border: 1px solid var(--ink-soft); border-radius: 6px; background: var(--page); color: var(--ink); }
+.search button, .matches button { font: inherit; font-size: 15px; padding: 5px 12px; border-radius: 6px; border: 1px solid var(--ink-soft); background: transparent; color: var(--ink); cursor: pointer; }
+.search-note { font-size: 14px; color: var(--ink-soft); margin: 0 0 8px; }
+.search-note:empty { display: none; }
+.matches { display: flex; flex-wrap: wrap; gap: 6px; margin: -2px 0 10px; }
+.matches button { font-size: 14px; padding: 3px 9px; }
+.map-box { position: relative; }
+#map { display: block; width: 100%; aspect-ratio: 1; cursor: crosshair; border-radius: 3px; touch-action: manipulation; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--page); font-size: 14px; line-height: 1.35; padding: 6px 9px; border-radius: 5px; white-space: nowrap; transform: translate(12px, 12px); display: none; z-index: 2; }
+.picked { font-size: 15px; margin: 10px 0 0; }
+.legend { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 14px; color: var(--ink-soft); }
+.legend canvas { width: 180px; height: 12px; border-radius: 2px; }
+.legend-note { font-size: 14px; color: var(--ink-soft); margin-top: 6px; }
+@media (min-width: 901px) { .card.stick { position: sticky; top: 16px; } }
+.cell-title { font-size: 21px; font-weight: 600; margin: 0; overflow-wrap: anywhere; }
+.cell-meta { color: var(--ink-soft); font-size: 15px; margin: 2px 0 12px; }
+.readings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.reading strong { display: block; font-size: 22px; font-weight: 600; line-height: 1.2; }
+.reading span { display: block; font-size: 13px; line-height: 1.35; color: var(--ink-soft); }
+.hint { font-size: 14px; color: var(--ink-soft); margin: 0 0 6px; }
+.edges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.edges button { font: inherit; font-size: 13px; padding: 3px 8px; border-radius: 5px; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
+.edges button b { font-weight: 600; }
+.edges button[aria-pressed="true"] { border-color: var(--both); box-shadow: inset 0 0 0 1px var(--both); font-weight: 600; }
+.keys { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; margin-bottom: 4px; }
+.keys svg { vertical-align: middle; margin-right: 6px; }
+#chart { display: block; width: 100%; height: 240px; touch-action: pan-y; }
+.scrub { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink-soft); margin-top: 4px; }
+.scrub input { flex: 1; accent-color: var(--both); }
+.chart-read { font-size: 14px; min-height: 1.5em; margin: 6px 0 0; }
+.chart-note { font-size: 13px; color: var(--ink-soft); margin: 4px 0 0; }
+.untraced { color: var(--ink-soft); font-size: 15px; }
+.spots { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
+.spots li { break-inside: avoid; }
+.spot { display: grid; grid-template-columns: 1fr auto; gap: 8px; width: 100%; text-align: left; font: inherit; font-size: 15px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 7px 2px; cursor: pointer; }
+.spot[aria-current="true"] { font-weight: 600; }
+.spot small { color: var(--ink-soft); font-size: 13px; display: block; font-weight: 400; }
+.spot b { font-weight: 600; color: var(--both); }
+.notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.notes ul { margin: 0; padding-left: 18px; }
+.notes li { margin-bottom: 6px; font-size: 15px; }
+.notes p { font-size: 14px; color: var(--ink-soft); }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "map" "card" "spots"; }
+  .notes { grid-template-columns: minmax(0, 1fr); }
+  .spots { columns: 1; }
+}
+@media (max-width: 520px) {
+  main { padding: 18px 16px 36px; }
+  h1 { font-size: 24px; }
+  .panel { padding: 14px; }
+  .readings { grid-template-columns: 1fr 1fr; }
+  .switch button { padding: 8px 8px; font-size: 14px; }
+  .edges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .edges button { min-height: 40px; padding: 4px 4px; font-size: 13px; }
+  .edge-word { display: none; }
+  .spot { padding: 10px 2px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="headline">Loading the chip…</h1>
+  <p class="lead" id="lead"></p>
+  <p class="lead" id="lead-2"></p>
+  <div class="layout">
+      <section class="panel map-panel" aria-labelledby="map-heading">
+        <h2 id="map-heading" class="hidden-label">Chip map</h2>
+        <div class="controls">
+          <div class="switch" role="group" aria-label="What the map shows">
+            <button type="button" data-metric="dip" aria-pressed="false">Power dip</button>
+            <button type="button" data-metric="bounce" aria-pressed="false">Ground bounce</button>
+            <button type="button" data-metric="both" aria-pressed="true">Dip + bounce (upper bound)</button>
+          </div>
+          <form class="search" id="search" role="search">
+            <label for="find" class="hidden-label">Find a cell by name</label>
+            <input id="find" type="search" placeholder="Cell name, e.g. place2595" autocomplete="off" spellcheck="false">
+            <button type="submit">Find</button>
+          </form>
+        </div>
+        <p class="search-note" id="search-note"></p>
+        <div class="matches" id="matches"></div>
+        <div class="map-box">
+          <canvas id="map" tabindex="0" aria-describedby="map-help"></canvas>
+          <div class="tip" id="tip" aria-hidden="true"></div>
+        </div>
+        <p class="picked" id="picked" aria-live="polite"></p>
+        <div class="legend"><span>0 mV</span><canvas id="ramp" width="180" height="12" aria-hidden="true"></canvas><span id="legend-high"></span></div>
+        <p class="legend-note" id="legend-note"></p>
+        <p class="legend-note" id="map-help">Click or tap a spot to open its cell. With the map focused, the arrow keys step through the highest squares and Enter opens the chosen cell's details.</p>
+      </section>
+    <section class="panel card" id="card" aria-labelledby="cell-name">
+      <h2 class="cell-title" id="cell-name" tabindex="-1"></h2>
+      <p class="cell-meta" id="cell-meta"></p>
+      <div class="readings" id="readings"></div>
+      <div id="trace-area">
+        <h3>Over time, on one clock edge</h3>
+        <p class="hint" id="edge-hint"></p>
+        <div class="edges" id="edges" role="group" aria-label="Traced clock edge"></div>
+        <div class="keys" aria-hidden="true">
+          <span><svg width="18" height="6"><line x1="0" y1="3" x2="18" y2="3" stroke="var(--dip)" stroke-width="2" stroke-dasharray="5 3"/></svg>Power dip</span>
+          <span><svg width="18" height="6"><line x1="0" y1="3" x2="18" y2="3" stroke="var(--bounce)" stroke-width="2" stroke-dasharray="1.5 2.5"/></svg>Ground bounce</span>
+          <span><svg width="18" height="6"><line x1="0" y1="3" x2="18" y2="3" stroke="var(--both)" stroke-width="3"/></svg>Squeeze (both at once)</span>
+        </div>
+        <canvas id="chart" role="img"></canvas>
+        <div class="scrub"><label for="scrub">Time</label><input id="scrub" type="range" min="0" max="1" step="1" value="0"></div>
+        <p class="chart-read" id="chart-read"></p>
+        <p class="chart-note">Traces are stored every 5 ps; outside the plotted part each stays below 0.5% of its peak. The peak readout uses the solver's 1 ps result.</p>
+      </div>
+      <p class="untraced" id="untraced" hidden></p>
+    </section>
+      <section class="panel spots-panel" aria-labelledby="spots-heading">
+        <h2 id="spots-heading">Worst squeeze on the traced edges</h2>
+        <ol class="spots" id="spots"></ol>
+      </section>
+  </div>
+  <div class="notes" id="notes"></div>
+</main>
+<script>
+const DATA = /*DATA*/null;
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const cells = DATA.cells, n = cells.name.length;
+  const traced = DATA.traced, edgesTotal = DATA.edges_total, mapEdges = DATA.map_edges.length;
+  const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const fmt = (uv) => (uv / 1000).toFixed(2) + ' mV';
+  const fmtMv = (mv) => mv.toFixed(2) + ' mV';
+  const short = (uv) => (uv / 1000).toFixed(1) + ' mV';
+  const shortMv = (mv) => mv.toFixed(1) + ' mV';
+  const down = (mv) => (Math.floor(mv * 10 + 1e-9) / 10).toFixed(1);
+  const up = (mv) => (Math.ceil(mv * 10 - 1e-9) / 10).toFixed(1);
+  const up2 = (mv) => (Math.ceil(mv * 100 - 1e-9) / 100).toFixed(2);
+  const typeOf = (i) => DATA.types[cells.type[i]];
+  const value = {
+    dip: (i) => cells.dip[i],
+    bounce: (i) => cells.bounce[i],
+    both: (i) => cells.dip[i] + cells.bounce[i],
+  };
+  const byName = new Map(cells.name.map((name, i) => [name, i]));
+  const blob = (() => {
+    const text = atob(DATA.trace_blob);
+    const bytes = new Uint8Array(text.length);
+    for (let k = 0; k < text.length; k++) bytes[k] = text.charCodeAt(k);
+    return new Int16Array(bytes.buffer);
+  })();
+  const [x0, y0, x1, y1] = DATA.die_um;
+  const BINS = 128;
+  const binUm = (x1 - x0) / BINS;
+  let metric = 'both', selected = -1, edgeIndex = -1, hoverBin = -1, keyRank = -1, markerArea = null;
+  // Whether a point (CSS px on the map) is on the labelled marker's ring or label.
+  function onMarker(ex, ey, slack) {
+    const m = markerArea;
+    if (!m) return false;
+    return (ex - m.px) ** 2 + (ey - m.py) ** 2 <= (m.r + slack) ** 2
+      || (ex >= m.x0 - slack && ex <= m.x1 + slack && ey >= m.y0 - slack && ey <= m.y1 + slack);
+  }
+
+  function span(text, cls) { const s = document.createElement('span'); s.className = cls; s.textContent = text; return s; }
+  function line(text) { const d = document.createElement('div'); d.textContent = text; return d; }
+  function edgeLabel(name) {
+    const m = /edge-0*(\d+)-(rise|fall)/.exec(name);
+    return m ? `Edge ${m[1]} ${m[2] === 'rise' ? '↑' : '↓'}` : name;
+  }
+  function edgeWords(name) {
+    const m = /edge-0*(\d+)-(rise|fall)/.exec(name);
+    return m ? `clock edge ${m[1]} (${m[2] === 'rise' ? 'rising' : 'falling'})` : name;
+  }
+
+  // Headline and lead: the traced worst squeeze, and what the all-edge sums allow beyond it.
+  const worst = DATA.worst.squeeze;
+  const wi = byName.has(worst.instance) ? byName.get(worst.instance) : -1;
+  let topAll = 0, topAllCell = 0, topUntraced = 0, topUntracedCell = -1, above = 0, topUntracedMap = 0;
+  const aboveCells = [];
+  for (let i = 0; i < n; i++) {
+    const b = value.both(i);
+    if (cells.traced[i] < 0) topUntracedMap = Math.max(topUntracedMap, cells.map_bound[i]);
+    if (b > topAll) { topAll = b; topAllCell = i; }
+    if (cells.traced[i] < 0 && b > topUntraced) { topUntraced = b; topUntracedCell = i; }
+    if (b >= worst.squeeze_mv * 1000 && i !== wi) { above++; aboveCells.push(i); }
+  }
+  const edgesNote = `${mapEdges} of the ${edgesTotal} clock edges`;
+  const resolved = above === 0 && topAllCell === wi;
+  if (resolved) {
+    $('headline').textContent = `Estimated worst squeeze across the demo: ${worst.instance}, a ${worst.cell} cell, between ${down(worst.squeeze_mv)} and ${up(topAll / 1000)} mV`;
+  } else {
+    $('headline').textContent = `Highest traced squeeze: ${shortMv(worst.squeeze_mv)}, at ${worst.instance} (a ${worst.cell} cell), on ${edgesNote}`;
+  }
+  const lead = $('lead');
+  lead.append('Each cell runs on the gap between its power and ground wires. When the clock ticks, the power wire ',
+    span('dips', 'dip'), ' and the ground wire ', span('bounces', 'bounce'), ' up; the ', span('squeeze', 'both'),
+    ' is both at once. These are simulation estimates for one process corner, not chip measurements.');
+  $('lead-2').textContent = `${fmtMv(worst.squeeze_mv)} is the highest squeeze on the ${edgesNote} that were traced. The other edges were not traced, but a cell's worst dip plus its worst bounce over all ${edgesTotal} edges caps its squeeze. `
+    + (resolved
+      ? `${worst.instance}'s cap is ${up(topAll / 1000)} mV and every other cell's is below ${worst.instance}'s traced ${(Math.ceil(worst.squeeze_mv * 100 - 1e-9) / 100).toFixed(2)} mV, so it has the highest estimated squeeze across the demo.`
+      : `${above} other cell${above === 1 ? '' : 's'} (${aboveCells.sort((a, c) => value.both(c) - value.both(a)).slice(0, 3)
+          .map((i) => `${cells.name[i]}, cap ${up2(value.both(i) / 1000)} mV`).join('; ')}${above > 3 ? '; …' : ''}) could exceed the highest traced squeeze on edges that were not traced; the highest cap is ${up(topAll / 1000)} mV (${cells.name[topAllCell]}).`);
+
+  // Map squares: the cell with the largest value of the shown metric in each square.
+  let squares = null;
+  const cellBin = Int32Array.from({ length: n }, (_, i) => {
+    const bx = Math.min(BINS - 1, Math.max(0, Math.floor((cells.x[i] - x0) / (x1 - x0) * BINS)));
+    const by = Math.min(BINS - 1, Math.max(0, Math.floor((cells.y[i] - y0) / (y1 - y0) * BINS)));
+    return by * BINS + bx;
+  });
+  const binCount = new Int32Array(BINS * BINS);
+  for (let i = 0; i < n; i++) binCount[cellBin[i]]++;
+  function computeSquares() {
+    const best = new Int32Array(BINS * BINS).fill(-1);
+    for (let i = 0; i < n; i++) {
+      const b = cellBin[i];
+      if (best[b] < 0 || value[metric](i) > value[metric](best[b])) best[b] = i;
+    }
+    const ranked = [];
+    for (let b = 0; b < best.length; b++) if (best[b] >= 0) ranked.push(best[b]);
+    ranked.sort((a, c) => value[metric](c) - value[metric](a));
+    squares = { best, top: Math.max(value[metric](ranked[0]), 1), ranked };
+  }
+
+  function mix(a, b, t) {
+    const pa = parseInt(a.slice(1), 16), pb = parseInt(b.slice(1), 16);
+    const ch = (p, s) => (p >> s) & 255;
+    const c = [16, 8, 0].map((s) => Math.round(ch(pa, s) + (ch(pb, s) - ch(pa, s)) * t));
+    return `rgb(${c[0]},${c[1]},${c[2]})`;
+  }
+  function ramp(share) {
+    const stops = [0, 1, 2, 3, 4].map((k) => css('--ramp-' + k));
+    const t = Math.max(0, Math.min(1, share)) * (stops.length - 1);
+    const k = Math.min(stops.length - 2, Math.floor(t));
+    return mix(stops[k], stops[k + 1], t - k);
+  }
+
+  const map = $('map');
+  function fitCanvas(canvas, height) {
+    const ratio = window.devicePixelRatio || 1;
+    const w = canvas.clientWidth, h = height || canvas.clientWidth;
+    canvas.width = Math.round(w * ratio); canvas.height = Math.round(h * ratio);
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    return { ctx, w, h };
+  }
+  function toPx(x, y, w) { return [(x - x0) / (x1 - x0) * w, (1 - (y - y0) / (y1 - y0)) * w]; }
+  const metricText = {
+    dip: `Each square shows the largest power dip among its cells over all ${edgesTotal} clock edges.`,
+    bounce: `Each square shows the largest ground bounce among its cells over all ${edgesTotal} clock edges.`,
+    both: `Each square shows its highest cell's worst power dip plus worst ground bounce over all ${edgesTotal} clock edges. The two can peak at different moments, so this is an upper bound on the squeeze, not the squeeze itself.`,
+  };
+  function drawMap() {
+    const { ctx, w } = fitCanvas(map);
+    ctx.fillStyle = css('--die'); ctx.fillRect(0, 0, w, w);
+    const size = w / BINS;
+    for (let b = 0; b < squares.best.length; b++) {
+      const i = squares.best[b];
+      if (i < 0) continue;
+      ctx.fillStyle = ramp(value[metric](i) / squares.top);
+      ctx.fillRect((b % BINS) * size, (BINS - 1 - Math.floor(b / BINS)) * size, Math.ceil(size), Math.ceil(size));
+    }
+    ctx.lineWidth = 1.5; ctx.strokeStyle = css('--ink');
+    for (const i of squares.ranked.slice(0, 10)) {
+      const [px, py] = toPx(cells.x[i], cells.y[i], w);
+      ctx.beginPath(); ctx.arc(px, py, 6, 0, 2 * Math.PI); ctx.stroke();
+    }
+    if (wi >= 0) {
+      const [px, py] = toPx(cells.x[wi], cells.y[wi], w);
+      ctx.lineWidth = 2; ctx.strokeStyle = css('--both');
+      ctx.beginPath(); ctx.arc(px, py, 15, 0, 2 * Math.PI); ctx.stroke();
+      ctx.font = '600 13px "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif';
+      const label = resolved ? 'worst squeeze' : 'highest traced squeeze';
+      const tw = ctx.measureText(label).width;
+      const lx = px + 18 + tw > w ? px - 18 - tw : px + 18;
+      markerArea = { px, py, r: 18, x0: lx - 3, x1: lx + tw + 3, y0: py - 10, y1: py + 9 };
+      ctx.fillStyle = css('--panel'); ctx.fillRect(lx - 3, py - 10, tw + 6, 19);
+      ctx.fillStyle = css('--both'); ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.fillText(label, lx, py);
+    }
+    if (selected >= 0) {
+      const [px, py] = toPx(cells.x[selected], cells.y[selected], w);
+      ctx.lineWidth = 3; ctx.strokeStyle = css('--focus');
+      ctx.beginPath(); ctx.arc(px, py, 11, 0, 2 * Math.PI); ctx.stroke();
+    }
+    if (hoverBin >= 0 && squares.best[hoverBin] >= 0) {
+      ctx.lineWidth = 1; ctx.strokeStyle = css('--ink');
+      ctx.strokeRect((hoverBin % BINS) * size, (BINS - 1 - Math.floor(hoverBin / BINS)) * size, size, size);
+    }
+    $('legend-high').textContent = up(squares.top / 1000) + ' mV';
+    const rc = $('ramp').getContext('2d');
+    for (let k = 0; k < 180; k++) { rc.fillStyle = ramp(k / 179); rc.fillRect(k, 0, 1, 12); }
+    $('legend-note').textContent = `${metricText[metric]} Squares are ${binUm.toFixed(1)} µm wide; plain rings mark the ten highest, the labelled ring the highest traced squeeze.`;
+    map.setAttribute('aria-label', `Chip map of the ${metric === 'both' ? 'dip plus bounce upper bound' : metric === 'dip' ? 'power dip' : 'ground bounce'}; the highest square is ${fmt(squares.top)} at ${cells.name[squares.ranked[0]]}.`);
+  }
+
+  // Pointer position to the square under it, and to the highest cell near it (taps are coarse).
+  function pointAt(event) {
+    const rect = map.getBoundingClientRect();
+    return [(event.clientX - rect.left) / rect.width, (event.clientY - rect.top) / rect.height, rect];
+  }
+  function binOfPoint(fx, fy) {
+    if (fx < 0 || fx >= 1 || fy < 0 || fy >= 1) return -1;
+    return (BINS - 1 - Math.floor(fy * BINS)) * BINS + Math.floor(fx * BINS);
+  }
+  function nearest(fx, fy, rect, radiusPx) {
+    const reach = Math.ceil(radiusPx / (rect.width / BINS));
+    const bx = Math.floor(fx * BINS), by = BINS - 1 - Math.floor(fy * BINS);
+    let best = -1;
+    for (let dy = -reach; dy <= reach; dy++) for (let dx = -reach; dx <= reach; dx++) {
+      const x = bx + dx, y = by + dy;
+      if (x < 0 || y < 0 || x >= BINS || y >= BINS || dx * dx + dy * dy > reach * reach) continue;
+      const i = squares.best[y * BINS + x];
+      if (i >= 0 && (best < 0 || value[metric](i) > value[metric](best))) best = i;
+    }
+    return best;
+  }
+  map.addEventListener('mousemove', (event) => {
+    const [fx, fy, rect] = pointAt(event);
+    const marker = wi >= 0 && onMarker(fx * rect.width, fy * rect.height, 0);
+    const b = marker ? cellBin[wi] : binOfPoint(fx, fy);
+    if (b !== hoverBin) { hoverBin = b; drawMap(); }
+    const tip = $('tip');
+    const i = marker ? wi : b >= 0 ? squares.best[b] : -1;
+    if (i < 0) { tip.style.display = 'none'; return; }
+    tip.style.left = (event.clientX - rect.left) + 'px';
+    tip.style.top = (event.clientY - rect.top) + 'px';
+    tip.textContent = '';
+    tip.append(line(`${cells.name[i]} (${typeOf(i)})${marker ? `, the labelled ${resolved ? 'worst squeeze' : 'highest traced squeeze'}` : binCount[b] > 1 ? `, highest of ${binCount[b]} cells here` : ''}`),
+      line(`dip ${fmt(cells.dip[i])} + bounce ${fmt(cells.bounce[i])}: squeeze at most ${up2(value.both(i) / 1000)} mV`),
+      line(cells.traced[i] >= 0 ? `traced: squeeze ${fmtMv(traced[cells.traced[i]].squeeze_mv)}` : 'not traced'));
+    tip.style.display = 'block';
+    const box = tip.getBoundingClientRect();
+    if (box.right > rect.right) tip.style.left = (event.clientX - rect.left - box.width - 24) + 'px';
+  });
+  map.addEventListener('mouseleave', () => { hoverBin = -1; $('tip').style.display = 'none'; drawMap(); });
+  let lastPointer = 'mouse';
+  map.addEventListener('pointerdown', (event) => { lastPointer = event.pointerType || 'mouse'; });
+  map.addEventListener('click', (event) => {
+    const [fx, fy, rect] = pointAt(event);
+    const b = binOfPoint(fx, fy);
+    const mouse = (event.pointerType || lastPointer) === 'mouse';
+    if (!mouse) { hoverBin = -1; $('tip').style.display = 'none'; }
+    if (wi >= 0 && onMarker(fx * rect.width, fy * rect.height, mouse ? 0 : 6)) { select(wi, true); return; }
+    const i = mouse && b >= 0 && squares.best[b] >= 0 ? squares.best[b] : nearest(fx, fy, rect, mouse ? 4 : 14);
+    if (i >= 0) select(i, true);
+  });
+  map.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && selected >= 0) {
+      event.preventDefault();
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      $('card').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+      $('cell-name').focus({ preventScroll: true });
+      return;
+    }
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    keyRank = Math.max(0, Math.min(squares.ranked.length - 1, keyRank + step));
+    select(squares.ranked[keyRank], false);
+  });
+
+  document.querySelectorAll('.switch button').forEach((button) => button.addEventListener('click', () => {
+    metric = button.dataset.metric;
+    document.querySelectorAll('.switch button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+    computeSquares(); keyRank = squares.ranked.indexOf(selected); drawMap();
+  }));
+
+  // Search: an exact name, else every name containing the text (up to eight shown as choices).
+  $('search').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const text = $('find').value.trim(), note = $('search-note'), matches = $('matches');
+    matches.textContent = '';
+    if (!text) { note.textContent = 'Type part of a cell name.'; return; }
+    if (byName.has(text)) { note.textContent = `Showing ${text}.`; select(byName.get(text), true); return; }
+    const lower = text.toLowerCase();
+    const found = [];
+    for (let i = 0; i < n; i++) if (cells.name[i].toLowerCase().includes(lower)) found.push(i);
+    if (!found.length) { note.textContent = `No cell's name contains "${text}".`; return; }
+    found.sort((a, b) => value.both(b) - value.both(a));
+    note.textContent = found.length === 1 ? `Showing ${cells.name[found[0]]}.`
+      : `${found.length} cells match; showing the highest, ${cells.name[found[0]]}. ${found.length > 9 ? 'The next 8:' : 'Others:'}`;
+    for (const i of found.slice(1, 9)) {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = cells.name[i];
+      b.addEventListener('click', () => select(i, true)); matches.append(b);
+    }
+    select(found[0], true);
+  });
+
+  // The selected cell: readings, edge buttons and its traces.
+  function reading(big, small, cls) {
+    const d = document.createElement('div'); d.className = 'reading';
+    const s = document.createElement('strong'); s.className = cls; s.textContent = big;
+    const l = document.createElement('span'); l.textContent = small;
+    d.append(s, l); return d;
+  }
+  function select(i, reveal) {
+    selected = i;
+    keyRank = squares.ranked.indexOf(i);
+    const t = cells.traced[i] >= 0 ? traced[cells.traced[i]] : null;
+    $('cell-name').textContent = cells.name[i];
+    $('cell-meta').textContent = `${typeOf(i)} cell at (${cells.x[i].toFixed(1)}, ${cells.y[i].toFixed(1)}) µm`;
+    const readings = $('readings');
+    readings.textContent = '';
+    readings.append(
+      reading(short(cells.dip[i]), `worst power dip, any of ${edgesTotal} edges`, 'dip'),
+      reading(short(cells.bounce[i]), `worst ground bounce, any of ${edgesTotal} edges`, 'bounce'),
+      t ? reading(shortMv(t.squeeze_mv), `worst squeeze on ${mapEdges} traced edges; at most ${up(value.both(i) / 1000)} mV on any edge`, 'both')
+        : reading(up(value.both(i) / 1000) + ' mV', 'squeeze cap: dip + bounce (not traced)', 'both'));
+    $('trace-area').hidden = !t;
+    $('untraced').hidden = !!t;
+    const picked = $('picked');
+    picked.textContent = '';
+    const link = document.createElement('a'); link.href = '#card'; link.textContent = 'details';
+    picked.append(`Selected ${cells.name[i]} (${typeOf(i)}): ` + (t ? `squeeze ${shortMv(t.squeeze_mv)}, ` : `squeeze at most ${up(value.both(i) / 1000)} mV, `), link, '.');
+    if (!t) {
+      $('untraced').textContent = `This cell's voltages over time were not traced. The ${traced.length} traced cells were chosen by their dip plus bounce on the ${mapEdges} traced edges; this cell's is ${up2(cells.map_bound[i] / 1000)} mV there, and no untraced cell's is above ${up2(Math.max(topUntracedMap / 1000, DATA.worst.largest_untraced_bound_mv || 0))} mV. Over all ${edgesTotal} edges its squeeze is at most ${up2(value.both(i) / 1000)} mV.`;
+    } else {
+      $('edge-hint').textContent = `${mapEdges} of the ${edgesTotal} clock edges were traced. Each button shows the edge's number, ↑ rising or ↓ falling, and its squeeze in mV.`;
+      const edges = $('edges');
+      edges.textContent = '';
+      t.traces.forEach((row, k) => {
+        const name = DATA.map_edges[row[0]];
+        const w = t.windows[name];
+        const button = document.createElement('button');
+        button.type = 'button';
+        const b = document.createElement('b'); b.textContent = w.squeeze_mv.toFixed(1);
+        const word = document.createElement('span'); word.className = 'edge-word'; word.textContent = 'Edge ';
+        button.append(word, edgeLabel(name).replace('Edge ', '') + ' ', b);
+        button.setAttribute('aria-label', `${edgeWords(name)}: squeeze ${fmtMv(w.squeeze_mv)}`);
+        button.addEventListener('click', () => { edgeIndex = k; markEdges(); resetScrub(); drawChart(); });
+        edges.append(button);
+      });
+      edgeIndex = Math.max(0, t.traces.findIndex((row) => DATA.map_edges[row[0]] === t.edge));
+      cellTop = 0; cellLow = 0;
+      for (const row of t.traces) {
+        const [, , dipAt, bounceAt, length] = row;
+        for (let k = 0; k < length; k++) {
+          const a = blob[dipAt + k], b = blob[bounceAt + k];
+          cellTop = Math.max(cellTop, a, b, a + b); cellLow = Math.min(cellLow, a, b, a + b);
+        }
+      }
+      cellTop = Math.max(cellTop / 1000, t.squeeze_mv); cellLow /= 1000;
+      markEdges(); resetScrub(); drawChart();
+    }
+    document.querySelectorAll('.spot').forEach((b) => b.setAttribute('aria-current', String(Number(b.dataset.cell) === i)));
+    drawMap();
+    fitSticky();
+    if (reveal) {
+      const box = $('card').getBoundingClientRect();
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (box.top > window.innerHeight - 120 || box.top < 0) $('card').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+    }
+  }
+  // The card sticks beside the map on wide windows only when all of it fits on screen.
+  function fitSticky() {
+    const card = $('card');
+    card.classList.remove('stick');
+    if (card.offsetHeight + 32 <= window.innerHeight) card.classList.add('stick');
+  }
+  function markEdges() {
+    [...$('edges').children].forEach((b, k) => b.setAttribute('aria-pressed', String(k === edgeIndex)));
+  }
+
+  // Chart of the selected cell on the selected edge; the slider and the pointer move a readout.
+  const chart = $('chart'), scrub = $('scrub');
+  let view = null;
+  function series() {
+    const t = traced[cells.traced[selected]];
+    const [e, first, dipAt, bounceAt, length] = t.traces[edgeIndex];
+    return { t, name: DATA.map_edges[e], first, length,
+             dip: blob.subarray(dipAt, dipAt + length), bounce: blob.subarray(bounceAt, bounceAt + length) };
+  }
+  function resetScrub() {
+    const s = series();
+    scrub.min = 0; scrub.max = s.length - 1;
+    const peak = Math.round(s.t.windows[s.name].time_ps / DATA.sample_ps) - s.first;
+    scrub.value = Math.max(0, Math.min(s.length - 1, peak));
+    scrubbing = false;
+  }
+  let scrubbing = false, cellTop = 1, cellLow = 0;
+  function drawChart() {
+    const s = series();
+    const { ctx, w, h } = fitCanvas(chart, 240);
+    const left = 44, right = 10, top = 22, bottom = 42;
+    const ps = DATA.sample_ps;
+    const t0 = Math.max(0, (s.first - 20) * ps), t1 = (s.first + s.length + 20) * ps;
+    const peakWin = s.t.windows[s.name];
+    // Ticks are whole steps; tiny negative values (under 2% of the cell's peak) are clipped at 0.
+    const step0 = niceStep(Math.max(cellTop - Math.min(cellLow, 0), 1e-3) / 4);
+    const lo = cellLow < -0.02 * cellTop ? Math.floor(cellLow / step0) * step0 : 0;
+    const hi = Math.ceil(cellTop / step0 - 1e-9) * step0;
+    const ticks = Math.round((hi - lo) / step0);
+    const X = (p) => left + (p - t0) / (t1 - t0) * (w - left - right);
+    const Y = (mv) => top + (hi - mv) / (hi - lo) * (h - top - bottom);
+    ctx.font = '12px "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif';
+    ctx.fillStyle = css('--ink-soft'); ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+    for (let k = 0; k <= ticks; k++) {
+      const mv = lo + step0 * k, y = Y(mv);
+      ctx.beginPath(); ctx.moveTo(left, y); ctx.lineTo(w - right, y); ctx.stroke();
+      ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(String(+mv.toFixed(3)), left - 6, y);
+    }
+    const step = niceStep((t1 - t0) / 1000 / 5);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    for (let ns = Math.ceil(t0 / 1000 / step) * step; ns <= t1 / 1000 + 1e-9; ns += step) {
+      ctx.fillText(ns.toFixed(step < 1 ? 1 : 0), X(ns * 1000), h - bottom + 6);
+    }
+    ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText('mV', 4, 0);
+    ctx.textAlign = 'right'; ctx.textBaseline = 'bottom'; ctx.fillText('ns after the clock edge', w - right, h);
+    ctx.save(); ctx.beginPath(); ctx.rect(left, top - 3, w - left - right, h - top - bottom + 3); ctx.clip();
+    const plot = (get, colour, width, dash) => {
+      ctx.strokeStyle = css(colour); ctx.lineWidth = width; ctx.setLineDash(dash); ctx.beginPath();
+      ctx.moveTo(X((s.first) * ps), Y(get(0) / 1000));
+      for (let k = 1; k < s.length; k++) ctx.lineTo(X((s.first + k) * ps), Y(get(k) / 1000));
+      ctx.stroke(); ctx.setLineDash([]);
+    };
+    plot((k) => s.dip[k], '--dip', 1.75, [5, 3]);
+    plot((k) => s.bounce[k], '--bounce', 1.75, [1.5, 2.5]);
+    plot((k) => s.dip[k] + s.bounce[k], '--both', 2.5, []);
+    ctx.restore();
+    const px = X(peakWin.time_ps), py = Y(peakWin.squeeze_mv);
+    ctx.fillStyle = css('--both'); ctx.beginPath(); ctx.arc(px, py, 4, 0, 2 * Math.PI); ctx.fill();
+    view = { s, X, t0, t1, left, right, w, ps };
+    const k = Number(scrub.value);
+    if (scrubbing) {
+      const x = X((s.first + k) * ps);
+      ctx.strokeStyle = css('--ink-soft'); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(x, top); ctx.lineTo(x, h - bottom); ctx.stroke();
+    }
+    const read = $('chart-read');
+    if (!scrubbing) {
+      read.textContent = `Peak squeeze ${fmtMv(peakWin.squeeze_mv)}, ${(peakWin.time_ps / 1000).toFixed(3)} ns after ${edgeWords(s.name)}: dip ${fmtMv(peakWin.dip_then_mv)}, bounce ${fmtMv(peakWin.bounce_then_mv)}.`;
+    } else {
+      read.textContent = `At ${((s.first + k) * ps / 1000).toFixed(3)} ns: dip ${fmt(s.dip[k])}, bounce ${fmt(s.bounce[k])}, squeeze ${fmt(s.dip[k] + s.bounce[k])}.`;
+    }
+    chart.setAttribute('aria-label', `Dip, bounce and squeeze of ${cells.name[selected]} on ${edgeWords(s.name)}. ${read.textContent}`);
+    scrub.setAttribute('aria-valuetext', `${((s.first + k) * ps / 1000).toFixed(3)} ns: dip ${fmt(s.dip[k])}, bounce ${fmt(s.bounce[k])}, squeeze ${fmt(s.dip[k] + s.bounce[k])}`);
+  }
+  function niceStep(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 2, 5, 10]) if (m * p >= v) return m * p; return 10 * p; }
+  function scrubTo(event) {
+    if (!view) return;
+    const rect = chart.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    if (x < view.left || x > view.w - view.right) return;
+    const p = view.t0 + (x - view.left) / (view.w - view.left - view.right) * (view.t1 - view.t0);
+    scrub.value = Math.max(0, Math.min(view.s.length - 1, Math.round(p / view.ps) - view.s.first));
+    scrubbing = true; drawChart();
+  }
+  chart.addEventListener('pointermove', scrubTo);
+  chart.addEventListener('pointerdown', scrubTo);
+  chart.addEventListener('pointerleave', (event) => { if (event.pointerType === 'mouse') { resetScrub(); drawChart(); } });
+  scrub.addEventListener('input', () => { scrubbing = true; drawChart(); });
+
+  // The worst traced squeezes.
+  const ranked = traced.map((t, k) => k).sort((a, b) => traced[b].squeeze_mv - traced[a].squeeze_mv).slice(0, 12);
+  for (const k of ranked) {
+    const t = traced[k], i = byName.get(t.instance);
+    const li = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'spot'; button.dataset.cell = i;
+    const label = document.createElement('span');
+    label.append(t.instance);
+    const small = document.createElement('small');
+    small.textContent = `${typeOf(i)}, ${(t.time_ps / 1000).toFixed(2)} ns after ${edgeWords(t.edge)}`;
+    label.append(small);
+    const b = document.createElement('b'); b.textContent = shortMv(t.squeeze_mv);
+    button.append(label, b);
+    button.addEventListener('click', () => select(i, true));
+    li.append(button); $('spots').append(li);
+  }
+
+  // Notes under the map.
+  const notes = DATA.notes || {};
+  const groups = [['What this is', notes.facts], ['Checked against transistor-level simulation', notes.checks], ['Not covered', notes.limits]];
+  for (const [title, items] of groups) {
+    if (!items || !items.length) continue;
+    const box = document.createElement('section');
+    const h = document.createElement('h2'); h.textContent = title; box.append(h);
+    const ul = document.createElement('ul');
+    for (const item of items) {
+      const li = document.createElement('li');
+      if (typeof item === 'string') li.textContent = item;
+      else {
+        li.append(`${item.name}: ${item.result}`);
+        if (item.href) { const a = document.createElement('a'); a.href = item.href; a.textContent = 'evidence'; li.append(' (', a, ')'); }
+      }
+      ul.append(li);
+    }
+    box.append(ul);
+    if (title.startsWith('Checked') && items.some((item) => item.href)) {
+      const p = document.createElement('p');
+      p.textContent = 'Evidence links open the records next to this page in the Droop repository.';
+      box.append(p);
+    }
+    $('notes').append(box);
+  }
+
+  computeSquares();
+  select(wi >= 0 ? wi : squares.ranked[0], false);
+  let resizeTimer = 0;
+  const redraw = () => { drawMap(); if (!$('trace-area').hidden) drawChart(); fitSticky(); };
+  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(redraw, 80); });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', redraw);
+})();
+</script>
+</body>
+</html>

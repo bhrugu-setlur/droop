@@ -1,0 +1,47 @@
+{
+  "method": "Read-only diagnostic of saved final controls. Later subwindows do not replace the required full-window comparison or change attempt13 failure.",
+  "windows": [
+    {
+      "diagnostic_start_physical_s": 2e-09,
+      "pair_maxima_a": [
+        1.3821018417514843e-06,
+        1.4990884363832373e-06
+      ]
+    },
+    {
+      "diagnostic_start_physical_s": 2.1e-09,
+      "pair_maxima_a": [
+        2.7237114905203025e-10,
+        9.866663762971267e-11
+      ]
+    },
+    {
+      "diagnostic_start_physical_s": 2.2e-09,
+      "pair_maxima_a": [
+        2.1258155304794692e-10,
+        4.662125480278556e-11
+      ]
+    },
+    {
+      "diagnostic_start_physical_s": 2.5e-09,
+      "pair_maxima_a": [
+        1.6195132752328122e-11,
+        3.946721695901037e-12
+      ]
+    },
+    {
+      "diagnostic_start_physical_s": 2.9e-09,
+      "pair_maxima_a": [
+        1.8971933812085534e-13,
+        4.8003688064685574e-14
+      ]
+    },
+    {
+      "diagnostic_start_physical_s": 3e-09,
+      "pair_maxima_a": [
+        1.2108799244184708e-13,
+        3.057908301192069e-14
+      ]
+    }
+  ]
+}

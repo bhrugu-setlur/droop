@@ -1,0 +1,37 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "attempt_label": "calibration-20260909-r2-17",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "9b29f1b8a6b92ddd9975434369d15b4dd0dce9fe9f234e7b1bcb59aa732cb0ff",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "numerical_fix": "Restore original approved R2 RELTOL 1e-5 and ABSTOL 1e-12 at all three levels; retain charge/timestep refinement and every comparison/pass limit. New independent review and exact version-2 run binding precede execution.",
+  "classification_fix": "Revision2 distinguishes jump candidates from steep local smooth continuation; every current/timing/charge/error bound and native setting remains unchanged. Earlier profiles retain revision1. Independent affected-contract review and exact version2runbinding remain required.",
+  "settling_fix": "Move only shared final-state observation from +4\u20135ns to +7\u20138ns within existing native window; unchanged stability/error limits, native decks, representation and resource bounds. Standing fix authority; requires actual independent review and new exact run binding.",
+  "comparison_route_fix": "Explicit revision3 uses original full-window raw maximum when <=1microamp, otherwise requires complete existing one-sided comparison. Retains all other gates and every signature reconstruction check. Actual affected-contract approval and exact version2 build binding required before native execution.",
+  "preparation_window_fix": "Move only all84 preparation and shared initial-control observation windows from [-5,-4]ns to [-3,-2]ns. Native stimulus/duration/options, error bounds and all comparison/model rules remain unchanged. Actual independent review and fresh exact run binding required.",
+  "terminal_diagnostic_fix": "Preserve a bounded JSON-quoted local terminal failure explanation while keeping portable evidence fields, process cleanup, native settings, scientific limits and exact prepared profile unchanged.",
+  "library_encoding_fix": "Derive candidate chunk encoding label from the validated model format version; preserve serialized bytes, chunk order and hashes.",
+  "temporary_output_monitor_fix": "Tolerate only NotFound for private descendants that vanish between enumeration, metadata and read_dir; preserve missing-root/other-error/unsafe-file/byte/entry/depth checks, ownership, cleanup and native/scientific settings.",
+  "unlinked_file_fix": "A regular file may report zero links during unlink. Count its observed bytes; reject link counts greater than one and include the actual count in that diagnostic. Preserve root/unsafe-file/byte/depth/entry limits, process ownership/cleanup, native settings and scientific profile.",
+  "preparation_guard_fix": "Uniform provisional 1ns quiet interval after preparation; translate preparation earlier0.9ns, preserve100ps move spacing and10ps ramps, all measured transitions/windows/options/duration/resources/numerical limits. Requires actual finalized independent review and new exact binding; no guarantee of full calibration success.",
+  "fine_charge_fix": "Set CHGTOL to1e-22,5e-23,2.5e-23C at the threelevels, dimensioned from unchanged1microamp budget and1fs classification scale dividedbyten. Keep originalR2RELTOL/ABSTOL, all othernative settings, preparation/stimulus/windows/duration/resources and every numerical/classificationpasslimit. Actual finalreview/exactbinding required; no convergence guarantee.",
+  "implementation_commit": "3c67620a8f04f5424957bd3fee983c5ce362629c",
+  "recorded_at_utc": "2026-09-09T19:02:36.610239+00:00",
+  "transient_iteration_fix": "Request ITL4=100 at every level, retain observed exact binding, fine-charge accuracy and all other settings/pass limits/resource caps. Cause remains unproven; actual independent final review and exact build binding precede execution.",
+  "charge_scale_fix": "Use CHGTOL1e-21/5e-22/2.5e-22 C: 10 times looser than attempts15/16 and100 times tighter than14. Keep ITL4=100 and every other setting, scientific pass limit and resource cap. It is a provisional numerical experiment, not a current-error guarantee; actual final independent review and exact version2 binding precede execution."
+}

@@ -1,0 +1,395 @@
+{
+ "format": "droop-cell-char-same-curves-v1",
+ "first": {
+  "tables_json_sha256": "ae84e85f3e83f4bcc636611b73ddb0ff599da833fcb25576c07b039f5d87fb1f",
+  "bin_sha256": "e9c6d1f53fc2079b36003a210b26f2169b6fac3305eceeb318c6a084e675dcbc",
+  "rail": "vss"
+ },
+ "second": {
+  "tables_json_sha256": "64945ef9cc9d0ba90772d8fd140301293d44d4bf60408e6d2a40ee8d954b2773",
+  "bin_sha256": "f629b002db702ed04b3c0ff7c3e0a8c2e98ba019cb5312a5b2d58667ad50961a",
+  "rail": "vss"
+ },
+ "classes_compared": 54,
+ "all_identical": true,
+ "classes": [
+  {
+   "class_key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], true]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", false]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], true]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", false]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", false]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_1\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_1\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S0\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", true], [\"S1\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S0\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", true], [\"S1\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S1\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", false], [\"S1\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S1\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", true], [\"S1\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", false], [\"S1\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", false], [\"S1\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", false], [\"S1\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__mux4_2\", \"S1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"A2\", false], [\"A3\", false], [\"S0\", true], [\"S1\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkinv_8\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  },
+  {
+   "class_key": "[\"sky130_fd_sc_hd__clkinv_8\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "same_axes": true,
+   "largest_difference_a": 0.0,
+   "identical": true
+  }
+ ]
+}

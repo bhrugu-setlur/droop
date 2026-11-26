@@ -1,0 +1,26 @@
+{
+  "case_states": {
+    "validated": 9,
+    "invalid": 1,
+    "not_run": 746
+  },
+  "native_calls_started": 84,
+  "validated_native_proofs": 83,
+  "maximum_original_pair_current_difference_a": 4.000131554710501e-05,
+  "maximum_revised_smooth_difference_a": 4.324236627919364e-07,
+  "maximum_total_reconstruction_charge_c": 1.1579213413462823e-21,
+  "first_failed_invocation": {
+    "key": {
+      "event": 1,
+      "kind": "calibration",
+      "level": 2,
+      "load_index": 0,
+      "phase": "calibration",
+      "slew_index": 0
+    },
+    "state": {
+      "state": "failed"
+    }
+  },
+  "summary_sha256": "10d3eb1f9b186e9de46965d8684cb1d46bfa0a52bc516ec11b95cd39c69a720d"
+}

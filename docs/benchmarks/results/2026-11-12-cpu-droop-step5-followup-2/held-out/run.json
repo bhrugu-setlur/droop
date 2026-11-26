@@ -1,0 +1,11 @@
+{
+ "started_utc": "2026-11-12T20:06:19Z",
+ "ended_utc": "2026-11-12T20:35:40Z",
+ "workers": 6,
+ "decks": 56,
+ "failures": 0,
+ "tool": {
+  "commit": "3f29810940cd73b7a21dfcfb7b4453d67fdc106a",
+  "tracked_files_clean": true
+ }
+}

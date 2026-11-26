@@ -1,0 +1,122 @@
+{
+ "calibration/edge-0355-rise-comparison.json": {
+  "bytes": 12020,
+  "sha256": "1dd0a734250be20f50d30071fbc72ba8886eef329b9eeb6115570006a9cf3f06"
+ },
+ "edges/edge-0159-rise/L0/deck.cir": {
+  "bytes": 197926,
+  "sha256": "1e28463e0037495eca57d41fc00c0b284201f7bbf52df352e9cb1c21128c0b1d"
+ },
+ "edges/edge-0159-rise/L0/run.log": {
+  "bytes": 31582,
+  "sha256": "8173ff9dc2202192667855f127716a104725fe9d9186a5b99fa92599bf472801"
+ },
+ "edges/edge-0159-rise/L1/deck.cir": {
+  "bytes": 197926,
+  "sha256": "7ae4b6a92f58c382e40faa87d5277688efb08669761050b853b646c9428cd5d3"
+ },
+ "edges/edge-0159-rise/L1/run.log": {
+  "bytes": 39135,
+  "sha256": "f084d5b44e20b5575be60511becb385f4b29c68a718337d5ab704057be275235"
+ },
+ "edges/edge-0159-rise/droop-events.json": {
+  "bytes": 13269,
+  "sha256": "48ae58f98c1bf8c8dc57481560d5c685be860d5f452157842a2a277883d4c0b5"
+ },
+ "edges/edge-0159-rise/expected-outputs.json": {
+  "bytes": 2605,
+  "sha256": "3df42cd56660c639c8fa0555f565d2d9dcfc992783121ebf14750b83b8954e87"
+ },
+ "edges/edge-0230-fall/L0/deck.cir": {
+  "bytes": 198310,
+  "sha256": "69f87677f3c29318887cc39f19f750b94f4a894f4c73de1355d91d5f6781b4b6"
+ },
+ "edges/edge-0230-fall/L0/run.log": {
+  "bytes": 31198,
+  "sha256": "0953b8678edc720d6fc7f8657a8fdcdc225e88a8adbe3cf46a14725acbc61871"
+ },
+ "edges/edge-0230-fall/L1/deck.cir": {
+  "bytes": 198310,
+  "sha256": "89a8be7734c4d607871aa6a495d56be33c523659e0c1aec6565f0d4510009f4b"
+ },
+ "edges/edge-0230-fall/L1/run.log": {
+  "bytes": 31608,
+  "sha256": "0a4c2541c42d6912c2feadbf231f7131f0e4213116ecb7f28b6159db89625256"
+ },
+ "edges/edge-0230-fall/droop-events.json": {
+  "bytes": 9298,
+  "sha256": "bdf08c9b95374ecd28b31c51b5ee98debb4a5e78080f098a8f78cb2cf171c0fb"
+ },
+ "edges/edge-0230-fall/expected-outputs.json": {
+  "bytes": 2605,
+  "sha256": "31c7de2cf667e8ba9fac4d7c1189d4ab95398b6bf136d35b4565d2a40ad7d6a1"
+ },
+ "frozen/block.json": {
+  "bytes": 8969,
+  "sha256": "e6335a79f7063f450d4a1fbeeb0293bf781889a3fff7915d3d18305242615163"
+ },
+ "frozen/contract-1-superseded.json": {
+  "bytes": 3723,
+  "sha256": "8303805f6558bc33bd9cd0490017f4c4cdd5c205e7662ccdb04a420c6d287b07"
+ },
+ "frozen/contract-2-superseded.json": {
+  "bytes": 5235,
+  "sha256": "294d1cd534d821d5f30feef37bb375ad9507e298734b7cdc09c408c6a070ebfa"
+ },
+ "frozen/contract.json": {
+  "bytes": 4165,
+  "sha256": "84b667fa6ec064d2e2ec4e194833a7b0f52d7b9e621b3c0cf06dd00935ded683"
+ },
+ "frozen/grid.sp": {
+  "bytes": 142051,
+  "sha256": "50807de5904638b95d14fc860bc953d842dfa065916f601583986836999dbc2f"
+ },
+ "frozen/ngspice.json": {
+  "bytes": 181,
+  "sha256": "3b60a37d839a69912f02188b86de01049169a846721a89afd945999fb11b4656"
+ },
+ "frozen/nodes.json": {
+  "bytes": 1797,
+  "sha256": "467b5f75cde87635fc0e33b36d1f45e750ee9fe232dc0b03f1749b6b232c6817"
+ },
+ "frozen/prepare-summary.json": {
+  "bytes": 977,
+  "sha256": "869db4374d4f6326c1a62c586533f08918e104ff391134cdf66266cbca6686af"
+ },
+ "outside-git.json": {
+  "bytes": 6900,
+  "sha256": "14ad4edf68f0b92f947b7c2ec36f1a84ffc1433b30497e08f66a9dbeffbba0e9"
+ },
+ "result.md": {
+  "bytes": 6443,
+  "sha256": "76a1f35ccf8138278d717d14e899fad4bf76690a1c5e297ffa2bfbfc391461a9"
+ },
+ "reviews/contract-check-r1.md": {
+  "bytes": 14004,
+  "sha256": "a2838793fca8b0d40ae9090757dd6e23226d73e59b30131c889312502949c514"
+ },
+ "reviews/contract-check-r2.md": {
+  "bytes": 11911,
+  "sha256": "7ca9b25f87631ccd1ab9d27cb61e7e098eae3ad28f06aab9ff2bfc1b5cf3dfff"
+ },
+ "run/check-report.json": {
+  "bytes": 7164,
+  "sha256": "6777ce8a79aef729d24173b73dcbbebd9381646007aacebf5eaf389e8a3c9278"
+ },
+ "run/driver.log": {
+  "bytes": 99,
+  "sha256": "9daeba59266ba9c50a04a8fa7e477fd32469b49cc2459be42fbb344d87673d13"
+ },
+ "run/run-started.json": {
+  "bytes": 345,
+  "sha256": "e59b84de34168b4c4e37246c99626ed499e7a5f2ee52f375a9bfae36093e070b"
+ },
+ "run/run.json": {
+  "bytes": 310,
+  "sha256": "c9eebcf55c114a5f0e42c2874f6b5211ad629eb7ffbe7c75cbbb10fd0bf7b54d"
+ },
+ "run/stop.json": {
+  "bytes": 333,
+  "sha256": "e073aeef8834e3a7d34cdde91eff18148268072f87206f313c2f674f19bad7d1"
+ }
+}

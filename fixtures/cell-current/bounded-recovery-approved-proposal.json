@@ -1,0 +1,89 @@
+{
+  "format": "droop-proposed-bounded-recovery-contract-v1",
+  "scope": "diagnostic only; neither a qualified profile nor a full-calibration or held-out authorization",
+  "current_status": "proposed; this artifact grants no native execution",
+  "coordinates": [
+    [
+      28,
+      3,
+      0
+    ],
+    [
+      34,
+      1,
+      1
+    ],
+    [
+      34,
+      2,
+      1
+    ],
+    [
+      34,
+      2,
+      2
+    ]
+  ],
+  "order": [
+    "baseline",
+    "voltage-half",
+    "voltage-half-clock-iterations1000"
+  ],
+  "requests_per_arm": 36,
+  "distinct_decks_per_arm": {
+    "baseline": 30,
+    "voltage-half": 30,
+    "voltage-half-clock-iterations1000": 30
+  },
+  "resources_per_arm": {
+    "workers": 4,
+    "per_child_wall_timeout_s": 120,
+    "total_wall_timeout_s": 1800,
+    "wall_clock": "sleep-inclusive",
+    "raw_byte_cap": 33554432,
+    "maximum_samples": 1000000,
+    "per_stream_byte_cap": 1048576,
+    "attempt_byte_cap": 4294967296,
+    "required_free_bytes": 35366371328
+  },
+  "baseline_profile_sha256": "6707dedbaf8b55040e3c7f6faa6db69358f0b651c17d83c6cb657c7f79a86ff3",
+  "manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "native_tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "frozen_deck_matrix_sha256": "cfe2085c1c4d66f2b84ae244995a4ee74b775f4eb865bcab86c3b204c2de0efd",
+  "policy_changes": {
+    "voltage-half": "Multiplexer VNTOL [1e-6,5e-7,2.5e-7] to[5e-7,2.5e-7,1.25e-7] V; clock buffer[2.5e-7,1.25e-7,6.25e-8] to[1.25e-7,6.25e-8,3.125e-8] V, every role/level. All other bytes unchanged.",
+    "voltage-half-clock-iterations1000": "Same VNTOL changes plus clock-buffer-only ITL4 1000000 to1000. Multiplexer ITL4 remains1000000."
+  },
+  "unchanged_charge_floors_c": {
+    "multiplexer": 8e-22,
+    "clock_buffer": 4e-20
+  },
+  "rationale": "Tighter voltage convergence is a fixed hypothesis for the reproduced curve differences. A bounded clock-buffer Newton-iteration hypothesis tests whether adaptive stepping can avoid the isolated slow call. Neither is validated; raw absence does not establish the internal timeout cause. Preserve the previously established charge floors rather than assuming they are the cause.",
+  "arms_fixed_before_execution": true,
+  "within_arm_identical_deck_reuse": true,
+  "cross_arm_or_prior_attempt_reuse": false,
+  "numerical_limits_changed": false,
+  "held_out_references_authorized": false,
+  "full_calibration_authorized": false,
+  "expected_failures_retained": true,
+  "automatic_retry": false,
+  "estimated_native_minutes": [
+    20,
+    45
+  ],
+  "maximum_total_native_minutes": 90,
+  "execution_prerequisites": [
+    "Explicit user amendment approval for this diagnostic contract",
+    "Guarded diagnostic implementation on clean identified build, focused/full software checks and actual independent code/measurement review with exact version-2 binding",
+    "Exporter must reproduce these exact decks and counts; current calibration build does not admit these new policies",
+    "Actual source/tool/READY/provenance, AC/open-lid, unused prefixes and free-space checks"
+  ],
+  "follow_up": [
+    "Retain and independently review all three diagnostic outcomes, including baseline failures",
+    "No candidate is usable unless all four fixed conditions and every numerical/resource gate pass",
+    "Later qualification and full protocols remain separate; this proposal does not authorize their execution",
+    "Proposed qualification coverage should include all1176 multiplexer and98 clock-buffer conditions in union with original686:1818 unique conditions; approval of this diagnostic does not approve that later expanded qualification"
+  ],
+  "monitoring": "Keep the agent session active while these bounded diagnostics run; parse the scientific terminal even if CLI exit code is zero. Detached execution alone is not continuous agent supervision.",
+  "earlier_partial_preparation": "The unused bounded-recovery-proposal folder retains baseline decks from an aborted preparation. Its charge-token assertion rejected an incorrect assumed multiplexer charge before any simulator or finalized proposal. This voltage-only proposal replaces that unissued draft."
+}

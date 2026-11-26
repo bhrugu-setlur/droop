@@ -1,0 +1,125 @@
+{
+  "mode": "diagnostic only",
+  "runs": [
+    {
+      "name": "e52-h250-q6.25e-23-v1e-06",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 250.0,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 1e-06,
+      "deck_sha256": "e9069fcde6c5dd3d7b83853dce7c202333688351252904e9f725463566a0efd3",
+      "baseline_level": null,
+      "original_deck_sha256": "963485c59c4d88f38a93761fb84c1711b82cb209441a94937cf8f3a1673d2d04",
+      "exit_code": 0,
+      "seconds": 5.79,
+      "resource_failure": null,
+      "deck.cir_sha256": "e9069fcde6c5dd3d7b83853dce7c202333688351252904e9f725463566a0efd3",
+      "stdout.txt_sha256": "36527546d0e0d9a06b218125b8c1a9ce116797013f88479e5eff78a1219cbedf",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "bbee2af4ac2112cba19da5ad229d55d7a0a7dc420e036efde4fb81318ffa5322",
+      "samples": 88449,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h125-q6.25e-23-v5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 125.0,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 5e-07,
+      "deck_sha256": "780d9b143bc3a355dce2acf28085f7f37c0aa3662d438455c0ddc6696e316cda",
+      "baseline_level": null,
+      "original_deck_sha256": "a306e28acd4d039ac57442293ec3fa428c2b126c4c53730dd470e318b8c79e5b",
+      "exit_code": 0,
+      "seconds": 9.902,
+      "resource_failure": null,
+      "deck.cir_sha256": "780d9b143bc3a355dce2acf28085f7f37c0aa3662d438455c0ddc6696e316cda",
+      "stdout.txt_sha256": "46de25df0726a33a0d79db1653a41892e6ec75ff187a4a4d8ded9f0b08339599",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "ee6e084f799b81796f3251128d2022616770571319dbce38f22ca9a8b0ce8b25",
+      "samples": 159852,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h250-q6.25e-23-v1e-06",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 250.0,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 1e-06,
+      "deck_sha256": "733b2a2e747a0dfe47f2962347d8b24a48df0b41b4a6ee87403af06150254a18",
+      "baseline_level": null,
+      "original_deck_sha256": "40001255d431fc66f205a5ad5901d3131abf4ba39ecce83085d80e6c2e868793",
+      "exit_code": 0,
+      "seconds": 5.999,
+      "resource_failure": null,
+      "deck.cir_sha256": "733b2a2e747a0dfe47f2962347d8b24a48df0b41b4a6ee87403af06150254a18",
+      "stdout.txt_sha256": "3aa288aea23a4acd13bc5b35db964a2140144918b9d6409f56d5e3b484cafd4e",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "e753e5addeee543392521f63a777731e8d6ecd2afa73b116c8f1852c57e4ddb2",
+      "samples": 92045,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h125-q6.25e-23-v5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 125.0,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 5e-07,
+      "deck_sha256": "1550717166ec2972d80f54505bec2f65a327d6aa83d9cfb24695eceae01e428b",
+      "baseline_level": null,
+      "original_deck_sha256": "aea8d800966a3230d4ce21093f76140974282e6beedd946ba74df733bfc45541",
+      "exit_code": 0,
+      "seconds": 9.941,
+      "resource_failure": null,
+      "deck.cir_sha256": "1550717166ec2972d80f54505bec2f65a327d6aa83d9cfb24695eceae01e428b",
+      "stdout.txt_sha256": "8d88bc1e235dd55ed426bf6f9bb8ed8b3f1aee21a3d4766267855af9584e045b",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "07a0f0201efecb4c52ba150c59948d22c74c31ed809a5e174fe0494608cdccb7",
+      "samples": 163338,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "e52-h250-q6.25e-23-v1e-06",
+        "e52-h125-q6.25e-23-v5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "voltage_tolerance_v"
+      ],
+      "raw_full_max_a": 2.974860327965704e-07,
+      "raw_local_max_a": 5.7845116255296865e-08,
+      "raw_local_peak_s": -8.332172944921448e-12
+    },
+    {
+      "pair": [
+        "e55-h250-q6.25e-23-v1e-06",
+        "e55-h125-q6.25e-23-v5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "voltage_tolerance_v"
+      ],
+      "raw_full_max_a": 3.559337737198208e-06,
+      "raw_local_max_a": 3.559337737198208e-06,
+      "raw_local_peak_s": 5.486508613905145e-12
+    }
+  ]
+}

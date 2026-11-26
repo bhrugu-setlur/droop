@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+# Runs ngspice on a frozen grid-delivery deck and writes its reference values.
+
+"""Produce the converged ngspice reference for a grid-delivery deck.
+
+Usage: grid-delivery-reference DECK OUT RAW_DIR
+
+Runs ngspice twice, each in a new private folder: once on the deck as written
+and once with the deck's maximum time step halved. Every computed point is
+read from ngspice's binary raw file at full precision. OUT (must not exist)
+gets, per mesh node, the lowest voltage and its time over the computed points
+and the voltage on the deck's output grid by linear interpolation. The
+reference is valid only if the two runs agree within 1 uV at every node's
+minimum and every grid sample. RAW_DIR (must not exist) keeps both raw files
+and ngspice's output. This tool launches ngspice; default tests never run it.
+"""
+
+import array
+import bisect
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+FORMAT = "droop-grid-delivery-reference-v1"
+AGREEMENT_LIMIT_V = 1e-6
+TIMEOUT_S = 3600
+
+
+def read_bytes(path):
+    with open(path, "rb") as handle:
+        return handle.read()
+
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def deck_settings(text):
+    """Return the .tran values and the node list of the deck's write command."""
+    tran = [line for line in text.splitlines() if line.lower().startswith(".tran ")]
+    write = [line for line in text.splitlines() if line.startswith("write reference.raw ")]
+    if len(tran) != 1 or len(write) != 1:
+        raise SystemExit("deck needs exactly one .tran line and one 'write reference.raw' line")
+    fields = tran[0].split()
+    if len(fields) != 5:
+        raise SystemExit(".tran must give step, stop, start and maximum step")
+    step, stop, start, maximum = (float(value) for value in fields[1:])
+    if start != 0.0:
+        raise SystemExit(".tran start must be 0")
+    vectors = write[0].split()[2:]
+    nodes = [vector[2:-1] for vector in vectors]
+    if not nodes or any(vector != f"v({name})" for vector, name in zip(vectors, nodes)):
+        raise SystemExit("write command must list v(node) vectors")
+    return tran[0], step, stop, maximum, nodes
+
+
+def read_raw(data, nodes):
+    head, separator, body = data.partition(b"Binary:\n")
+    if not separator:
+        raise SystemExit("raw file is not binary")
+    header = head.decode()
+    fields = {}
+    for line in header.splitlines():
+        if ":" in line and not line.startswith("\t"):
+            key, value = line.split(":", 1)
+            fields[key.strip()] = value.strip()
+    if fields.get("Flags") != "real":
+        raise SystemExit("raw file must hold real values")
+    variables = int(fields["No. Variables"])
+    points = int(fields["No. Points"])
+    names = [line.split("\t")[2] for line in header.split("Variables:\n", 1)[1].splitlines() if line.startswith("\t")]
+    if names != ["time"] + [f"v({node})" for node in nodes]:
+        raise SystemExit(f"raw variables {names[:3]}... do not match the deck")
+    if len(body) != 8 * variables * points:
+        raise SystemExit("raw file length does not match its header")
+    if sys.byteorder != "little":
+        raise SystemExit("raw files are read as little-endian doubles")
+    values = array.array("d")
+    values.frombytes(body)
+    columns = [values[k::variables] for k in range(variables)]
+    times = columns[0]
+    if any(later <= earlier for earlier, later in zip(times, times[1:])):
+        raise SystemExit("raw times are not strictly increasing")
+    return times, columns[1:]
+
+
+def interpolate(times, values, t):
+    k = bisect.bisect_right(times, t)
+    if k == 0:
+        return values[0]
+    if k == len(times):
+        return values[-1]
+    t0, t1 = times[k - 1], times[k]
+    return values[k - 1] + (t - t0) / (t1 - t0) * (values[k] - values[k - 1])
+
+
+def run(ngspice, deck_text, keep):
+    os.mkdir(keep, 0o700)
+    with tempfile.TemporaryDirectory() as work:
+        with open(os.path.join(work, "deck.cir"), "x") as handle:
+            handle.write(deck_text)
+        started = time.monotonic()
+        result = subprocess.run([ngspice, "-b", "deck.cir"], cwd=work, capture_output=True, timeout=TIMEOUT_S)
+        seconds = time.monotonic() - started
+        for name, data in (("stdout.txt", result.stdout), ("stderr.txt", result.stderr)):
+            with open(os.path.join(keep, name), "xb") as handle:
+                handle.write(data)
+        raw_path = os.path.join(work, "reference.raw")
+        if result.returncode != 0 or not os.path.exists(raw_path):
+            raise SystemExit(f"ngspice failed (exit {result.returncode}); see {keep}")
+        raw = read_bytes(raw_path)
+        with open(os.path.join(keep, "reference.raw"), "xb") as handle:
+            handle.write(raw)
+    warnings = sorted({line.strip() for line in result.stdout.decode(errors="replace").splitlines()
+                       + result.stderr.decode(errors="replace").splitlines() if "warning" in line.lower()})
+    return raw, {"seconds": round(seconds, 1), "raw_sha256": sha256(raw), "raw_bytes": len(raw),
+                 "stderr_bytes": len(result.stderr), "warnings": warnings}
+
+
+def summarize(raw, nodes, step, stop):
+    times, columns = read_raw(raw, nodes)
+    count = round(stop / step)
+    grid = [k * step for k in range(count + 1)]
+    summary = []
+    for node, values in zip(nodes, columns):
+        lowest = min(range(len(values)), key=lambda k: (values[k], k))
+        summary.append({"node": node, "minimum_v": values[lowest], "minimum_time_s": times[lowest],
+                        "samples_v": [interpolate(times, values, t) for t in grid]})
+    return summary, len(times)
+
+
+def main(argv):
+    if len(argv) != 4:
+        raise SystemExit(__doc__)
+    deck_path, out, raw_dir = argv[1:]
+    if os.path.exists(out) or os.path.exists(raw_dir):
+        raise SystemExit("OUT and RAW_DIR must not exist")
+    deck_bytes = read_bytes(deck_path)
+    text = deck_bytes.decode()
+    tran_line, step, stop, maximum, nodes = deck_settings(text)
+    ngspice = shutil.which("ngspice")
+    if ngspice is None:
+        raise SystemExit("ngspice not found")
+    binary = read_bytes(os.path.realpath(ngspice))
+    banner = subprocess.run([ngspice, "--version"], capture_output=True, timeout=60).stdout.decode(errors="replace")
+    version = next((line.strip("* ").strip() for line in banner.splitlines() if "ngspice-" in line), "unknown")
+    check_tran = tran_line.rsplit(" ", 1)[0] + " " + repr(maximum / 2)
+    os.mkdir(raw_dir, 0o700)
+    main_raw, main_run = run(ngspice, text, os.path.join(raw_dir, "main"))
+    check_raw, check_run = run(ngspice, text.replace(tran_line, check_tran), os.path.join(raw_dir, "half-step"))
+    nodes_main, main_run["points"] = summarize(main_raw, nodes, step, stop)
+    nodes_check, check_run["points"] = summarize(check_raw, nodes, step, stop)
+    minimum_difference = max(abs(a["minimum_v"] - b["minimum_v"]) for a, b in zip(nodes_main, nodes_check))
+    sample_difference = max(abs(x - y) for a, b in zip(nodes_main, nodes_check)
+                            for x, y in zip(a["samples_v"], b["samples_v"]))
+    valid = minimum_difference <= AGREEMENT_LIMIT_V and sample_difference <= AGREEMENT_LIMIT_V
+    reference = {
+        "format": FORMAT,
+        "deck_sha256": sha256(deck_bytes),
+        "ngspice": {"version": version, "sha256": sha256(binary)},
+        "settings": {"output_step_s": step, "stop_s": stop, "maximum_step_s": maximum,
+                     "check_maximum_step_s": maximum / 2},
+        "runs": {"main": main_run, "half_step": check_run},
+        "agreement": {"limit_v": AGREEMENT_LIMIT_V, "max_minimum_difference_v": minimum_difference,
+                      "max_sample_difference_v": sample_difference, "valid": valid},
+        "nodes": nodes_main,
+    }
+    with open(out, "x") as handle:
+        json.dump(reference, handle, indent=0)
+        handle.write("\n")
+    print(json.dumps({"valid": valid, "agreement": reference["agreement"],
+                      "main_seconds": main_run["seconds"], "check_seconds": check_run["seconds"]}))
+
+
+if __name__ == "__main__":
+    main(sys.argv)

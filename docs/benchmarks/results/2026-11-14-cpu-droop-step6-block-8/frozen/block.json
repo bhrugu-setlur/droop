@@ -1,0 +1,338 @@
+{
+ "format": "droop-step6-block-v1",
+ "center_um": [
+  96.14,
+  424.32
+ ],
+ "half_um": 40.0,
+ "margin_um": 80.0,
+ "box_um": [
+  [
+   -23.42,
+   214.78
+  ],
+  [
+   306.24,
+   542.4
+  ]
+ ],
+ "cells": {
+  "u0": {
+   "instance": "_15645_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_120980_408000"
+  },
+  "u1": {
+   "instance": "_15647_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_60720_408000"
+  },
+  "u2": {
+   "instance": "_15648_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_85560_424320"
+  },
+  "u3": {
+   "instance": "_15657_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_121440_408000"
+  },
+  "u4": {
+   "instance": "_15947_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_121900_391680"
+  },
+  "u5": {
+   "instance": "_15957_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_86480_391680"
+  },
+  "u6": {
+   "instance": "_15960_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_120520_386240"
+  },
+  "u7": {
+   "instance": "_16146_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_122360_462400"
+  },
+  "u8": {
+   "instance": "_16150_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_130640_462400"
+  },
+  "u9": {
+   "instance": "_16493_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_130180_440640"
+  },
+  "u10": {
+   "instance": "_16495_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_59340_440640"
+  },
+  "u11": {
+   "instance": "_16496_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_101200_440640"
+  },
+  "u12": {
+   "instance": "_16497_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_129720_440640"
+  },
+  "u13": {
+   "instance": "_17132_",
+   "cell": "sky130_fd_sc_hd__mux4_2",
+   "node": "ITermNode_li1_93380_413440"
+  },
+  "u14": {
+   "instance": "clkbuf_6_8_0_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_96140_424320"
+  },
+  "u15": {
+   "instance": "clkbuf_leaf_30_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_71760_397120"
+  },
+  "u16": {
+   "instance": "clkbuf_leaf_32_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_123280_418880"
+  },
+  "u17": {
+   "instance": "clkbuf_leaf_33_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_105800_435200"
+  },
+  "u18": {
+   "instance": "clkbuf_leaf_34_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_82340_456960"
+  },
+  "u19": {
+   "instance": "clkbuf_leaf_43_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_134780_456960"
+  },
+  "u20": {
+   "instance": "clkload121",
+   "cell": "sky130_fd_sc_hd__clkbuf_1",
+   "node": "ITermNode_li1_67850_402560"
+  },
+  "u21": {
+   "instance": "clkload123",
+   "cell": "sky130_fd_sc_hd__clkbuf_1",
+   "node": "ITermNode_li1_78430_451520"
+  },
+  "u22": {
+   "instance": "clkload131",
+   "cell": "sky130_fd_sc_hd__clkbuf_1",
+   "node": "ITermNode_li1_119370_413440"
+  },
+  "u23": {
+   "instance": "clkload7",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_96140_418880"
+  },
+  "u24": {
+   "instance": "dmem_inst.mem[224][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_127420_446080"
+  },
+  "u25": {
+   "instance": "dmem_inst.mem[224][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_120060_397120"
+  },
+  "u26": {
+   "instance": "dmem_inst.mem[224][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_118680_413440"
+  },
+  "u27": {
+   "instance": "dmem_inst.mem[225][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_125120_435200"
+  },
+  "u28": {
+   "instance": "dmem_inst.mem[225][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_120060_402560"
+  },
+  "u29": {
+   "instance": "dmem_inst.mem[226][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_119600_440640"
+  },
+  "u30": {
+   "instance": "dmem_inst.mem[226][3]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_114540_456960"
+  },
+  "u31": {
+   "instance": "dmem_inst.mem[226][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_113620_386240"
+  },
+  "u32": {
+   "instance": "dmem_inst.mem[226][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_113160_402560"
+  },
+  "u33": {
+   "instance": "dmem_inst.mem[227][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_120060_435200"
+  },
+  "u34": {
+   "instance": "dmem_inst.mem[227][3]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_115920_462400"
+  },
+  "u35": {
+   "instance": "dmem_inst.mem[227][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_115460_391680"
+  },
+  "u36": {
+   "instance": "dmem_inst.mem[227][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_114540_418880"
+  },
+  "u37": {
+   "instance": "dmem_inst.mem[228][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_56580_413440"
+  },
+  "u38": {
+   "instance": "dmem_inst.mem[236][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_97060_435200"
+  },
+  "u39": {
+   "instance": "dmem_inst.mem[236][3]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_96140_462400"
+  },
+  "u40": {
+   "instance": "dmem_inst.mem[236][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_82800_397120"
+  },
+  "u41": {
+   "instance": "dmem_inst.mem[236][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_81420_435200"
+  },
+  "u42": {
+   "instance": "dmem_inst.mem[236][7]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_90160_408000"
+  },
+  "u43": {
+   "instance": "dmem_inst.mem[237][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_96140_446080"
+  },
+  "u44": {
+   "instance": "dmem_inst.mem[237][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_81420_386240"
+  },
+  "u45": {
+   "instance": "dmem_inst.mem[237][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_80040_429760"
+  },
+  "u46": {
+   "instance": "dmem_inst.mem[237][7]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_92000_413440"
+  },
+  "u47": {
+   "instance": "dmem_inst.mem[238][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_92460_446080"
+  },
+  "u48": {
+   "instance": "dmem_inst.mem[238][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_78660_386240"
+  },
+  "u49": {
+   "instance": "dmem_inst.mem[238][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_76360_424320"
+  },
+  "u50": {
+   "instance": "dmem_inst.mem[238][7]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_83720_413440"
+  },
+  "u51": {
+   "instance": "dmem_inst.mem[239][0]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_91540_440640"
+  },
+  "u52": {
+   "instance": "dmem_inst.mem[239][1]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_75440_462400"
+  },
+  "u53": {
+   "instance": "dmem_inst.mem[239][5]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_76820_391680"
+  },
+  "u54": {
+   "instance": "dmem_inst.mem[239][6]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_77740_429760"
+  },
+  "u55": {
+   "instance": "dmem_inst.mem[239][7]$_DFFE_PP_",
+   "cell": "sky130_fd_sc_hd__edfxtp_1",
+   "node": "ITermNode_li1_85560_408000"
+  },
+  "u56": {
+   "instance": "place2606",
+   "cell": "sky130_fd_sc_hd__buf_4",
+   "node": "ITermNode_li1_116840_462400"
+  }
+ },
+ "cell_types": {
+  "sky130_fd_sc_hd__mux4_2": 14,
+  "sky130_fd_sc_hd__clkbuf_16": 7,
+  "sky130_fd_sc_hd__clkbuf_1": 3,
+  "sky130_fd_sc_hd__edfxtp_1": 32,
+  "sky130_fd_sc_hd__buf_4": 1
+ },
+ "grid": {
+  "resistors": 10594,
+  "supply_points": 168,
+  "nodes": 10028,
+  "reduced_resistors": 1653,
+  "reduction_check_v": 4.891486521385602e-15
+ },
+ "edges": {
+  "edge-0355-rise": {
+   "input_changes": 42,
+   "droop_events": 42,
+   "event_kinds": {
+    "m": 38,
+    "c": 4
+   }
+  },
+  "edge-0230-fall": {
+   "input_changes": 42,
+   "droop_events": 42,
+   "event_kinds": {
+    "m": 38,
+    "c": 4
+   }
+  }
+ }
+}

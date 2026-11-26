@@ -1,0 +1,36 @@
+{
+ "format": "droop-cpu-droop-run-record-v1",
+ "estimate": 4,
+ "droop_commit_of_tools": "a8c4b4ae0 (events, merge, report); solve binary as estimates 2 and 3; charges composed with estimate 2's tools/compose_charges.py",
+ "inputs": "as estimate 3 (docs/benchmarks/results/2026-11-12-cpu-droop-estimate-3/run-record.json), with follow-up 2 tables merged after step 5's and follow-up 1's. The events and tables are byte for byte the ones step 6 used (target/cpu-droop-step6-20261112/events-2, built November 12).",
+ "tables": {
+  "tables.bin": "dbdd6ce95a5ec9491a38bd1ce05ce290a72a349d482e2f0272f73c1a749fc2a3",
+  "tables.json": "a7cbceae153dbfb57d1d8f12c5922cd4a80e9e7510f91005303892d5c6cc01c9",
+  "merge": "merge-tables of step 5 build-3 (20 classes), follow-up 1 build-2 (4 classes) and follow-up 2 (12 classes); tables/merge-record.json",
+  "merge_record_sha256": "8454829681f5733a5059da58202f193953200c8281b9b640768578653729cfe5",
+  "evidence": [
+   "docs/benchmarks/results/2026-11-11-cpu-droop-step5-tables",
+   "docs/benchmarks/results/2026-11-12-cpu-droop-step5-followup-1",
+   "docs/benchmarks/results/2026-11-12-cpu-droop-step5-followup-2"
+  ]
+ },
+ "binaries_sha256": {
+  "cpu_droop (solve)": "5c4a6d4ac67385f6661468b0f9c84543a5b877132e47e34439fcdcbb092aa925"
+ },
+ "intermediate_sha256 (kept outside git, target/cpu-droop-step5-20261111/estimate-4 in the cell-current-inputs checkout)": {
+  "events.json": "8869a8c7d3d77960019098492d34daefbfca1581762d8d4a50e04191b211bc77",
+  "charges.json": "05e25526b14d5a34f15779a13f62e0966eb6a5b6fd4c3e71d603b902aadcd8fd",
+  "solve-final/solve.json": "99745c09aa151d2b21b56b96d584c137f3a51991ba8b00fcedcd235eafecfcf2",
+  "solve-batch-0/solve.json": "cd09a7a64bcd6b4c784bfe10d28d40a0a3f84d6cd5d3dec8797b433d27d4906f",
+  "solve-batch-1/solve.json": "c2dcb1ae558cc043b35d48a69a302c21ec9a7e7b7934b06a04c5bca09d5b594e",
+  "solve-batch-2/solve.json": "0f89658f2963f5b028b362a449b1954a51e8f730d169906d43f2283e4bc5b58f",
+  "solve-batch-3/solve.json": "21a360c38786781a554b2bd88ae357d743058b75779df397672229629b54c767",
+  "solve-batch-4/solve.json": "66d2b0eb27dbb40ae41d6ebf69b13251a96f8db1a9298a61db17aff78a637710",
+  "solve-batch-5/solve.json": "3f3f2ce9b8b6a22c3000555c4f9f92d75b914540cd65c7810db01b4f4112e2d7",
+  "solve-map-x1/solve.json": "6bfba08b2ed30b98b5c89332f20fc2ca861c5c9a23c20558732fcffdac1054a1",
+  "solve-map-x0.5/solve.json": "d1cb20e9a4be5ee90ca67acef327ab31002a8575f4b8da756152a9ce75873a41",
+  "solve-map-x2/solve.json": "7132243402f83771d6630119a017859ad6de111ec4d42e7fc6336942b84b684c"
+ },
+ "how_it_ran": "Six batches of 74 edges and three 12-window map solves, one driver (tools/run-all.sh), one model-loading process at a time. A first start at 13:48 on November 15 was launched from the assistant session's shell and stopped silently at about 14:15, when that idle session was shut down; 30 of batch 0's windows were done and none saved (its logs are kept in estimate-4/attempt-1-stopped). The driver was restarted unchanged at 20:56 in its own process session; the batches ended at 22:02, 23:04, 00:04, 01:04, 02:00 and 02:55, and the map solves at 03:27 on November 16 (local time). No batch was paused.",
+ "charge_check": "per-edge sums of the composed event charges agree with the solver's charges within 0.088% (median 0.084%)"
+}

@@ -1,0 +1,32 @@
+{
+  "format": "powerscope-held-out-reference-policy-v1",
+  "status": "proposed_settings_not_native_approval",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "candidate_sha256": "38737f189403603948dabb9c3672333adb67af68a0d374216f6bdcc42f5fda75",
+  "recipe": "full53_default_cell_recipes_without_calibration_coordinate_overrides",
+  "roles": "held_out_event_and_matching_initial_final_controls_only",
+  "signal_floors": {
+    "noise_voltage_v": 1e-06,
+    "current_floor_a": 1e-05,
+    "charge_floor_c": 2e-17
+  },
+  "event_numerical_budgets": {
+    "maximum_current_difference_a": 1e-06,
+    "integrated_current_difference_c": 2e-18,
+    "total_energy_difference_j": 1.8e-18,
+    "resampling_current_difference_a": 1e-06
+  },
+  "control_numerical_budgets": {
+    "maximum_current_difference_a": 1e-10,
+    "integrated_current_difference_c": 2e-18,
+    "total_energy_difference_j": 1.8e-18,
+    "initial_endpoint_difference_a": 1e-10,
+    "final_endpoint_difference_a": 1e-10
+  },
+  "adjacent_activity_timing_bound_s": 2e-12,
+  "raw_byte_cap": 33554432,
+  "maximum_samples": 1000000,
+  "inherited": "windows, grids, control recipes, settling and default cell numerical settings from the exact base profile",
+  "additional_precision_required": "acceptance-level adjacent curve and reconstruction precision, including endpoint and activity timing checks; no reference is validated by profile parsing"
+}

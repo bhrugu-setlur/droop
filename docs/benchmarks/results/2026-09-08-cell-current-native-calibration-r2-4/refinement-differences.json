@@ -1,0 +1,22 @@
+[
+  {
+    "level_pair": [
+      0,
+      1
+    ],
+    "maximum_current_difference_a": 2.979757456192114e-05,
+    "at_aligned_time_s": -8.333333234673922e-12,
+    "left_a": -3.6104219349051786e-05,
+    "right_a": -6.590179391097292e-05
+  },
+  {
+    "level_pair": [
+      1,
+      2
+    ],
+    "maximum_current_difference_a": 3.25121661504589e-05,
+    "at_aligned_time_s": -8.33333328400201e-12,
+    "left_a": -3.295144859281332e-05,
+    "right_a": -6.546361474327222e-05
+  }
+]

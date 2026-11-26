@@ -1,0 +1,1696 @@
+{
+  "format": "powerscope-acceptance-build-inputs-v1",
+  "implementation_commit": "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+  "files": [
+    {
+      "path": "Cargo.lock",
+      "sha256": "9f127ac1670ddaebbc58bf6293506d84f9a03b889a038f372936c0cd0f54cc26",
+      "byte_len": 31188
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "63b43393b6a54c9db90400312977129d151546f3eeaa148bbed8711bac547a0e",
+      "byte_len": 524
+    },
+    {
+      "path": "fixtures/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_len": 0
+    },
+    {
+      "path": "fixtures/a_single_node.cir",
+      "sha256": "6d4ca1eb85fd2002e9b0062379a64eb00800b258d01877effd24974e7e6a2e6a",
+      "byte_len": 821
+    },
+    {
+      "path": "fixtures/b_mesh10x10.cir",
+      "sha256": "a62ffb6e47adb00b5dc86440793440d0463322e4bc5601920a19aaef02aab3c7",
+      "byte_len": 11205
+    },
+    {
+      "path": "fixtures/c_cpu/analyze.tcl",
+      "sha256": "558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae",
+      "byte_len": 1965
+    },
+    {
+      "path": "fixtures/cell-current/FILE_PURPOSES.md",
+      "sha256": "cde982eccaa9ab9a587acbcaf04a9c1ed8851d0c6da2f01dbf4825979632cd6c",
+      "byte_len": 1216
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full53-metrics-proposed.json",
+      "sha256": "457de874395a2160a696ef40d025d61c547d8e76905806d56a3d859dc85af444",
+      "byte_len": 1062
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full53-resources-proposed.json",
+      "sha256": "ae82fa4277c87b9484506c7219e1f7181866f01e1609c4c1b239db6be2e21099",
+      "byte_len": 1242
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full54-infrastructure-recovery-1.json",
+      "sha256": "cf0141c281b6d65eb71997efff46fc50c60c2d7a3d88ab7a3c05be5c51f2cafa",
+      "byte_len": 32803
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full54-outer-twelfths-infrastructure-recovery-1.json",
+      "sha256": "1efdce5cb39809859bea54f5c23c47140e6b83b7cf395d62dd1ecc684ae94709",
+      "byte_len": 28975
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full54-outer-twelfths-resources-proposed.json",
+      "sha256": "d97c1009db8ba9a9faf29a675ba903dbb84baf1dce972c79aa4a5f71fb2d6906",
+      "byte_len": 1306
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-full54-resources-proposed.json",
+      "sha256": "6e2157cc8d0ee422edaab38d02a6a5e1edd20ec880e4e7983c44dcadeb8450da",
+      "byte_len": 1242
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-refined-drawn-resources-proposed.json",
+      "sha256": "3cbc45b0456ae71642a9590c2f535469e31264c183c7e31f4e6251c20d2f402e",
+      "byte_len": 1881
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-uneven-grid-resources-proposed.json",
+      "sha256": "0365d0a99313b8adb6dd39208fac29a541c3d054236d049f19ad413a248179f1",
+      "byte_len": 1829
+    },
+    {
+      "path": "fixtures/cell-current/acceptance-r2-uneven-lower-cells-resources-proposed.json",
+      "sha256": "2516909eb6a6bd792d42c27d5f8e4ae7b44f6ac96e9735cab78a3a0655ea22c4",
+      "byte_len": 1835
+    },
+    {
+      "path": "fixtures/cell-current/bounded-recovery-approved-proposal.json",
+      "sha256": "7f9c949ce0e2140048c48a9c9466f7d77a198b8b1a31799fc890f5694844fd38",
+      "byte_len": 4208
+    },
+    {
+      "path": "fixtures/cell-current/bounded-recovery-deck-matrix.json",
+      "sha256": "cfe2085c1c4d66f2b84ae244995a4ee74b775f4eb865bcab86c3b204c2de0efd",
+      "byte_len": 41913
+    },
+    {
+      "path": "fixtures/cell-current/cell-truncation-qualification-conditions.json",
+      "sha256": "bf94cdae1fb291964b68518598d83bf9039d203c77f078950270c3a8226433bc",
+      "byte_len": 28627
+    },
+    {
+      "path": "fixtures/cell-current/clock-balance-qualification-conditions.json",
+      "sha256": "65580ad9baebcecc18a0c163cf914c95821ad49b963ea0587e5a0cff9fc7f580",
+      "byte_len": 7161
+    },
+    {
+      "path": "fixtures/cell-current/clock-selective-midpoint-qualification-conditions.json",
+      "sha256": "9564927589cfc3428bd2fc8e4abdf2e5e86a24e0062ea08c3c4fc4272ea3cd7e",
+      "byte_len": 29012
+    },
+    {
+      "path": "fixtures/cell-current/clock-truncation-qualification-conditions.json",
+      "sha256": "ce147f68e1d7f085da2a29d0c3a2ef3f44238e48bf04fce0b4355473254ae972",
+      "byte_len": 28627
+    },
+    {
+      "path": "fixtures/cell-current/five-case-probe-approved-contract.json",
+      "sha256": "600bb247e810fc03ca0214ec8b97bdb84a85ee9f5411dcd7b169c8a4978b1e1e",
+      "byte_len": 4015
+    },
+    {
+      "path": "fixtures/cell-current/five-case-probe-deck-matrix.json",
+      "sha256": "5859656ad441d34cce10c6fcceab4e095f997d1f28158be8b8007f157126d665",
+      "byte_len": 12323
+    },
+    {
+      "path": "fixtures/cell-current/full51-cell-truncation-half-approved-contract.json",
+      "sha256": "dcd42860086e60b05ceeb9d0b9735c7fb0f971d59a77c2532b2001adcd4ba0b4",
+      "byte_len": 2398
+    },
+    {
+      "path": "fixtures/cell-current/full51-cell-truncation-half-deck-matrix.json",
+      "sha256": "be66e7566aad3fb9b7a8034a728789ffe3d064b13cc2650709216263ff38a566",
+      "byte_len": 18093
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-200k-grid-approved-contract.json",
+      "sha256": "4db5c96561e6aeaa6e70ac1842528d19bab452243cf2884fb73c12b2da37e028",
+      "byte_len": 9454
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-200k-grid-deck-matrix.json",
+      "sha256": "3301bf94fa4cac3156cd1f6708a980b8e4f8802ebc038cb34ff675310416d9b5",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-500k-grid-approved-contract.json",
+      "sha256": "739ffbcf64eeb89ed62a91b2ae26a60b07f45cd59ed57c07c4b010ff977f723c",
+      "byte_len": 9729
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-500k-grid-deck-matrix.json",
+      "sha256": "5111833b9c8ef24cb764bf892fb201ce52d32d825fda1c611fac00c11354e5aa",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-750k-grid-approved-contract.json",
+      "sha256": "b02f10643a9ae99eb61c327336482cc2298c2ba063ea39bd83235b50b7f45991",
+      "byte_len": 10076
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-750k-grid-deck-matrix.json",
+      "sha256": "d73d2e6c7e4a20905ef3e46f3748b674057eb60dd06d8e053e8c9804616887d8",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-iteration-grid-approved-contract.json",
+      "sha256": "bdf01ddc0fef52e7ce32a65f5f61be5561c8ceeafb86c4e45440496d364443fa",
+      "byte_len": 9138
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-bypass-iteration-grid-deck-matrix.json",
+      "sha256": "b42a3a94f1f0d335c956a2c83ac237df9f46394565ff554c81c03fe31c7e32a4",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-charge-grid-approved-contract.json",
+      "sha256": "0a1032f03c8a1b0be72bee7b351d2bf0f68003c321583785aee87a60a027e660",
+      "byte_len": 7954
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-charge-grid-deck-matrix.json",
+      "sha256": "c9983524c8edf106a69873726800d13d83e7e043c3510fe112bde814bf96bc28",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-euler-grid-approved-contract.json",
+      "sha256": "e8dc671f591a6f24ec9d1565fc57fa9c01d12876f86911ab9c7bb81482f11584",
+      "byte_len": 8712
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-euler-grid-deck-matrix.json",
+      "sha256": "3a0bf4f11485fbf906d6551533f3c7463280e109f33530552d7c583108405aa2",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-first-order-grid-approved-contract.json",
+      "sha256": "c6061c26a8eec80d18caf711517576aaa349df62b162db82111b9979b97d22b1",
+      "byte_len": 8549
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-first-order-grid-deck-matrix.json",
+      "sha256": "86a18b48e82a26d7bb2793099ef40e77e73d89d144c39b0c6edb3b838a1e6ecb",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-half-no-bypass-grid-approved-contract.json",
+      "sha256": "50a74dff95450b3ccb191b3926bac0e1c873ec4ef88d0bb81fa562c5e64977b1",
+      "byte_len": 9318
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-half-no-bypass-grid-deck-matrix.json",
+      "sha256": "81d94a3de8c6d15c797a6d6d56b80822f8744c79b5c8cfe64ea37566ecb99e0c",
+      "byte_len": 363603
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-iteration-grid-approved-contract.json",
+      "sha256": "f08d9cbe15bc63680623a25fd600a3f5a020d569bd0ec1d692741f3cbb2f070f",
+      "byte_len": 8034
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-iteration-grid-deck-matrix.json",
+      "sha256": "087c6c5e7cc52bceca1a1165780ae1a70e759b2ad68326894f4e97f7e1bdc7ec",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-level-200k-grid-approved-contract.json",
+      "sha256": "d9f5e4f27ae45489faec58da32d98c1c6f3c819958e53602999d60c1c6025dc3",
+      "byte_len": 9657
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-level-200k-grid-deck-matrix.json",
+      "sha256": "91956e5efa4f75c10d9f35d4d73c6139f1ace042f3c5bb890acd434d2da1d547",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-level-iteration-grid-approved-contract.json",
+      "sha256": "bd5ca8f79582e0d18c9b00185c8f0a1be0b3ca4f4231fc5e52b3e819fef161c4",
+      "byte_len": 9484
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-level-iteration-grid-deck-matrix.json",
+      "sha256": "cf22eca072f628f94c672c849096f1e0b677c1eaaed17774d95dfd772d86a345",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-middle-trapezoidal-grid-approved-contract.json",
+      "sha256": "d66beaf3a452c17e85b5c99db4d7ca7be47d47b6fc33774068c283f72975d4b8",
+      "byte_len": 10691
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-middle-trapezoidal-grid-deck-matrix.json",
+      "sha256": "57156e9037a3ec89fbd33c81df8a560d4e80dfc7dbc2a7d1d5c871b581c4969d",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-no-bypass-grid-approved-contract.json",
+      "sha256": "8c26ecf7adfed94d6d05e62245747fd28f11d11bba43ae995536a83396721ba9",
+      "byte_len": 8782
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-no-bypass-grid-deck-matrix.json",
+      "sha256": "65f1928bfd856d19a515305c691a8faf39d152c716c636b9420f7f47899cdd61",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-quarter-grid-approved-contract.json",
+      "sha256": "871eb2f621c025ec489325197d56c38ff4d0fe45e2762ba64cb80b2ec08c852a",
+      "byte_len": 7278
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-quarter-grid-deck-matrix.json",
+      "sha256": "df143901672ece2483262da0b11fee46f4a7d02f9ac5a8a7c227cd681eec808e",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-fine-grid-approved-contract.json",
+      "sha256": "bd6729a108aaaa435f366f5540d32a2f28a959ea1ef62b1534e6927822208fbd",
+      "byte_len": 12579
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-fine-grid-deck-matrix.json",
+      "sha256": "1edbf2dd985d41c88fda1758c6a3edbfe2dea77712694ec656fba06f3d5c53b8",
+      "byte_len": 363613
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-midpoint-grid-approved-contract.json",
+      "sha256": "cff88cae68ecccea6887a31f9f952ee91eff8c1e3292661d5fb68b25a5d3d5a0",
+      "byte_len": 12989
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-midpoint-grid-deck-matrix.json",
+      "sha256": "187df9b901f320650d7d3cbe1a5e79ef6fce722b8367f34bc7168b91f8294b4a",
+      "byte_len": 363615
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-no-bypass-grid-approved-contract.json",
+      "sha256": "e4fceae8f0def088548adc36a3947c481a601cf6d5026ba4830faa929fe4cf93",
+      "byte_len": 14512
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-selective-no-bypass-grid-deck-matrix.json",
+      "sha256": "b286a722743588f1d17e102457f0da0a808d17f51bb4f98c7646da3b357b3d58",
+      "byte_len": 363613
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-split-coarse-no-bypass-grid-approved-contract.json",
+      "sha256": "32b5513f3b926f90b8d4563cb0c71502deff1c1cd0006d0e8f25be1dcc9907da",
+      "byte_len": 11355
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-split-coarse-no-bypass-grid-deck-matrix.json",
+      "sha256": "80dcccf42299b3d521dec0d60a4a2d83fea4611338469b9885867319cb67929e",
+      "byte_len": 363611
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-split-no-bypass-grid-approved-contract.json",
+      "sha256": "2163ad70000f8150201e2369b4ba62733ccdc2e8f1370a17aa5f9f930faeb701",
+      "byte_len": 10639
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-split-no-bypass-grid-deck-matrix.json",
+      "sha256": "d245bf70a9e35b363b58ed21d1fd47b9edf5b5c1ff323c54357efa71dec01302",
+      "byte_len": 363609
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-switching-trapezoidal-grid-approved-contract.json",
+      "sha256": "6b37236d9d3298e8539fe6e694c7d747732c355e3ca66fa8df33dc94c264735c",
+      "byte_len": 10298
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-switching-trapezoidal-grid-deck-matrix.json",
+      "sha256": "bdd6bb0ebadac18d3dc4e6a4fede818f5a7c6af5775f3d9772b2f52bde96c1a9",
+      "byte_len": 364485
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-three-eighth-no-bypass-grid-approved-contract.json",
+      "sha256": "348e5393282f4c2df67f96dd143f67aa11751cf303923fc302181ebbd436c630",
+      "byte_len": 9683
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-three-eighth-no-bypass-grid-deck-matrix.json",
+      "sha256": "0f0b1d3e77845007ea1cacaffef4682114e43fadecd25178d0c8c090f70df435",
+      "byte_len": 365367
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-truncation-five-eighth-approved-contract.json",
+      "sha256": "37dd2595252f0c85ccbb1f35b109edb182e9478b10e0381981a14ed5566ff415",
+      "byte_len": 3692
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-truncation-five-eighth-deck-matrix.json",
+      "sha256": "32583e30e637e7fe57eb23bca65ee57c03ed682a294e1c2d6b25854774bdaf18",
+      "byte_len": 25275
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-truncation-three-quarter-approved-contract.json",
+      "sha256": "591add0dc78dfc95f7b74c020e1ce016eb742de2d876a7b5aaa579843052026f",
+      "byte_len": 3186
+    },
+    {
+      "path": "fixtures/cell-current/full51-clock-truncation-three-quarter-deck-matrix.json",
+      "sha256": "2288b1396f66ffcdd4d2b0b133af4b297bd55543096afa09367122bc9a50ae94",
+      "byte_len": 21630
+    },
+    {
+      "path": "fixtures/cell-current/full51-precision-approved-contract.json",
+      "sha256": "702a1cbfde55a960cf4d1966943b714b52aac48015e5cc6e210b4a7ec7963202",
+      "byte_len": 5042
+    },
+    {
+      "path": "fixtures/cell-current/full51-precision-baseline-deck-matrix.json",
+      "sha256": "efb923bf34a31e4548bbee48894fb2a31ac2f119ab5afe423e3e1dd06633b5d1",
+      "byte_len": 27218
+    },
+    {
+      "path": "fixtures/cell-current/full51-precision-baseline-expected-replay.jsonl",
+      "sha256": "1348aede23e2e8d2324197205aa787c412678439b6aba6025928f1c98da54c34",
+      "byte_len": 16382
+    },
+    {
+      "path": "fixtures/cell-current/full51-precision-replacement-approved-contract.json",
+      "sha256": "ac35da95b6fd355fa7a8b415e252ece7d6a1c8df9c0d2c31e7a5ad392af4677c",
+      "byte_len": 3009
+    },
+    {
+      "path": "fixtures/cell-current/full51-precision-voltage-half-deck-matrix.json",
+      "sha256": "5964cedc48becf96cbbbcd6fcfcd7f621e71e9395892bac92261f15cf1a0a334",
+      "byte_len": 27173
+    },
+    {
+      "path": "fixtures/cell-current/full51-relative-approved-contract.json",
+      "sha256": "265185baa9f2a9ac0e99ef8912886198ac7a33ecb7f147f489846f06aa8459ad",
+      "byte_len": 4162
+    },
+    {
+      "path": "fixtures/cell-current/full51-relative-deck-matrix.json",
+      "sha256": "c71855529f0d190201df28f919810129dac1b5765a1d985eba280f112437f921",
+      "byte_len": 31593
+    },
+    {
+      "path": "fixtures/cell-current/full51-relative-three-quarter-approved-contract.json",
+      "sha256": "e62191f223cf63bf8e72db46fe963ca1d9ea43c47fbcf4cf2d02b71fa7683ab7",
+      "byte_len": 5559
+    },
+    {
+      "path": "fixtures/cell-current/full51-relative-three-quarter-deck-matrix.json",
+      "sha256": "f99c1e17acc3de616c05529cb4645ad4f74ccf6674e6b7fc51ed9b318692b1bd",
+      "byte_len": 31683
+    },
+    {
+      "path": "fixtures/cell-current/full51-truncation-half-approved-contract.json",
+      "sha256": "947b4c8ab93e44cffa08ff48bb975e08d39c86b0fed649393038639ec22ed35f",
+      "byte_len": 5184
+    },
+    {
+      "path": "fixtures/cell-current/full51-truncation-half-deck-matrix.json",
+      "sha256": "e859dfc6e1b1c2cc690c14b93fe6b41a7b8bcb58d2553244f995e10bd8565788",
+      "byte_len": 18093
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r1.json",
+      "sha256": "b40f6168a6d09b13a08d31fd77662b097c2a3b040d10b6b2fa3d5961940db2d1",
+      "byte_len": 61321
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2-calibration-fine-grid.json",
+      "sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+      "byte_len": 62653
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2-calibration-uneven-grid.json",
+      "sha256": "4ab6dd85372e8321859511cda222461752743c54135714c696693f01b6635de8",
+      "byte_len": 62654
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2-calibration-uneven-refined.json",
+      "sha256": "8182cf6035436b57b32c8e47e3f64987047f605e268d12089dbd112c828ccb74",
+      "byte_len": 62651
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2-calibration.json",
+      "sha256": "079305df3531e00ff2daae499ad42e24826a5f117af325f5e591624b997a25a3",
+      "byte_len": 62607
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2-readiness.json",
+      "sha256": "3305537660fca7c84cbfbb3ad9e040891ebc27393614b5139f3e8f5b8d3579e4",
+      "byte_len": 62601
+    },
+    {
+      "path": "fixtures/cell-current/input-manifest-r2.json",
+      "sha256": "7fe7d6a8f9a9e8bb0dc967eb758fb16f7114daf50695f1c7e78454fb64866a7f",
+      "byte_len": 62599
+    },
+    {
+      "path": "fixtures/cell-current/long-preparation-qualification-conditions.json",
+      "sha256": "32cc1aee39f67a79ab9b9cfeaca8f9bf2725fb9915aa9b87eac5eeb705f089e1",
+      "byte_len": 28086
+    },
+    {
+      "path": "fixtures/cell-current/nand-baseline-probe-contract.json",
+      "sha256": "2dddbad61781b69cefd088aa8e5ff2103e347bec4fbcbb153c97e62ddb4c1f4a",
+      "byte_len": 1974
+    },
+    {
+      "path": "fixtures/cell-current/nand-baseline-probe-deck-matrix.json",
+      "sha256": "3db69168340656a77f6e21a963e4431c9b4485d4866a9b62a3f5525a2534d986",
+      "byte_len": 2946
+    },
+    {
+      "path": "fixtures/cell-current/nand-baseline-qualification-conditions.json",
+      "sha256": "ed241b80f19c2bb301641d0aa878731ec419a5e0b1dcfb3b21d994d44fcbaec5",
+      "byte_len": 29058
+    },
+    {
+      "path": "fixtures/cell-current/ngspice-47-r2-native-diagnostic.txt",
+      "sha256": "365cbbf3eef3426a5d10bc79d1eaa53493ddf0c994d41115281644889c934261",
+      "byte_len": 2027
+    },
+    {
+      "path": "fixtures/cell-current/ngspice-47-r2-readiness-diagnostic.txt",
+      "sha256": "03f150cc31a5c680ddcfca15d6ffb3618a1c6d129a469bea3dc732c35ad0771d",
+      "byte_len": 3200
+    },
+    {
+      "path": "fixtures/cell-current/ngspice-47-r2-settling-trace.raw.txt",
+      "sha256": "ec2e1b1aa9c4973a966764c37aadff78d6820a7f9e50f5e6f06dbb75660fd41d",
+      "byte_len": 2386519
+    },
+    {
+      "path": "fixtures/cell-current/pilot-uneven-grid-policy.json",
+      "sha256": "ebbe9740c3b0f7ea4f85cf5b93687998750e51cbcca11aef445641220b87ace0",
+      "byte_len": 788
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r1-provisional.json",
+      "sha256": "667df743f06525db9634297e843f13ca30664b18ab26bffe0548bd94b4847db9",
+      "byte_len": 33281
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-bounded-recovery-baseline.json",
+      "sha256": "986ddccae5358319ef7968cbc2d8f6f49a04926c5e8950ae0e0833f22d10e1d7",
+      "byte_len": 4152290
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-bounded-recovery-mux-charge-half-clock-62p5fs.json",
+      "sha256": "4641a35024244f986770229af58a105d7992e70d1d2557b5405ef977cfddf2df",
+      "byte_len": 4152315
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-bounded-recovery-mux-charge-quarter-clock-125fs.json",
+      "sha256": "041aa6f64e0feba7dc84d59ecc35d5b29e23b9a8e52c62d43ecb82846a2c659f",
+      "byte_len": 4152317
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-bounded-recovery-voltage-half-clock-iterations1000.json",
+      "sha256": "a9412aa45df89084a9717bab5722aadde185a681ec5e38c55fe43ac057987133",
+      "byte_len": 4152315
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-bounded-recovery-voltage-half.json",
+      "sha256": "cb5aebc4a4a47b0a3a5731ff12a335d96228696370d58f7c6779f8bcce8f458c",
+      "byte_len": 4152294
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-breakpoint-provisional.json",
+      "sha256": "f629ce6b10047890137a81b59cb12010b5e5e333859ad6b76e41b653303c26a3",
+      "byte_len": 4150850
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-charge-provisional.json",
+      "sha256": "e764c2d3388b1b18aeeba87e079a504c4759e283fcff1f29ce52c66c8ff88b03",
+      "byte_len": 4151140
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-damped-wide-feature-diagnostic.json",
+      "sha256": "8fd901d1f5310d51d3e53d278c05e3eab7e9ff74ce7fd1fa0dd52fc6d48d36fe",
+      "byte_len": 4151688
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-aggregate-provisional.json",
+      "sha256": "8729784c121f5a7ae8c5a506167cbadc9a26ca1fe6e6cac35a8e511a3a1d439c",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-backward-euler-provisional.json",
+      "sha256": "82a18c19f4f6f75acd14b58520f2f04c4a4cb4376f5ce8be28e73d213d73933d",
+      "byte_len": 4151411
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-binary-step-provisional.json",
+      "sha256": "52461f46ed9b3d63422d7bab74ea7849218b9b0dec47a205bafea03f5e55e79e",
+      "byte_len": 4151352
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-charge-scale-provisional.json",
+      "sha256": "9b29f1b8a6b92ddd9975434369d15b4dd0dce9fe9f234e7b1bcb59aa732cb0ff",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-cluster-estimation-provisional.json",
+      "sha256": "df0cde7e1f28dc14f465507581a0acb32288279df4c2f8371661bdc5d1347ebb",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-coarse-charge-provisional.json",
+      "sha256": "2b6d50d1d0511764f0f333c4a9b83339b04535d4c33b8e6b1c2ae33a7e592c80",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-corners-provisional.json",
+      "sha256": "0248aead6e10243fa352edd6c627d55adb4a892e6ce42c1374c94967650955d2",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-excursion-timing-provisional.json",
+      "sha256": "c358e4ed7cc306ca6f94d1dff5617c07a025e5b95fc4a1bbc71f87e0fe50afdd",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-excursions-provisional.json",
+      "sha256": "469246cc6c27c9f0fd7e889d95b57aae90b1490f7ad9dfd6d90c888123d74083",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-fine-charge-provisional.json",
+      "sha256": "f7fa111fb0e2a5c5d0cc953574c1ce06ee3e3c0c338cea4cd5376c84fb66bef3",
+      "byte_len": 4151252
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-finest-charge-provisional.json",
+      "sha256": "5212ab4387e328a36cc34bac172b65b5e9e8d10d2563c8ffe5db0b0fdeb0109b",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-guard-provisional.json",
+      "sha256": "53fc943aeb22f9ea58834677ecbc23a1c89276a0ed0145877f03d4c47d226962",
+      "byte_len": 4151208
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-iterations-provisional.json",
+      "sha256": "4be593f462b212f37b246471398f87cc130972d5c6c46cb4040e1e0fe8b91bf4",
+      "byte_len": 4151289
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-mixed-provisional.json",
+      "sha256": "70b624bf189b2eba8ac2d2feaddaa579363c07cd7d2ae69523d29c0832c7650c",
+      "byte_len": 4151305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-newton-provisional.json",
+      "sha256": "ddf3c44fe0ff22c07bac892ceb89fd6c5038873de352c7ee1e53c2e568bb0d72",
+      "byte_len": 4151180
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-parallel-backward-euler-provisional.json",
+      "sha256": "39646389aa5e1f7b9bcad6f5d3a71494dd02646146e913f6fee7bff1fa0724dc",
+      "byte_len": 4151502
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-parallel-damped-trapezoidal-provisional.json",
+      "sha256": "821cd5bcee9b47d39fef5d4676bbac08ffdbebce108d3611e2818410f951a4de",
+      "byte_len": 4151534
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-parallel-gear-timeout-provisional.json",
+      "sha256": "3247a2b96f706812b7c4f9b7ed5b7527ca888266fcd4f7ef316874ac1c77448e",
+      "byte_len": 4151485
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-parallel-trapezoidal-provisional.json",
+      "sha256": "6f9df27fa524737022114d4cf0f007ef7c2bd2a006c3f9258b94c5c5a6666d89",
+      "byte_len": 4151502
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-prepared-provisional.json",
+      "sha256": "c384f1e036743b906c65cbcfa78efca4a1bc98287638ad87440797879c8a3eff",
+      "byte_len": 4151180
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-provisional.json",
+      "sha256": "fea7d239d7b6f74a647d716311cca7194dcdab490a7e6b30b6be803cc301f677",
+      "byte_len": 4151184
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-raw-first-provisional.json",
+      "sha256": "26e3234c82f39634f9476ef19aed19c2c41274e916792c45b00f9a81834f333a",
+      "byte_len": 4151180
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-refined-step-provisional.json",
+      "sha256": "307e0510f636b33eb2255e0eb6aae142712c95a962a35832f66d4d6d0b1120cb",
+      "byte_len": 4151356
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-settling-provisional.json",
+      "sha256": "14909a6b48ee79b5bd816d93d351d9c374f80457f7617390437214e16279b711",
+      "byte_len": 4151180
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-slopes-provisional.json",
+      "sha256": "141c134c337acc9bf4d84cb3ca3f4525edd270bbda39597f8d0cf68556c261f7",
+      "byte_len": 4151180
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-supplemental-timing-provisional.json",
+      "sha256": "1d3c4a6b37931ac16ba7f3702793fb4c6610494fa6864a468b0c0dc65baa0895",
+      "byte_len": 4151353
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-feature-crossing-provisional.json",
+      "sha256": "c9f0d2c88965dce0677b415677494c1dcce507ac021eddf7cba9a91ecbfd35e5",
+      "byte_len": 4151697
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-cell-policy-provisional.json",
+      "sha256": "335f1a3a7c2d022df61d3122b34031f63103abb00ed7582c21f647c445339982",
+      "byte_len": 4151884
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-cell-truncation-provisional.json",
+      "sha256": "b2e00bc908409c83a607acc8e9d4d239f742ff7647e5543f246bce72b80abbd3",
+      "byte_len": 4152326
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-clkbuf-klu-fast-provisional.json",
+      "sha256": "b15d9cd55dc3d2fa151ddb2ee99b5f3c330d0cafc8f8e22b552f117639a52a9b",
+      "byte_len": 4151979
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-clkbuf-precision-fast-provisional.json",
+      "sha256": "c6e8fb4f5071a177a83344c6b04ca4b19a2ebffe3639cea50c299232a1a9ee5a",
+      "byte_len": 4152012
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-clock-balance-provisional.json",
+      "sha256": "26d18345f798a96e631e52f4815dd201f134aa1a68c8eb841fbcff988134d5f5",
+      "byte_len": 4152387
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-clock-selective-midpoint-provisional.json",
+      "sha256": "bf74f2deab9b9c5c2d45414b6df26ff1043c56bf1eac53f30f570892d39c01e7",
+      "byte_len": 4152394
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-clock-truncation-provisional.json",
+      "sha256": "b6225d8598cb51b41c821797b2b4452b69f313ea1682ea4364e294056abe4644",
+      "byte_len": 4152389
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-charge2e20-fast-provisional.json",
+      "sha256": "22a7b9678085084a0bbbc58277deaba0e32a2f73a47cac2e1310650cb145cb21",
+      "byte_len": 4152029
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-charge4-fast-provisional.json",
+      "sha256": "9a2324232959101d1a8b58410ff54ad89a7eac74fedcdcd054af01043d383b07",
+      "byte_len": 4152012
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-half-step-fast-provisional.json",
+      "sha256": "8ae904f47b46ab245d6b475ae9ef90f80b260ffcf677e2e7e7244d3719076e82",
+      "byte_len": 4152029
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-precision-fast-provisional.json",
+      "sha256": "c7236df2bc20fcc470b6cbe57a176178f3be4339857a1bc48b0fc589cccf6926",
+      "byte_len": 4152025
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-role-fast-provisional.json",
+      "sha256": "172988506466f8bb58043ae08c35096bdd37113b2e688193638d3ea908e1c9b2",
+      "byte_len": 4152032
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-edf-step-fast-provisional.json",
+      "sha256": "b9d133b2bc84e27f68a26e38f586135fba2f796d6f9e22b663b71e693356524b",
+      "byte_len": 4152028
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-fast-provisional.json",
+      "sha256": "ab9b99c12c18190ff4fa40ebcf2cf731bd2a6fa83103c0640fbd73a42342f12a",
+      "byte_len": 4151937
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-guard10fs-provisional.json",
+      "sha256": "511209026affbaab8f1aac43f1ad92790ab958d92122a46a1c3dd8b351c8fcc9",
+      "byte_len": 4151767
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-guard20fs-provisional.json",
+      "sha256": "c880dfea57d11dc56636e187ca13cdf0de56db0313b5a3b2f9a7471e43109237",
+      "byte_len": 4151767
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-iterations-1000-provisional.json",
+      "sha256": "4cec578e790115fb1f4114b1a8843dd5ecf431285769927d5f79d210597e1f51",
+      "byte_len": 4151736
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-long-preparation-edf-precision-provisional.json",
+      "sha256": "6707dedbaf8b55040e3c7f6faa6db69358f0b651c17d83c6cb657c7f79a86ff3",
+      "byte_len": 4152256
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-long-preparation-provisional.json",
+      "sha256": "e075447374ab8d80910662e44aa2bd291b74f00ad98ee408506ec09e43fd2211",
+      "byte_len": 4152215
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-mux-charge8-provisional.json",
+      "sha256": "7dd4f144af628b32bdedb7acf58da5462409b8da4e3773bc8af95216bcd44b0b",
+      "byte_len": 4151907
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-mux-timing-fast-provisional.json",
+      "sha256": "f97bccf7108ba84ff51f2b117d130be02ddd2646f5fddbbcd91df404b783ecc4",
+      "byte_len": 4151972
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-mux-timing-provisional.json",
+      "sha256": "ac65277c420207e6bf7f10c1eee9113c453acf77d0b021402a6ecba1d9b02026",
+      "byte_len": 4151930
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-nand-baseline-provisional.json",
+      "sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+      "byte_len": 4152408
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-nand-charge4e18-provisional.json",
+      "sha256": "91c2266102b1068b836c69e113b0f248bb6eaf4a2bc19f6169b1ccd46b6ebb22",
+      "byte_len": 4151895
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-nand-charge4e20-provisional.json",
+      "sha256": "27ae17e0b13f13044de0e88b2a864912cb1baab534ff3ff42fd63ee48c2da06a",
+      "byte_len": 4151895
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-provisional.json",
+      "sha256": "9c029cf799ce753926bc3103c93decf19264163a607203e021fdf9b86d987c58",
+      "byte_len": 4151735
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-recovery-charge4-provisional.json",
+      "sha256": "f66ffb6d3a154a6ca490f5904e451a27516f606ddfbdd3b38ef5829126cad3ca",
+      "byte_len": 4151833
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-recovery-provisional.json",
+      "sha256": "6a6f10a9c3b5630a3b1bb401ca009894bc3d30978cd91cc68ba7de47b9e7a7b8",
+      "byte_len": 4151887
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-source-point-provisional.json",
+      "sha256": "9d7a3625d155309b08d8a3df77637a53c41bdb6677e047bb46604c9388e26507",
+      "byte_len": 4152318
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-fine-grid-source-point-quarter-provisional.json",
+      "sha256": "2e10a1cc78a4275e989b43731126056309300610e4cfd6340c2d2b41d97c3637",
+      "byte_len": 4152320
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-grid-provisional.json",
+      "sha256": "3e8e433ea0c42f1d473d0a374a7f506ec54a0c78cab57f7f1878947085edfb97",
+      "byte_len": 3062378
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-long-preparation-diagnostic.json",
+      "sha256": "d23de4f0f7e7c232682b66148dd07fb37d351e64e474efebb56818bbf7e256eb",
+      "byte_len": 4152158
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-precision-provisional.json",
+      "sha256": "6bd1ca9e0ab85d38ce768854e2926fd5b1410ee7c11e2e12cdc6fac7ddabd3e9",
+      "byte_len": 4151140
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-provisional.json",
+      "sha256": "06b13e193081e57fd501461e46c8b334e49263c1f22770c04a822948cba991cd",
+      "byte_len": 33282
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-subfeature-provisional.json",
+      "sha256": "ef39acd198312c8154a50440ece8fe8e098580866b0c980cb3c251b2cd4c4abc",
+      "byte_len": 4151753
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-uniform-charge-5e22-provisional.json",
+      "sha256": "bf58a418e406354edee1ca189162d59d109c83b180a211f741c507ac1fcfc151",
+      "byte_len": 4151735
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-uniform-charge-iterations-1000-provisional.json",
+      "sha256": "ed5cfdedaa8de9a6919bf36a8851a8000f8cbf93376fa9612a13c69a30ac9e26",
+      "byte_len": 4151745
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-uniform-charge-iterations-provisional.json",
+      "sha256": "850388e70f4358749bfdeacaae24aa751c5e3639765f92febeb79ea4212bc04a",
+      "byte_len": 4151744
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-uniform-charge-provisional.json",
+      "sha256": "95f407c1c35372003166634cf5aa6bdd284d6bad27621f94805253ae2246d2f4",
+      "byte_len": 4151744
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-unmatched-alignment-provisional.json",
+      "sha256": "91e1934d6cd2bb7faadc3d37b1adb568a6bc98b62bdca3f616d307d57f92ad42",
+      "byte_len": 4151573
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-calibration-wide-feature-provisional.json",
+      "sha256": "34203ef00e88c8d4ea9848e86ede04a187f58622a20577894895271f3f8fed5c",
+      "byte_len": 4151639
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-five-case-probe.json",
+      "sha256": "9c0c2b7b7ad4961c6a9e6a4de703b6f8731df796126731b9369b5c140179dde4",
+      "byte_len": 4152324
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-cell-truncation-half.json",
+      "sha256": "2f4d810ea82ca1acf6b6a34aa1b97147acebfb9e9e7e83dcca3732b9e1df448d",
+      "byte_len": 4152319
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-bypass-200k-grid.json",
+      "sha256": "6c0243117e906ec04470932edd492d008d9fd14f4e7d0a9b7bb2d0295590ba5b",
+      "byte_len": 4152321
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-bypass-500k-grid.json",
+      "sha256": "abdbe8594a0bd57e996ce30a42ad19d0a67573f156a4d6685362d7a522f4d9b8",
+      "byte_len": 4152321
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-bypass-750k-grid.json",
+      "sha256": "4cdfd75490191f889c428ed79788cf1e42ed44433fd0dcdd6cce2548965d2ae6",
+      "byte_len": 4152321
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-bypass-iteration-grid.json",
+      "sha256": "f05358fcfee401b6923fec9fe56400eee220f4a87b40b628aff92a5bda78610f",
+      "byte_len": 4152326
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-charge-grid.json",
+      "sha256": "0a0e3436d07ea26ca91bd7c35f94cbaaf00ba314426c1544e6b35a8cea7cba1f",
+      "byte_len": 4152316
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-euler-grid.json",
+      "sha256": "ea316ce55e47965a50669096970c86abf0bbaa3a0bf5374c04ee17b89f3c5f5a",
+      "byte_len": 4152315
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-first-order-grid.json",
+      "sha256": "b74653990fe4d84647cb352ff94b1c15867adb2814c0affddf1d4e5176ba07dc",
+      "byte_len": 4152321
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-half-no-bypass-grid.json",
+      "sha256": "a7c3ba9fabf196c4a012f698c7443b106b0d5c9de78c89ef01ab9a61cb3c9bec",
+      "byte_len": 4152324
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-iteration-grid.json",
+      "sha256": "72e829c2774bbe2a1bc67f31013670881073519bd0d34cb0b809fbe748195537",
+      "byte_len": 4152319
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-level-200k-grid.json",
+      "sha256": "b17ae9f55c1a9028a289f4afdfe1674619c2ac659866c322e2339bb9c09a568c",
+      "byte_len": 4152320
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-level-iteration-grid.json",
+      "sha256": "e12333fb7c40d0691744c289bd47fe4491fa7d6d0f055c1c3f409bb438edd86b",
+      "byte_len": 4152325
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-middle-trapezoidal-grid.json",
+      "sha256": "f66aef6ba9d49d23217fe32fa01101351ed1a455232615168a20d9e1183aea44",
+      "byte_len": 4152328
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-no-bypass-grid.json",
+      "sha256": "10460d70623526c18dab581d427651ad6b2aa27d345019f992bd5220cec19c02",
+      "byte_len": 4152319
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-quarter-grid.json",
+      "sha256": "4de23c9b3f34746a2c3d3bd4db22b00443b21f9a0bc729ca480cb00b06bae470",
+      "byte_len": 4152317
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-selective-fine-grid.json",
+      "sha256": "e8b938fb83dea470f4575a7248a3641deb74d84517c22633443f530a03a1a093",
+      "byte_len": 4152324
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-selective-midpoint-grid.json",
+      "sha256": "1398399be436b28a9b1914017759b717537650ad874a04ff368e22cb87793b9e",
+      "byte_len": 4152328
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-selective-no-bypass-grid.json",
+      "sha256": "6acee33d3473a633311ecdf9d43ff8fd1fd839727703ea91aeced6328142c40a",
+      "byte_len": 4152329
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-split-coarse-no-bypass-grid.json",
+      "sha256": "c2f3130b88b0d2780d192d7680746e311c0d1eaca41b8ced838fd31dc098f1df",
+      "byte_len": 4152332
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-split-no-bypass-grid.json",
+      "sha256": "4cb0de25a3b24c0897f87c27e2c408494f9bbf87b9456f9cf7ce8c85c4c6b01e",
+      "byte_len": 4152325
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-switching-trapezoidal-grid.json",
+      "sha256": "5f5957e1f127054fdb842191ace2f9f41b4387bb2c203911de6bd10ad825588c",
+      "byte_len": 4152331
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-three-eighth-no-bypass-grid.json",
+      "sha256": "ee7cfcf8f8f175b675605f7e3c5356dd0b0ae4d31e8941591bcbf35e0a29572f",
+      "byte_len": 4152332
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-truncation-five-eighth.json",
+      "sha256": "2b9148cb88e670288497d800a0283ab11f0e873fc6c30b0eda9c4196831f984c",
+      "byte_len": 4152327
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-clock-truncation-three-quarter.json",
+      "sha256": "5f0c6261367f705e9264a9a883087d82d8a10cecdc2a5c4d892386616c1ffb9d",
+      "byte_len": 4152329
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-precision-voltage-half.json",
+      "sha256": "2b73db2787d026006243525d986bf93bf199b8d35d8b38ad5bbb6ee74cd6ba93",
+      "byte_len": 4152305
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-relative-half.json",
+      "sha256": "c5fa21e8a3a51e0bcc1f9c18cb64a7209d41601448fbf76177a7d6e083695c5e",
+      "byte_len": 4152306
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-relative-three-quarter.json",
+      "sha256": "51a712c0c982d32309323e2da06c24d08faa65d85dc3533e1fa3c39e12a38c34",
+      "byte_len": 7303986
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-full51-truncation-half.json",
+      "sha256": "0cc1446a5a687f94384271d83d94880929f2ebca4835abf98fbe5a97e60cdda6",
+      "byte_len": 4152314
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-full53-proposed.json",
+      "sha256": "0f0c9b424464d1e3955d55fd90f00466a9ffa58a8cec8a3559f2c46b34d7a759",
+      "byte_len": 1538
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-full54-outer-twelfths-proposed.json",
+      "sha256": "31c416442892430cf55fc1471dee59bfcf86de77fa24210338bba401e0bddd1e",
+      "byte_len": 2211
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-full54-proposed.json",
+      "sha256": "be86f5e69f3776167b87d167890e6312765acddb9676e9aa701082e5bc70469f",
+      "byte_len": 1542
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-refined-drawn-proposed.json",
+      "sha256": "69f8d166685bbbaaf2a6d049303797bc4ce0f6504854013df1ba41af1ccf66e6",
+      "byte_len": 3991
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-uneven-grid-proposed.json",
+      "sha256": "fe0fc2ba633d4a12c1343e4d1b24f4a86882d453208c586075dfc7dc43bdf208",
+      "byte_len": 3435
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-held-out-uneven-lower-cells-proposed.json",
+      "sha256": "2b032f80465b2ee3a88e59798e902e7930291826dce9b95786ee7884656d9960",
+      "byte_len": 3735
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-provisional.json",
+      "sha256": "78c0e039c779a84d83f6b451d674895260007896489d241d12aa2b0d488aee88",
+      "byte_len": 33281
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-readiness-provisional.json",
+      "sha256": "a17b332cf764b6509a078864217671d1d3c55c15b5fcf4842fe52f6198c445da",
+      "byte_len": 33282
+    },
+    {
+      "path": "fixtures/cell-current/reference-profile-r2-readiness-settling-provisional.json",
+      "sha256": "2e06f8f415cc1fa9b9452ff4fe1450ce1892c8491c46e91bdd4cf7f241e292c8",
+      "byte_len": 33282
+    },
+    {
+      "path": "fixtures/cell-current/refined-held-out-points.json",
+      "sha256": "bf85878ac98f6f4e9d752900bda2a28d2df53bd2682e20eb8c3a2bcf0dea0286",
+      "byte_len": 4742
+    },
+    {
+      "path": "fixtures/cell-current/settling-probe-contract.json",
+      "sha256": "826326b989575a89019ae739c198c5366353a7714d84ec616d561360d2d2a2c8",
+      "byte_len": 3470
+    },
+    {
+      "path": "fixtures/cell-current/settling-probe-deck-matrix.json",
+      "sha256": "64bf4ce29d61ce992dceb4233e90075e2adab1e645fe42cddc08ed76506af61a",
+      "byte_len": 176797
+    },
+    {
+      "path": "fixtures/cell-current/settling-probe-policy.json",
+      "sha256": "ee99ce3867018394adff7186fbce383678da9a88044b16005681124755950d80",
+      "byte_len": 1126
+    },
+    {
+      "path": "fixtures/cell-current/source-point-qualification-conditions.json",
+      "sha256": "2cb2062f57238f3d5b0ea7509705fd6eddd13b463e6e83c1342614fe7e051ff0",
+      "byte_len": 28480
+    },
+    {
+      "path": "fixtures/cell-current/source-point-quarter-qualification-conditions.json",
+      "sha256": "651dfb03724958a3e948afa586ed679b4c4f2205e0ee9fe72260937c0883608c",
+      "byte_len": 28627
+    },
+    {
+      "path": "fixtures/cell-current/source-point-recovery-deck-matrix.json",
+      "sha256": "f05bb987a9b73fd6414295c68f4fbc279adabfbc31ea58798749703acf46f522",
+      "byte_len": 42053
+    },
+    {
+      "path": "fixtures/cell-current/source-point-recovery-proposed-contract.json",
+      "sha256": "87835ff257e342cbab336f22697186cbb931086e2044067402cf2133ceed4baa",
+      "byte_len": 3411
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-calibration-policy.json",
+      "sha256": "0a69877f3210ff13a693337f1f7969a70e9931b7afc1211b30f28557268df33c",
+      "byte_len": 1008
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-closer-load-policy.json",
+      "sha256": "b4efacb352f9034c6f0879810eb3994ed1deaf9d14bf07ec5f27da565622beb2",
+      "byte_len": 34921
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-closer-slew-policy.json",
+      "sha256": "d7ff2ec064f2422c1bee192f2dc0ff636937afd3691f110949db5c430874ac7a",
+      "byte_len": 34027
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-corner-step-rerun-policy.json",
+      "sha256": "3d732a30d985425dec2cea4c46907029e2637b568a8513a017889b46921dbb87",
+      "byte_len": 1253
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-interior-probe-policy.json",
+      "sha256": "258309a5221bb97662b342c934adce2d917b2a173d1f7a5d4afea0230f00df58",
+      "byte_len": 84092
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-lower-cells-precision-check-policy.json",
+      "sha256": "b790fc656f9ed5d1dbfe296d72abed61f1377a682178947d089bfa10d751016a",
+      "byte_len": 4751
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-model-assembly.json",
+      "sha256": "f1c7c6b151a47d4e1886d7748de4f4b9c41dbe7b91139d226f6248e7f6558467",
+      "byte_len": 2756
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-pilot-contract-r2-2.json",
+      "sha256": "437063cfcb514efbfb4386bfaff9f4ef68c51dcc3c12c7f5516bd544caaf5ae8",
+      "byte_len": 2525
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-pilot-contract-r2-3.json",
+      "sha256": "bc2c811137773112cff54aedabd133d316714ffe6a3ba254697b422a6d9e3f52",
+      "byte_len": 4063
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-pilot-contract.json",
+      "sha256": "245ec6333da273c5b213a1c7f7fc2fc53a72d6f5babe3997c39b589d0d93d6d9",
+      "byte_len": 1330
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-pilot-deck-matrix.json",
+      "sha256": "1c5798384bc7752cbf1147c56bbe35d27ccc8272449aaadf9820ffaefc3c521c",
+      "byte_len": 368118
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-precision-check-policy.json",
+      "sha256": "cb1f34a8137e2de265d4eb788d498ec7643114b834434233d9e1a0aa9a084506",
+      "byte_len": 4725
+    },
+    {
+      "path": "fixtures/cell-current/uneven-grid-rerun-policy.json",
+      "sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+      "byte_len": 2309
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-aligned-model-assembly.json",
+      "sha256": "5a3c4382bba0874ee56291e8d092027bdae0ffb904729fb4a2ed85be5466b2be",
+      "byte_len": 4072
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-calibration-policy.json",
+      "sha256": "5e5a16e0ee915699f5e554d62feaea1afba2a4ef7a53c2e2791b90411240133f",
+      "byte_len": 1180
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-model-assembly.json",
+      "sha256": "15ef987d443f85a32b5889dcde471ecc4c59ef386a04a47bd19c51717dc66ec6",
+      "byte_len": 3053
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-new-node-policy.json",
+      "sha256": "1d848bb1b726be4da28798375fe1d049959f98d35acd0a6ffc10745ad238a67c",
+      "byte_len": 268239
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-precision-check-policy.json",
+      "sha256": "b7b774dc69d665d0c0c392778298862069c580ab8dbc8321e9a74e939d9888dc",
+      "byte_len": 3325
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-probe-policy.json",
+      "sha256": "d5eda927a2d4794bc91ddd693e6cfd147c5707c5326b0c7741d4abad88f28638",
+      "byte_len": 30876
+    },
+    {
+      "path": "fixtures/cell-current/uneven-refined-rerun-policy.json",
+      "sha256": "6c534fb689cf78c13961bc5c6e46ad2051aa6a5a6cf524bcd35032e0c8f0b038",
+      "byte_len": 2131
+    },
+    {
+      "path": "fixtures/dc/a_single_node_dc.cir",
+      "sha256": "243025755aa4123787d2de1deb86bff610b9240ed6a0bb38b3c72b9ac1822867",
+      "byte_len": 707
+    },
+    {
+      "path": "fixtures/dc/b_mesh10x10_dc.cir",
+      "sha256": "9bd0ec7eee8cfc9188b8685e59929a766918df680719a46d71751183db1161c9",
+      "byte_len": 7806
+    },
+    {
+      "path": "fixtures/dc/dc-reference.txt",
+      "sha256": "931326507293eec2b3e687878d3d998c528be44012b82ac189d66e9bea6b4a14",
+      "byte_len": 3263
+    },
+    {
+      "path": "fixtures/dc/generate_dc.py",
+      "sha256": "e81a22669f96cd827e7b38919ed38e92f800388fdfa7e6f6d5a17907f131f137",
+      "byte_len": 3287
+    },
+    {
+      "path": "fixtures/gate-reference.txt",
+      "sha256": "f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c",
+      "byte_len": 5739
+    },
+    {
+      "path": "fixtures/generate_mesh.py",
+      "sha256": "fa2b2c53c326ee5a6927f180ea79badb59ec8519498084d86f6d6d58b4b761d7",
+      "byte_len": 3464
+    },
+    {
+      "path": "src/bin/cell_current.rs",
+      "sha256": "ed873e8737032eb9eb83a8d86004d6aa9f44b88efaa38a1f10101b448bac609f",
+      "byte_len": 27444
+    },
+    {
+      "path": "src/bin/cell_current/acceptance_preparation_cli.rs",
+      "sha256": "72d54e95cc8272288652d16f2bf3204caecfbc858f8c9cc27e35871719ae9d3f",
+      "byte_len": 10401
+    },
+    {
+      "path": "src/bin/cell_current/calibration_cli.rs",
+      "sha256": "0a3c44c72674c11151a40aa263a2df3f529fe7cc95fe05805c5e541239499948",
+      "byte_len": 37274
+    },
+    {
+      "path": "src/bin/cell_current/native_acceptance_cli.rs",
+      "sha256": "def431c97bb9b843ba6893a1bb730d07f5b85dc641b31d71a8caa06ada163fa1",
+      "byte_len": 3971
+    },
+    {
+      "path": "src/bin/cell_current/preparation_cli.rs",
+      "sha256": "503d2baf430bf0329c60dc0bb025c634bf076645ad486c00b6fd6107b0b889d3",
+      "byte_len": 9884
+    },
+    {
+      "path": "src/bin/fixture_c_bench.rs",
+      "sha256": "aa7df5c582909b791b398f1266d3c837aad34548402efef90fe9fb2cd497a1dd",
+      "byte_len": 33987
+    },
+    {
+      "path": "src/bin/week_one_gate.rs",
+      "sha256": "febcc878bc29a37358ce806b0d557a87d58b47609172be499d2896daa13df2c3",
+      "byte_len": 232422
+    },
+    {
+      "path": "src/cell_current/acceptance.rs",
+      "sha256": "5661ee5819082540990599b489cb5b6eb5e9384a2cc91254c6e715127f9cf0bc",
+      "byte_len": 23809
+    },
+    {
+      "path": "src/cell_current/acceptance/tests.rs",
+      "sha256": "b055cc91fbb6e2472a17012b3a1a70f877059da83b164faede58798561ff8407",
+      "byte_len": 26478
+    },
+    {
+      "path": "src/cell_current/acceptance_reference.rs",
+      "sha256": "c5b9e6099aed0e81fb12fd0e6f4f9c69cde69018a5612818d9ccf4b97a6d0bf7",
+      "byte_len": 43679
+    },
+    {
+      "path": "src/cell_current/calibration.rs",
+      "sha256": "725bb96593d222bcdf584ef26b1f82277ab5cf1ada485f54adafba9ca267b476",
+      "byte_len": 21602
+    },
+    {
+      "path": "src/cell_current/calibration/parallel.rs",
+      "sha256": "db362e6d1b7bbaa2363bbf0c30bcaa2521e012005913eaf8fdd3adb2a6367d41",
+      "byte_len": 12917
+    },
+    {
+      "path": "src/cell_current/calibration/publication.rs",
+      "sha256": "37815589e97b8540ee27d91c404bf1623d4d909779e1fae24fcaceea98329d28",
+      "byte_len": 8316
+    },
+    {
+      "path": "src/cell_current/calibration/readiness.rs",
+      "sha256": "7846d1af42756cec373a9dd69807aebaf2f3497aa8f2b3c949dbad558c6023f0",
+      "byte_len": 951
+    },
+    {
+      "path": "src/cell_current/calibration/tests.rs",
+      "sha256": "128cf553ed515fb2cd3664694bfc95a4de23e858ed8e14a226102dbce5a45616",
+      "byte_len": 62652
+    },
+    {
+      "path": "src/cell_current/deck.rs",
+      "sha256": "700de9771487b4a4f90acc1c13dc58cb0fabf2be23ce326a776059d8bb2aef2c",
+      "byte_len": 62602
+    },
+    {
+      "path": "src/cell_current/discontinuity.rs",
+      "sha256": "034f0561bc985fac97c5d07c3fdbd77767dfb2eda0b36c0601ee601639b3e7e9",
+      "byte_len": 107430
+    },
+    {
+      "path": "src/cell_current/discontinuity/corner_steps.rs",
+      "sha256": "4d27de3e42512f1dd78509284432a5085113e53a668ee11f52e6a2d425ad93a1",
+      "byte_len": 11408
+    },
+    {
+      "path": "src/cell_current/discontinuity/feature_timing.rs",
+      "sha256": "a709cc78bc8af6231b752ed9f0827e074e228d98c65cc029731dd02c926e8ce0",
+      "byte_len": 6831
+    },
+    {
+      "path": "src/cell_current/discontinuity/finite_corner_prototype.rs",
+      "sha256": "84b7c8003c789b6007eb25a9f5a37a68773abb50d45efcbdc842622260c0f7a8",
+      "byte_len": 4499
+    },
+    {
+      "path": "src/cell_current/discontinuity/finite_corners.rs",
+      "sha256": "f30b8af1386ccd44abad86f5b7a2928dea407304b9337a536b0e65c49ffec123",
+      "byte_len": 4223
+    },
+    {
+      "path": "src/cell_current/discontinuity/subfeatures.rs",
+      "sha256": "4b5069a5513df80c639cfd96a58ed9edfeaa3b103731c9c41c7c0211b2339c2c",
+      "byte_len": 15657
+    },
+    {
+      "path": "src/cell_current/events.rs",
+      "sha256": "e78e1e4998c96c01e036bc1ce3b314373f5b027c7d7d902d165d0d55adcc192a",
+      "byte_len": 102851
+    },
+    {
+      "path": "src/cell_current/evidence.rs",
+      "sha256": "adb1b6f67f92195727ec13d1c4f5f314c509283f15712b74f4b594cc2a457e53",
+      "byte_len": 269933
+    },
+    {
+      "path": "src/cell_current/evidence_sibling_tests.rs",
+      "sha256": "7b9a7f68590884ef15b0048f72e4e1adbcc0c36b8cf2d30cf26437ede305e4cf",
+      "byte_len": 7677
+    },
+    {
+      "path": "src/cell_current/full51_precision.rs",
+      "sha256": "cc2a281b09d23d82fb1ab200d94d07cd2558442c5690ff5ed1355a7fe4ca3853",
+      "byte_len": 90508
+    },
+    {
+      "path": "src/cell_current/inputs.rs",
+      "sha256": "c5f74cc67c00a505bffe4649e3ddc4dd1ea84c02ee6de284079ed90ffe809dee",
+      "byte_len": 543056
+    },
+    {
+      "path": "src/cell_current/inputs_tests.rs",
+      "sha256": "5cb9baf1b2691e673b0d059d624c77444307525d137461ae8525fe154a6bc369",
+      "byte_len": 367441
+    },
+    {
+      "path": "src/cell_current/metrics.rs",
+      "sha256": "e2efc95a391f3e3260eef076dd2eef2af0164cc90c14fccdf7598eb874054935",
+      "byte_len": 211089
+    },
+    {
+      "path": "src/cell_current/metrics/averaged.rs",
+      "sha256": "4632483148ed076dd340c3b351f9832e957d3f2173f5934284d1faaafc53a6c6",
+      "byte_len": 15346
+    },
+    {
+      "path": "src/cell_current/metrics/proposed_acceptance.rs",
+      "sha256": "dcd6a6f148c6ca992314495732d1a34d9cf022b6f192b79d88c98737bc8717b5",
+      "byte_len": 50885
+    },
+    {
+      "path": "src/cell_current/mod.rs",
+      "sha256": "6fe74fadfe965201060a50f094898bf6e43f8c9c7bbbbfd82771e80090a22266",
+      "byte_len": 2538
+    },
+    {
+      "path": "src/cell_current/model.rs",
+      "sha256": "619fac3efd621f39a0ac990c8249db491b124b885360630963bc889abf15ee82",
+      "byte_len": 192761
+    },
+    {
+      "path": "src/cell_current/model/diagnostics.rs",
+      "sha256": "e728f1d9d4ab948259851687f7adde2e79f8f7d57aad786cc1c47362ee4e1b7c",
+      "byte_len": 97907
+    },
+    {
+      "path": "src/cell_current/model/phase_quantile.rs",
+      "sha256": "d0cc9b0089ad1a657da755ab59c07cecad01be135c23836bc9d929fc35245ec8",
+      "byte_len": 15386
+    },
+    {
+      "path": "src/cell_current/model/quantile.rs",
+      "sha256": "2e3e2dba1c9817b274324f53a7b8ada9bff58bd8c020bd452b9520fcb3701a37",
+      "byte_len": 59851
+    },
+    {
+      "path": "src/cell_current/native_acceptance.rs",
+      "sha256": "e5cd69307d0ff6b06ce31ad98c93bfc2e5072bd191186d986fa3dfb4fc035710",
+      "byte_len": 3086
+    },
+    {
+      "path": "src/cell_current/native_acceptance/authorization.rs",
+      "sha256": "7d474a7a240476ecdd9cd2bc27e3b5cc26e6c85aa2f71227c99a729ce664aeb3",
+      "byte_len": 48583
+    },
+    {
+      "path": "src/cell_current/native_acceptance/contract.rs",
+      "sha256": "29f2c48b4590d002622bead33f9ec572ada40b221edb2025f855a2d675dfb7b8",
+      "byte_len": 55603
+    },
+    {
+      "path": "src/cell_current/native_acceptance/coordinator.rs",
+      "sha256": "74a5666abd259bfcb981c89370a2f53d1ee65cc195917044661dcf37c414a173",
+      "byte_len": 34429
+    },
+    {
+      "path": "src/cell_current/native_acceptance/governing.rs",
+      "sha256": "f55173294e7d9fe8469d7c2f7c278e4ecc37d685fb67486ab5615c2b27d26682",
+      "byte_len": 6746
+    },
+    {
+      "path": "src/cell_current/native_acceptance/identity.rs",
+      "sha256": "c70116777970b64f6c01bec16b7373bcb3595d341e40971a24551c3b51d8b528",
+      "byte_len": 14622
+    },
+    {
+      "path": "src/cell_current/native_acceptance/launch.rs",
+      "sha256": "c99f4282280c8ca13f589d3beff22ebe1ecbb0f958c3be1287397aa401e22056",
+      "byte_len": 16615
+    },
+    {
+      "path": "src/cell_current/native_acceptance/preparation.rs",
+      "sha256": "d0a0035fad37a3501b3de29086d07c1974367c46ee208320d8b5bf9da79b7130",
+      "byte_len": 33878
+    },
+    {
+      "path": "src/cell_current/native_acceptance/recovery.rs",
+      "sha256": "7214a75a615d3135c8a66bbc73decc7d08e4a9ee0d4cc9c60e3423c417d4f215",
+      "byte_len": 14156
+    },
+    {
+      "path": "src/cell_current/native_acceptance/tests.rs",
+      "sha256": "cab0a667565775be8aa0e0ff991afead4d1974ca15c8fcf47226650aa7ffac3c",
+      "byte_len": 32768
+    },
+    {
+      "path": "src/cell_current/pilot.rs",
+      "sha256": "63c68a46f0d806fcadd402e9e8930ce777d290d3c04fe9f4f8ce060e74877b2e",
+      "byte_len": 23523
+    },
+    {
+      "path": "src/cell_current/process.rs",
+      "sha256": "3e2fcc14d56beb4fda962046b23a70cea400cf668f3bbcaca9fabdb1e0786c9d",
+      "byte_len": 380038
+    },
+    {
+      "path": "src/cell_current/recovery.rs",
+      "sha256": "cbab1fd97843d2c129b12a2fd0bb10dbe26cb56c435014e44bd0801827a78223",
+      "byte_len": 3932
+    },
+    {
+      "path": "src/cell_current/review.rs",
+      "sha256": "4ed48c8b5a274277ca2fcaca303edf4c7a3246a900b9d52195ebcf8bb5df5978",
+      "byte_len": 17380
+    },
+    {
+      "path": "src/cell_current/trace.rs",
+      "sha256": "e7dc38956d89197d43ee738cecd2cd8d47313d27e88097e9225f226d263706b2",
+      "byte_len": 122219
+    },
+    {
+      "path": "src/cell_current/types.rs",
+      "sha256": "10f95430cde814357e583f1e506408514e5bd99f26e0cf7773f52545d90212fe",
+      "byte_len": 315002
+    },
+    {
+      "path": "src/cell_current/types_tests.rs",
+      "sha256": "4d3f3dba18a43ba657c722b7e7d5378a84d6aa2a5e0b2d8500148fa4c987000c",
+      "byte_len": 58641
+    },
+    {
+      "path": "src/cell_current/uneven_grid.rs",
+      "sha256": "e7b3046c81e4377a5b911018ee8900411c96ee2e1459c248d40f7a805560dfa8",
+      "byte_len": 16274
+    },
+    {
+      "path": "src/cell_current/uneven_model.rs",
+      "sha256": "719935f363a606df4212cf0fedc7ae20f660f815e576ee434f3229f900ea268d",
+      "byte_len": 38925
+    },
+    {
+      "path": "src/cell_current/uneven_model/tests.rs",
+      "sha256": "8145be036dbb3602f4dd97ea603d5a00525474da55e2c33314a10e862df120e7",
+      "byte_len": 79975
+    },
+    {
+      "path": "src/cell_current/uneven_rerun.rs",
+      "sha256": "f0653781fa29ca81a536d69722f23bb7a8ffca27c18f85167435572dcaad6008",
+      "byte_len": 29848
+    },
+    {
+      "path": "src/cell_current/uneven_rerun/refined_tests.rs",
+      "sha256": "8130126935475bccf76be91631375379bc0874d5fed9dfbbe84ba2417c889d3f",
+      "byte_len": 57248
+    },
+    {
+      "path": "src/cell_current/uneven_rerun/tests.rs",
+      "sha256": "cf3e2b84d0ab102eef9830da5290d0fceffc39bdf7aba0dffacff78fb2c9d403",
+      "byte_len": 62422
+    },
+    {
+      "path": "src/cell_current/workflow.rs",
+      "sha256": "a9d126a46dc3facf4323d2eb02b95370a984283322a516a2e0558c007f47c3ce",
+      "byte_len": 377666
+    },
+    {
+      "path": "src/cell_current/workflow/acceptance_closure.rs",
+      "sha256": "66d2951fc9ee32529827d4445d06aff851ca5383c7831b6bafb627efa0727ddd",
+      "byte_len": 12520
+    },
+    {
+      "path": "src/cell_current/workflow/acceptance_driver.rs",
+      "sha256": "f4c5388e09236781e34d1228902cf8636fd0e41a59b8327bb86d7787f75e4a94",
+      "byte_len": 15498
+    },
+    {
+      "path": "src/cell_current/workflow/native_calibration.rs",
+      "sha256": "f53f589eca2f0ce85b0852666b259c39a3b443db1b0d9ced68ac1820dc1ab3c6",
+      "byte_len": 45138
+    },
+    {
+      "path": "src/cell_current/workflow/native_calibration/parallel.rs",
+      "sha256": "0e1e27173d3ef2df15fb251d382d414eca9ae72cde4612decc89f4e8861e54a4",
+      "byte_len": 35497
+    },
+    {
+      "path": "src/cell_current/workflow/native_calibration/preparation_diagnostic.rs",
+      "sha256": "97cb99c20b69a535e196f43182ac7e7d343fee4b5beb5e7b2e8aec0de5648b0b",
+      "byte_len": 95124
+    },
+    {
+      "path": "src/cell_current/workflow/native_calibration/tests.rs",
+      "sha256": "5e9708e75467ffa89eb5be3ffe903cafec23c98a537008081780c1ea336cb74e",
+      "byte_len": 618220
+    },
+    {
+      "path": "src/cell_current/workflow/saved_replay.rs",
+      "sha256": "699d93b4875680dbac15503dd6b8c07e38f10f9326e3e3ca69e81c17ddb0a2a5",
+      "byte_len": 123306
+    },
+    {
+      "path": "src/faer_parallelism.rs",
+      "sha256": "51f159ee4ba2cd88b6b800f58fea551ff058b1df89cfbc83800bd81713989a09",
+      "byte_len": 5551
+    },
+    {
+      "path": "src/fixture_c.rs",
+      "sha256": "95be54b1091229da8f6452c6a1a033303bde31195286ad21472a6884ab08cd97",
+      "byte_len": 77130
+    },
+    {
+      "path": "src/gate.rs",
+      "sha256": "3a5067f54937e4ac9bf6e84b6bcae976230898f2fc48fab662933cf7f9812a8f",
+      "byte_len": 18471
+    },
+    {
+      "path": "src/lib.rs",
+      "sha256": "a30c3a33f28c608ee0ccb735c52020f0d6fed9726d6f55141818004f9b72f0f7",
+      "byte_len": 208
+    },
+    {
+      "path": "src/mna.rs",
+      "sha256": "d3ef41bdfaf34b75ee044f417246f28993715583686e385c476226c1dea212fd",
+      "byte_len": 16384
+    },
+    {
+      "path": "src/netlist.rs",
+      "sha256": "40a1139a817c8e9de295dd4d36b6a38cb38e4f03ec134a13e89299fe9db78a51",
+      "byte_len": 3167
+    },
+    {
+      "path": "src/openroad_spice.rs",
+      "sha256": "3310ef61f2c08e8345f2200f571db7deeb764529e89eb75c6d34356886a30e3d",
+      "byte_len": 33005
+    },
+    {
+      "path": "src/parse.rs",
+      "sha256": "2dfc1a8884fa1981d1d137a27b837dc57bfcfd8cbe63d87ba07ccb720fdaba8c",
+      "byte_len": 9469
+    },
+    {
+      "path": "src/reduced_dc.rs",
+      "sha256": "4600c3a903f52ac98cfd1b64a96f83cd070f49b3170a7216905990e7e879f836",
+      "byte_len": 96832
+    },
+    {
+      "path": "src/transient.rs",
+      "sha256": "8364a867bd21552d2e617a804c434884cdb4b3ceedc3fc8b713e7ae131a8e885",
+      "byte_len": 18102
+    },
+    {
+      "path": "src/week_one_gate.rs",
+      "sha256": "b5e65e1476fecaf4307683c2cccd9812f551c7bac09fb8c0776533e4eb62898d",
+      "byte_len": 270781
+    },
+    {
+      "path": "tests/cell_current_cli.rs",
+      "sha256": "b54cda32ce2fc06919e3650c5b59922febe6fdf1788c05dff22ab77490c2a80c",
+      "byte_len": 4928
+    },
+    {
+      "path": "tests/dc_vs_ngspice.rs",
+      "sha256": "583338b489a0883310cc4a8eec0d151b2aa6aa5cb910898af1afd58fd8fcf10b",
+      "byte_len": 2724
+    },
+    {
+      "path": "tests/fixture_c_openroad.rs",
+      "sha256": "4fee1e01dd69a7948629d812bca3e1a8fc383e86c53e263c9f5d4f69f7d91343",
+      "byte_len": 225693
+    },
+    {
+      "path": "tests/fixtures/openroad_small.sp",
+      "sha256": "f3647151192fd87486594e14682f86e33eec12b5a9851671be6f0f8d96c7c15e",
+      "byte_len": 393
+    },
+    {
+      "path": "tests/fixtures/pdnsim_small.csv",
+      "sha256": "aed765de3eb931b55af42a0c82ef1bc94df8d99862113a05200b1fc07828a603",
+      "byte_len": 134
+    },
+    {
+      "path": "tests/test_acceptance_supervisor.py",
+      "sha256": "2b621d5ef0d9285fe80eafa4f0f1e4acd507a5a693cab2ccf58b1dd007ce47ca",
+      "byte_len": 23942
+    },
+    {
+      "path": "tests/test_calibration_analysis.py",
+      "sha256": "fcd81c3c759d4ee5f60ac60ed82bad3c858c27de2c2f250cc9034a50b4e6be8b",
+      "byte_len": 1681
+    },
+    {
+      "path": "tests/test_calibration_watch.py",
+      "sha256": "e0d37286b28671207a9330a16b3c9976cbac8f7dd1b07b8b9583c2cc00196ff4",
+      "byte_len": 5290
+    },
+    {
+      "path": "tests/test_check.py",
+      "sha256": "2d55b4a791c03a1819e09475fdfa9f91477f7111a8c7d70878452227b6ae2836",
+      "byte_len": 1419
+    },
+    {
+      "path": "tests/test_closed_calibration_capture.py",
+      "sha256": "5c0e08f8a86dc19c4268b41cd78b55db4f639ac15a7f0bfd5915be4c55212bfc",
+      "byte_len": 7349
+    },
+    {
+      "path": "tests/test_review_record.py",
+      "sha256": "0f495da9c41db46a855fa235bddf8ff1f2aac4010010ac5230cb91387beee7fc",
+      "byte_len": 9659
+    },
+    {
+      "path": "tests/transient_vs_ngspice.rs",
+      "sha256": "cfc3cde70229018cf8594ddd48c0aaa8733e96c951100c4089aeb60b1cdd9037",
+      "byte_len": 27494
+    },
+    {
+      "path": "tests/week_one_gate.rs",
+      "sha256": "d4ea308c3067ac6f8baa10fe11efe15c716ca2c8a4a29133572ffc56be4e6f24",
+      "byte_len": 218562
+    }
+  ]
+}

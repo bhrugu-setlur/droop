@@ -1,0 +1,13 @@
+# Optional check actions; no startup script or dependency installation.
+version = 1
+name = "Droop"
+
+[[actions]]
+name = "Focused parser checks"
+icon = "test"
+command = "./tools/check focused parse::tests"
+
+[[actions]]
+name = "Full checks"
+icon = "test"
+command = "./tools/check full"

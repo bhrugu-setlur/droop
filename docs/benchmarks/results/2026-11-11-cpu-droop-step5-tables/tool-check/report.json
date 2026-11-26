@@ -1,0 +1,111 @@
+{
+ "format": "droop-cell-char-toolcheck-v1",
+ "passed": false,
+ "points": [
+  {
+   "job": "p0-event34-L0",
+   "event": 34,
+   "slew_s": 1.57438e-10,
+   "load_f": 1.434021e-13,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.0012149746415335682,
+    "excess_energy": 0.00024901747665237456,
+    "integrated_current": 0.01982434364429456,
+    "averaged_current": 0.024353676484075156,
+    "initial_quiescent": 9.278025273427176,
+    "final_quiescent": 4.798097512403601,
+    "timing": 0.010983480311456937
+   },
+   "worst": "initial_quiescent",
+   "worst_ratio": 9.278025273427176,
+   "timing_status": "eligible",
+   "tool_charge_c": 2.9583359861855665e-13,
+   "accepted_charge_c": 2.9587060909737506e-13
+  },
+  {
+   "job": "p1-event35-L0",
+   "event": 35,
+   "slew_s": 9.9744e-11,
+   "load_f": 1.434021e-13,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.01047044301453831,
+    "excess_energy": 0.012647957459142949,
+    "integrated_current": 0.04334879809128391,
+    "averaged_current": 0.23781857911530435,
+    "initial_quiescent": 1.4193282284575892,
+    "final_quiescent": 0.7191419885604681,
+    "timing": 0.004681342048002728
+   },
+   "worst": "initial_quiescent",
+   "worst_ratio": 1.4193282284575892,
+   "timing_status": "eligible",
+   "tool_charge_c": 4.606261798159753e-14,
+   "accepted_charge_c": 4.601438898222805e-14
+  },
+  {
+   "job": "p2-event35-L0",
+   "event": 35,
+   "slew_s": 9.4344e-11,
+   "load_f": 2.90963e-14,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.0055258485547594995,
+    "excess_energy": 0.007697389683784945,
+    "integrated_current": 0.04762652623991832,
+    "averaged_current": 0.1550888586545421,
+    "initial_quiescent": 1.3059872817991247,
+    "final_quiescent": 0.659246878697916,
+    "timing": 0.0019258796970285182
+   },
+   "worst": "initial_quiescent",
+   "worst_ratio": 1.3059872817991247,
+   "timing_status": "eligible",
+   "tool_charge_c": 4.238726194584961e-14,
+   "accepted_charge_c": 4.236383970470192e-14
+  },
+  {
+   "job": "p3-event36-L0",
+   "event": 36,
+   "slew_s": 5.3282e-11,
+   "load_f": 2.428658e-15,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.06698165612892787,
+    "excess_energy": 0.063580027522043,
+    "integrated_current": 0.06413727473981481,
+    "averaged_current": 0.07059564692380835,
+    "initial_quiescent": 0.11590610395504204,
+    "final_quiescent": 0.16599176844164754,
+    "timing": 0.012728862855822563
+   },
+   "worst": "final_quiescent",
+   "worst_ratio": 0.16599176844164754,
+   "timing_status": "eligible",
+   "tool_charge_c": 3.875127110478233e-15,
+   "accepted_charge_c": 3.912377267911688e-15
+  },
+  {
+   "job": "p4-event44-L0",
+   "event": 44,
+   "slew_s": 4.1238e-11,
+   "load_f": 2.382224e-15,
+   "trace_problems": [],
+   "ratios": {
+    "total_energy": 0.0010883792362583996,
+    "excess_energy": 0.0016834387922529067,
+    "integrated_current": 0.015145185444527939,
+    "averaged_current": 0.02925533328066694,
+    "initial_quiescent": 0.0697273155334023,
+    "final_quiescent": 0.022175371376733376,
+    "timing": 0.000802163604456959
+   },
+   "worst": "initial_quiescent",
+   "worst_ratio": 0.0697273155334023,
+   "timing_status": "eligible",
+   "tool_charge_c": 6.077430125588063e-15,
+   "accepted_charge_c": 6.076769466233012e-15
+  }
+ ]
+}

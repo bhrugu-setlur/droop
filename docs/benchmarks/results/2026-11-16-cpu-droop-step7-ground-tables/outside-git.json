@@ -1,0 +1,103 @@
+{
+ "note": "Files kept in target/cpu-droop-step7-20261116 of the cell-current-inputs checkout. A folder is fingerprinted by the SHA-256 of its sorted \"relative-path sha256\" lines.",
+ "folders": {
+  "calibration/jobs": {
+   "files": 13728,
+   "bytes": 29261679056,
+   "fingerprint_sha256": "adfaf10a347d12393e92ab27913d52107ab163751a8888d56bcec20b697225c4"
+  },
+  "calibration-2/jobs": {
+   "files": 15936,
+   "bytes": 31940724011,
+   "fingerprint_sha256": "8d31b0a08d1602f4e105a1e2fa53bf64845875ffd2bebf1ea7edf7bdcdfcc3d8"
+  },
+  "calibration-3/jobs": {
+   "files": 16000,
+   "bytes": 32018299546,
+   "fingerprint_sha256": "b0642e65982316b38f4f0f7926be79bf74d181236f179cb2ddd092918c270a06"
+  },
+  "held-out-1/jobs": {
+   "files": 864,
+   "bytes": 2276491496,
+   "fingerprint_sha256": "3f2e627c6e06c935d616c9a0b24c9e0a6b0d8627502813053b6aa01f9e46e859"
+  },
+  "build-3-vdd/tables": {
+   "files": 2,
+   "bytes": 552238636,
+   "fingerprint_sha256": "5bb5555cde0c660a72c168956ac45e6980aeb26f0157c90a9cb29e3c2c88c1f2"
+  },
+  "build-3-vss/tables": {
+   "files": 2,
+   "bytes": 908606107,
+   "fingerprint_sha256": "4efc8284e68e03ffd280363ae195e456e62b30617e0c393a3a9d120ccde985db"
+  },
+  "held-out-1/predictions": {
+   "files": 112,
+   "bytes": 43008000,
+   "fingerprint_sha256": "48eac749686349433b818a6d4a88f9697a2ff032e28c93e746f16500730e838a",
+   "note": "each prediction file's hash is also in held-out/contract.json"
+  }
+ },
+ "files": {
+  "tally/tally-rough.json": {
+   "bytes": 1007327,
+   "sha256": "f05f5d2cbfbefeb0677c5a7736846a96af3284b7710c44efcc034d0dc94a4e35"
+  },
+  "tally/events.json": {
+   "bytes": 245015547,
+   "sha256": "8869a8c7d3d77960019098492d34daefbfca1581762d8d4a50e04191b211bc77"
+  },
+  "calibration-2/adopt-record.json": {
+   "bytes": 211205,
+   "sha256": "85388d0029183d331cae86efb5a7a0e667b4c31e2e348d889fbeb72af52d2285"
+  },
+  "calibration-3/adopt-record.json": {
+   "bytes": 245876,
+   "sha256": "dd4529472ce82655a8929277637b470b2767b7a324a1478a67a9912554666c96"
+  },
+  "build-vdd/build-report.json": {
+   "bytes": 1760360,
+   "sha256": "1397e6cbba00d8637c2025d1ca4761fb87e2f2210dafcc491c2a23b7a1d1b48c"
+  },
+  "build-vss/build-report.json": {
+   "bytes": 1761407,
+   "sha256": "433029ab195118198c5e77bfa8341f5d6a0cd481e6100fc958408c5416ad895b"
+  },
+  "build-2-vdd/build-report.json": {
+   "bytes": 859046,
+   "sha256": "e8659b55cf6187a458929c80fd3883aa2465166faa339ac71bcf68376e0a197c"
+  },
+  "build-2-vss/build-report.json": {
+   "bytes": 1414165,
+   "sha256": "d560bd454330ba22689a65ebdca8f84c7e0d01ffe588e9fbdc4fc2e88e70b7c7"
+  },
+  "build-3-vdd/tables/tables.bin": {
+   "bytes": 552192000,
+   "sha256": "ea439081bc3f1855ddbf647ca08e9884af659d53bf6dbdaca9fe6ff69ffb12e2"
+  },
+  "build-3-vss/tables/tables.bin": {
+   "bytes": 908544000,
+   "sha256": "f629b002db702ed04b3c0ff7c3e0a8c2e98ba019cb5312a5b2d58667ad50961a"
+  },
+  "extract/vss-grid.sp": {
+   "bytes": 21052924,
+   "sha256": "9a519b039c57e3e23221dc8473e155dedb9065561975f12070cd6ea4a3e619a8"
+  },
+  "extract/vss-static.csv": {
+   "bytes": 8269161,
+   "sha256": "22d08618ff0ca707dc28afa13eccf42e6fcc82ca9c76eb98ae2ae3b65660261a"
+  },
+  "extract/vdd-grid.sp": {
+   "bytes": 21062586,
+   "sha256": "da60a39599da15586780ed0895e02aafa5b15f0c7fe942b214f9aa1ecdc57d53"
+  },
+  "extract/cpu.spef": {
+   "bytes": 24859710,
+   "sha256": "74e2cb48c00ccac53d5fa2c32db0fff5eb0c66bcdb2fc677dbdd867af8b7254b"
+  },
+  "extract/extract.log": {
+   "bytes": 2865,
+   "sha256": "9663a018251ab034ab977fe2d280189899d38deee3fa45ddc478bd485d5d909b"
+  }
+ }
+}

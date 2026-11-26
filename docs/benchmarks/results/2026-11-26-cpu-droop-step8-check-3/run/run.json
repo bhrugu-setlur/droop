@@ -1,0 +1,12 @@
+{
+ "started_utc": "2026-11-26T14:56:52Z",
+ "ended_utc": "2026-11-26T14:57:21Z",
+ "return_codes": {
+  "edge-0237-rise/L0": 0,
+  "edge-0237-rise/L1": 0
+ },
+ "tool": {
+  "commit": "d6897b7edc78ac01e8fea706c8184ecfd61bd7d3",
+  "tracked_files_clean": true
+ }
+}

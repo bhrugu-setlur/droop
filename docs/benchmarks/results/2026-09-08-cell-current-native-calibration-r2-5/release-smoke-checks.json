@@ -1,0 +1,32 @@
+[
+  {
+    "arguments": [],
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "cell_current readiness failed: stage=arguments code=invalid_command: expected the readiness command\n"
+  },
+  {
+    "arguments": [
+      "calibrate"
+    ],
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "cell_current calibrate failed: stage=arguments code=missing_flag: missing required --attempt\n"
+  },
+  {
+    "arguments": [
+      "calibrate",
+      "--inputs",
+      "unused",
+      "--profile",
+      "unused",
+      "--input-root",
+      "unused",
+      "--attempt",
+      "unused"
+    ],
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "cell_current calibrate failed: stage=arguments code=calibration_records_required: calibrate requires --readiness-summary, --attempt-issue-status and --implementation-review\n"
+  }
+]

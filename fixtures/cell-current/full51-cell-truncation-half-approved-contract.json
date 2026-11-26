@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "user_approved": true,
+  "user_approval_text": "I approve, keep going until a full calibration has started.",
+  "authorized_objective": "Resolve calibration blockers, verify the correction and start a full calibration after actual independent admission.",
+  "stage": "fixed-five-condition-cell-scoped-truncation-diagnostic",
+  "label": "full51-cell-truncation-half-20261014-r2-1",
+  "coordinates": [
+    [
+      13,
+      0,
+      1
+    ],
+    [
+      34,
+      1,
+      3
+    ],
+    [
+      34,
+      1,
+      6
+    ],
+    [
+      47,
+      6,
+      4
+    ],
+    [
+      71,
+      1,
+      1
+    ]
+  ],
+  "roles": [
+    "calibration",
+    "calibration_initial_control",
+    "calibration_final_control"
+  ],
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "requests": 45,
+  "fresh_calls": 45,
+  "profile_sha256": "2f4d810ea82ca1acf6b6a34aa1b97147acebfb9e9e7e83dcca3732b9e1df448d",
+  "matrix_sha256": "be66e7566aad3fb9b7a8034a728789ffe3d064b13cc2650709216263ff38a566",
+  "only_numerical_change_from_completed_baseline": "TRTOL 1 to 0.5 for Clkbuf16 and Edfxtp1 in all three roles/levels. Mux2_2 and other cells retain TRTOL 1. RELTOL stays 7.5e-7.",
+  "baseline_archive_seal_sha256": "12e620416fe1321e954fb7bd41a2a29fe1b2a42a723f6977db1d52d63c71de5d",
+  "stopped_global_truncation_archive_seal_sha256": "e8047c2edb21f25fd1ba6bf9a8cae335747dd2d3b1628a2dd930104b509cf5e2",
+  "physical_inputs_unchanged": true,
+  "accuracy_rules_unchanged": true,
+  "require_actual_independent_admission": true,
+  "workers": 4,
+  "child_wall_limit_s": 120,
+  "arm_wall_limit_s": 1800,
+  "attempt_byte_cap": 4294967296,
+  "raw_byte_cap": 33554432,
+  "raw_sample_cap": 1000000,
+  "stream_and_case_byte_cap": 1048576,
+  "terminal_byte_cap": 8388608,
+  "free_disk_floor_bytes": 42949672960,
+  "conservative_storage_estimate_bytes": 12884901888,
+  "batches": [
+    36,
+    9
+  ],
+  "ac_power_and_open_lid_required": true,
+  "aliases_allowed": false,
+  "retry_or_resume_allowed": false,
+  "runtime_overrides_allowed": false,
+  "broader_routes_allowed_for_this_profile": false,
+  "held_out_authorized": false,
+  "next_stage": "Only after all five cases pass unchanged gates and evidence review: freeze the same numerical recipe for qualification and full calibration, retaining their actual admission/resource prerequisites. New stage profiles and records must be explicit; legacy bytes stay unchanged."
+}

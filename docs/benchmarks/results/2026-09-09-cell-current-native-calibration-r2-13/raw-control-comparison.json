@@ -1,0 +1,65 @@
+{
+  "method": "Read-only exact union-of-knots piecewise-linear raw current comparison over physical 2\u201318 ns; no native execution or altered evidence.",
+  "pairs": [
+    {
+      "control": "initial",
+      "levels": [
+        0,
+        1
+      ],
+      "raw_sha256": [
+        "928cb63b21890f2a57b40be2d8c637e66c9e771d02cd6181bed2bdb8dfcd8bfb",
+        "a1ac53ae23de20f0d46fb2391207d8ebbdc97dbad79788999339ce44823b086a"
+      ],
+      "maximum_absolute_current_difference_a": 3.126738830952799e-10,
+      "physical_time_s": 2.1553197817564144e-09,
+      "coarse_current_a": 8.602789508968464e-09,
+      "fine_current_a": 8.915463392063744e-09
+    },
+    {
+      "control": "initial",
+      "levels": [
+        1,
+        2
+      ],
+      "raw_sha256": [
+        "a1ac53ae23de20f0d46fb2391207d8ebbdc97dbad79788999339ce44823b086a",
+        "b9d3316d15dfc2c70109cd72924239ebb428047c48d73d239987cb7e53fc0dbb"
+      ],
+      "maximum_absolute_current_difference_a": 4.0461098515011886e-10,
+      "physical_time_s": 2.1547672417146227e-09,
+      "coarse_current_a": 8.245824991771586e-09,
+      "fine_current_a": 8.650435976921705e-09
+    },
+    {
+      "control": "final",
+      "levels": [
+        0,
+        1
+      ],
+      "raw_sha256": [
+        "2f6ef4d597d817447ed79fd8648afdb51bbef7b56495fd67fd4255879b502684",
+        "f5e59abd68c1162f6c7a501bca83bdb5beb63ecd56091424077e590a1cbf43f9"
+      ],
+      "maximum_absolute_current_difference_a": 1.3821018417514843e-06,
+      "physical_time_s": 2.014677057410083e-09,
+      "coarse_current_a": 3.288240274554231e-05,
+      "fine_current_a": 3.150030090379082e-05
+    },
+    {
+      "control": "final",
+      "levels": [
+        1,
+        2
+      ],
+      "raw_sha256": [
+        "f5e59abd68c1162f6c7a501bca83bdb5beb63ecd56091424077e590a1cbf43f9",
+        "1e4bd2d8eb87ea7301929bfc19e5c25ea9cb01eafcff64a2af6254e396f7e2f1"
+      ],
+      "maximum_absolute_current_difference_a": 1.4990884363832373e-06,
+      "physical_time_s": 2.014677057410083e-09,
+      "coarse_current_a": 3.150030090379082e-05,
+      "fine_current_a": 3.299938934017406e-05
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+# Runs focused or integration checks and retains complete compiler/test logs in target.
+
+import argparse
+import os
+from pathlib import Path
+import re
+import shlex
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+
+# Find Cargo without requiring this shell to have loaded rustup's PATH setup.
+def find_cargo():
+    cargo = shutil.which("cargo")
+    fallback = Path.home() / ".cargo" / "bin" / "cargo"
+    if cargo:
+        return cargo
+    if fallback.is_file() and os.access(fallback, os.X_OK):
+        return str(fallback)
+    raise SystemExit("Cargo not found in PATH or ~/.cargo/bin; install Rust first.")
+
+
+# Keep all command output on disk and show summaries, warnings, or failure details.
+def run_check(command, root, log_directory, index, require_tests=False):
+    log_path = log_directory / f"{index:02d}-{Path(command[0]).name}.log"
+    started = time.monotonic()
+    print(f"Running {shlex.join(command)}", flush=True)
+    environment = os.environ.copy()
+    environment["PATH"] = str(Path(command[0]).parent) + os.pathsep + environment.get("PATH", "")
+    with log_path.open("w") as log:
+        try:
+            result = subprocess.run(command, cwd=root, stdout=log, stderr=subprocess.STDOUT, env=environment)
+        except OSError as error:
+            log.write(f"Could not run command: {error}\n")
+            result = subprocess.CompletedProcess(command, 127)
+    lines = log_path.read_text(errors="replace").splitlines()
+    if result.returncode == 0 and require_tests:
+        summaries = [line for line in lines if line.startswith("test result:")]
+        if not summaries or all(re.search(r"^test result: .*?\b0 passed; 0 failed;", line) for line in summaries):
+            print("No tests matched the filter; choose a test name or module.", file=sys.stderr)
+            print(f"Full log: {log_path}", flush=True)
+            return 2
+    if result.returncode:
+        print("\n".join(lines[-100:]), file=sys.stderr)
+    else:
+        for line in lines:
+            if line.startswith(("test result:", "Ran ")) or line == "OK":
+                print(line)
+        warnings = list(dict.fromkeys(line for line in lines if line.startswith("warning:")))
+        if warnings:
+            print(f"{len(warnings)} distinct compiler warning headlines (complete details in log).")
+            for line in warnings[:3]:
+                print(line[:180])
+    status = "PASS" if result.returncode == 0 else "FAIL"
+    print(f"{status} ({time.monotonic() - started:.1f}s) — full log: {log_path}", flush=True)
+    return result.returncode
+
+
+# Private inputs some cell-current library tests read; they are not in git (see
+# docs/development/checks.md). Without them those tests return early instead of failing.
+PRIVATE_INPUTS = (
+    ".superpowers/sdd/2026-08-28-cell-current-validation",
+    "docs/superpowers/specs/2026-08-30-cell-current-readiness-r3.md",
+    "fixtures/cell-current/native-readiness-r3-approval.json",
+)
+
+
+# Select the requested scope; full mode includes every standard Cargo test target.
+def main():
+    parser = argparse.ArgumentParser(description=__doc__ or "Run Droop checks with retained logs.")
+    parser.add_argument("mode", choices=("focused", "integration", "full"))
+    parser.add_argument("filter", nargs="?", help="required library test filter in focused mode")
+    args = parser.parse_args()
+    if args.mode == "focused" and not args.filter:
+        parser.error("focused mode requires a test-name filter")
+    if args.mode != "focused" and args.filter:
+        parser.error("a test-name filter is only supported in focused mode")
+    root = Path(__file__).resolve().parent.parent
+    cargo = find_cargo()
+    if args.mode == "focused":
+        commands = [[cargo, "test", "--lib", args.filter]]
+    elif args.mode == "integration":
+        commands = [[cargo, "test", "--test", "*"]]
+    else:
+        commands = [
+            [cargo, "fmt", "--all", "--check"],
+            [cargo, "test", "--all-targets"],
+            [sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_*.py"],
+            ["git", "diff", "--check"],
+        ]
+    missing = [path for path in PRIVATE_INPUTS if not (root / path).exists()]
+    note = None
+    if missing and args.mode != "integration":
+        strict = os.environ.get("DROOP_REQUIRE_PRIVATE_INPUTS", "") not in ("", "0")
+        note = (f"Note: private cell-current inputs are missing ({', '.join(missing)}). "
+                + ("DROOP_REQUIRE_PRIVATE_INPUTS is set, so any library test this run selects that "
+                   "reads them fails." if strict else
+                   "Any library test this run selects that reads them returns early and counts as "
+                   "passed; set DROOP_REQUIRE_PRIVATE_INPUTS=1 to make them fail instead."))
+        print(note, flush=True)
+    log_root = root / "target" / "check-logs"
+    log_root.mkdir(parents=True, exist_ok=True)
+    log_directory = Path(tempfile.mkdtemp(prefix=f"{args.mode}-", dir=log_root))
+    for index, command in enumerate(commands, start=1):
+        status = run_check(command, root, log_directory, index, require_tests=args.mode == "focused")
+        if status:
+            return status if status > 0 else 1
+    if note:
+        print(note, flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

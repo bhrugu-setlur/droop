@@ -1,0 +1,50 @@
+{
+  "format": "powerscope-uneven-grid-pilot-contract-v2",
+  "status": "proposed_calibration_only_design_pilot_not_native_approval",
+  "decision": "user-approved direction, October 23, 2026: uneven grid at fast slew and light load, longer heavy-load window, calibration-only pilot first",
+  "rerun_decision": "user choice, October 23, 2026: new label, 10 minutes per simulation; a simulation that still fails is recorded and the others continue, with no retries",
+  "design": "docs/development/uneven-grid-design.md",
+  "label": "uneven-grid-pilot-20261023-r2-2",
+  "supersedes": {
+    "label": "uneven-grid-pilot-20261023-r2-1",
+    "contract_sha256": "245ec6333da273c5b213a1c7f7fc2fc53a72d6f5babe3997c39b589d0d93d6d9",
+    "outcome": "PILOT_BLOCKED: event 1 pilot switching, slew index 5, load index 0, level 0 exceeded its 120 s child limit"
+  },
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "pilot_policy_sha256": "ebbe9740c3b0f7ea4f85cf5b93687998750e51cbcca11aef445641220b87ace0",
+  "deck_matrix_sha256": "1c5798384bc7752cbf1147c56bbe35d27ccc8272449aaadf9820ffaefc3c521c",
+  "events": [
+    1,
+    3,
+    5,
+    12,
+    42
+  ],
+  "conditions": 145,
+  "requests": 1305,
+  "distinct_decks": 795,
+  "within_attempt_reuses": 510,
+  "limits": {
+    "per_child_wall_timeout_s": 600,
+    "total_attempt_wall_timeout_s": 43200,
+    "raw_byte_cap": 50331648,
+    "attempt_byte_cap": 68719476736,
+    "maximum_child_invocations": 1305
+  },
+  "failure_policy": {
+    "recorded_and_continued": [
+      "a child that exceeded its 600 s limit, was not interrupted, and whose process group was verified gone",
+      "a classified numerical trace failure with retained raw identity"
+    ],
+    "repeated_failed_deck": "recorded as not_rerun_failed_deck with the failed request's ordinal; never launched again",
+    "every_other_failure": "stops the attempt"
+  },
+  "outcomes": {
+    "PILOT_COMPLETE": "all 145 conditions validated; 1,305 returned, 510 reused, 795 launched",
+    "PILOT_FINISHED_WITH_FAILURES": "every request returned or was recorded; each of the 795 distinct decks launched exactly once; at least one condition failed",
+    "PILOT_BLOCKED": "anything else"
+  },
+  "retry_resume_subsets_and_overrides": "forbidden",
+  "claims": "calibration-only design data for grid spacing and window length; no model, calibration, qualification, held-out reference or acceptance result"
+}

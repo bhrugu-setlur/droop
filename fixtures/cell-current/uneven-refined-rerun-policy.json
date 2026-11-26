@@ -1,0 +1,22 @@
+{
+  "format": "powerscope-uneven-refined-rerun-policy-v1",
+  "input_manifest_sha256": "8182cf6035436b57b32c8e47e3f64987047f605e268d12089dbd112c828ccb74",
+  "base_policy_sha256": "5e5a16e0ee915699f5e554d62feaea1afba2a4ef7a53c2e2791b90411240133f",
+  "source_policy_sha256": "1d848bb1b726be4da28798375fe1d049959f98d35acd0a6ffc10745ad238a67c",
+  "source_attempt_label": "uneven-refined-calibration-20261103-r2-1-n",
+  "source_summary_sha256": "2bcf8bd4a56cc9be4bba689dcc13ae14220aae8db6a5f2424afd1a217215d820",
+  "selection": "exactly the source run's invalid conditions; rungs run in order; each runs only the listed conditions that no earlier rung validated; a condition takes the first rung that validates it; every check and limit is unchanged (docs/development/uneven-grid-refined-plan.md, after the run, step 1)",
+  "recipe_scope": "switching calls of the listed conditions at all three levels; static controls keep the calibration recipe; events are compared with revision 15, as in the source run",
+  "rungs": [
+    {"id": "a", "truncation_tolerance_scale": 0.5, "voltage_tolerance_scale": 1.0, "matrix_solver": "calibration", "comparison": "corner_step_ends"},
+    {"id": "b", "truncation_tolerance_scale": 0.5, "voltage_tolerance_scale": 1.0, "matrix_solver": "switched", "comparison": "corner_step_ends"},
+    {"id": "c", "truncation_tolerance_scale": 0.25, "voltage_tolerance_scale": 0.5, "matrix_solver": "calibration", "comparison": "corner_step_ends"}
+  ],
+  "conditions": [
+    [1, 3, 3], [1, 5, 0], [1, 9, 19], [2, 5, 17], [2, 6, 11], [2, 7, 10], [2, 9, 11], [2, 9, 19], [3, 0, 1], [5, 7, 21],
+    [7, 1, 8], [7, 3, 5], [7, 3, 6], [7, 5, 2], [12, 4, 9], [13, 0, 23], [13, 1, 0], [13, 2, 1], [19, 7, 7], [21, 3, 2],
+    [21, 5, 24], [32, 9, 5], [33, 4, 15], [33, 4, 23], [34, 1, 23], [34, 7, 14], [34, 7, 16], [34, 9, 7], [34, 9, 10], [34, 9, 11],
+    [34, 9, 20], [34, 9, 22], [34, 14, 25], [35, 0, 11], [35, 11, 9], [35, 11, 13], [35, 12, 11], [36, 7, 7], [36, 7, 19], [41, 7, 8],
+    [41, 7, 12], [56, 0, 3], [58, 4, 9], [58, 4, 19], [58, 5, 22], [70, 1, 14], [70, 4, 13], [70, 8, 3], [70, 8, 9], [75, 10, 17]
+  ]
+}

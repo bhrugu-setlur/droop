@@ -1,0 +1,233 @@
+{
+ "format": "droop-cpu-droop-comparison-v1",
+ "estimates": [
+  4,
+  5
+ ],
+ "vdd": {
+  "worst_mv": [
+   6.868037416065453,
+   6.868037416054573
+  ],
+  "worst_node": [
+   "ITermNode_li1_96140_424320",
+   "ITermNode_li1_96140_424320"
+  ],
+  "falling_edges_max_mv": [
+   4.238767061311766,
+   4.238767061311766
+  ],
+  "total_charge_pc": [
+   31670.606772302122,
+   31648.567958424483
+  ],
+  "rough_share": [
+   0.04800854500585924,
+   0.046278481793715125
+  ],
+  "map_nodes_moved_over_0.1_mv": 847,
+  "map_largest_rise_mv": 3.1021717861179354e-05,
+  "map_largest_drop_mv": -2.364375665964369,
+  "clkinv_8_cells_map_mv": {
+   "clkload39": [
+    4.6447133965992204,
+    4.256324759291719
+   ],
+   "clkload31": [
+    3.744296538279457,
+    1.379920872315088
+   ],
+   "clkload32": [
+    3.5413899303819996,
+    1.263114895344808
+   ],
+   "clkload28": [
+    3.3454483519104183,
+    1.2781798867476102
+   ],
+   "clkload51": [
+    3.231735666164637,
+    1.185726365904527
+   ],
+   "clkload33": [
+    3.2073620498080935,
+    1.1919194255227694
+   ],
+   "clkload27": [
+    2.9773213768058415,
+    0.9458874340764201
+   ],
+   "clkload42": [
+    2.8164750880024236,
+    0.9958014879398736
+   ],
+   "clkload11": [
+    2.81127565852457,
+    0.9424907817578987
+   ],
+   "clkload30": [
+    2.450399350667265,
+    0.8495347777048856
+   ],
+   "clkload22": [
+    2.40262167374361,
+    0.7954767683988617
+   ],
+   "clkload4": [
+    2.326033261231597,
+    0.7832864525740835
+   ],
+   "clkload3": [
+    2.310921860652293,
+    0.7720104183652765
+   ],
+   "clkload35": [
+    2.192063898756036,
+    0.791596398185046
+   ]
+  }
+ },
+ "vss": {
+  "worst_mv": 14.55683866242688,
+  "worst_edge": "edge-0253-rise",
+  "worst_node": "ITermNode_li1_465060_726240",
+  "worst_cell": "place2595 (buf_12)",
+  "rising_edges": {
+   "edges": 222,
+   "median_mv": 3.056014381597661,
+   "max_mv": 14.55683866242688
+  },
+  "falling_edges": {
+   "edges": 222,
+   "median_mv": 8.448623114976266,
+   "max_mv": 8.448624429189826
+  },
+  "total_charge_pc": 31641.6150485962,
+  "rough_share": 0.04900746565655344
+ },
+ "squeeze_over_map_edges": {
+  "worst": {
+   "instance": "place2595",
+   "cell": "buf_12",
+   "squeeze_mv": 15.468638162263867,
+   "edge": "edge-0253-rise",
+   "time_ps": 1915,
+   "dip_mv_then": 0.9131535247395295,
+   "bounce_mv_then": 14.555484637524337,
+   "bound_mv": 17.954210822819476
+  },
+  "worst_is_the_chips": true,
+  "largest_untraced_bound_mv": 8.985057219161304
+ },
+ "squeeze_bound_over_all_444_edges": {
+  "note": "each cell: largest VDD dip plus largest VSS bounce over every edge (from the six batches)",
+  "top": [
+   {
+    "instance": "place2595",
+    "cell": "buf_12",
+    "bound_mv": 17.95421084020468,
+    "traced_squeeze_mv": 15.468638162263867
+   },
+   {
+    "instance": "place2577",
+    "cell": "buf_12",
+    "bound_mv": 15.308907190843858,
+    "traced_squeeze_mv": 10.857944048841679
+   },
+   {
+    "instance": "place2702",
+    "cell": "buf_12",
+    "bound_mv": 14.923377335731201,
+    "traced_squeeze_mv": null
+   },
+   {
+    "instance": "place2585",
+    "cell": "buf_4",
+    "bound_mv": 14.54171019869782,
+    "traced_squeeze_mv": 14.509336826059917
+   },
+   {
+    "instance": "place2589",
+    "cell": "buf_4",
+    "bound_mv": 14.540736465636762,
+    "traced_squeeze_mv": 13.890643906535866
+   },
+   {
+    "instance": "place2568",
+    "cell": "buf_12",
+    "bound_mv": 14.260255719183624,
+    "traced_squeeze_mv": 11.847988748521146
+   },
+   {
+    "instance": "place2542",
+    "cell": "buf_12",
+    "bound_mv": 13.862874629346864,
+    "traced_squeeze_mv": 9.016377651684426
+   },
+   {
+    "instance": "clkbuf_6_31_0_clk",
+    "cell": "clkbuf_16",
+    "bound_mv": 12.823588367604954,
+    "traced_squeeze_mv": 7.5254704983619245
+   },
+   {
+    "instance": "clkbuf_3_7_0_clk",
+    "cell": "clkbuf_16",
+    "bound_mv": 12.81667393240396,
+    "traced_squeeze_mv": 7.71641878039966
+   },
+   {
+    "instance": "clkbuf_6_28_0_clk",
+    "cell": "clkbuf_16",
+    "bound_mv": 12.698058458215437,
+    "traced_squeeze_mv": 7.865243323423863
+   }
+  ],
+  "cells_over_traced_worst": [
+   "place2595"
+  ],
+  "largest_untraced": {
+   "instance": "place2702",
+   "bound_mv": 14.923377335731201
+  }
+ },
+ "rough_ground_pulses": {
+  "note": "map edges on the VSS grid with every rough ground triangle x0 and x2; squeeze adds the unchanged VDD traces",
+  "x0": {
+   "worst_bounce_mv": 11.75679915748456,
+   "worst_bounce_edge": "edge-0237-rise",
+   "worst_bounce_node": "ITermNode_li1_1032700_399840",
+   "worst_squeeze": {
+    "instance": "place2595",
+    "cell": "buf_12",
+    "squeeze_mv": 12.282979162451698,
+    "edge": "edge-0253-rise"
+   },
+   "squeeze_mv_at": {
+    "place2595": 12.282979162451698,
+    "place2585": 10.602023868099794,
+    "place2589": 9.997859925378012,
+    "clkbuf_6_26_0_clk": 8.82408138244239,
+    "clkbuf_6_8_0_clk": 7.036094548807187
+   }
+  },
+  "x2": {
+   "worst_bounce_mv": 17.88051360079267,
+   "worst_bounce_edge": "edge-0253-rise",
+   "worst_bounce_node": "ITermNode_li1_465060_726240",
+   "worst_squeeze": {
+    "instance": "place2595",
+    "cell": "buf_12",
+    "squeeze_mv": 18.824218061906112,
+    "edge": "edge-0253-rise"
+   },
+   "squeeze_mv_at": {
+    "place2595": 18.824218061906112,
+    "place2585": 18.637279452004968,
+    "place2589": 17.975814093586635,
+    "clkbuf_6_26_0_clk": 8.82408138244239,
+    "clkbuf_6_8_0_clk": 7.036094548807187
+   }
+  }
+ }
+}

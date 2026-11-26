@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop cell_char: sky130_fd_sc_hd__buf_12 a fall slew 1.473786e-10 s load 4.728867e-13 f level 0
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+in_a                                       1.8
+out_x                                      1.8
+v_in_a#branch                                0
+v_vnb#branch                       2.17209e-11
+v_vgnd#branch                      3.34613e-11
+v_vpb#branch                      -1.03811e-11
+v_vpwr#branch                     -3.34622e-11
+
+ Reference value :  0.00000e+00 Reference value :  1.11857e-09 Reference value :  2.20132e-09 Reference value :  3.34507e-09 Reference value :  4.47357e-09 Reference value :  5.40357e-09 Reference value :  6.43257e-09 Reference value :  7.56357e-09 Reference value :  8.72407e-09 Reference value :  9.71132e-09 Reference value :  1.08303e-08 Reference value :  1.18078e-08 Reference value :  1.28323e-08 Reference value :  1.39641e-08 Reference value :  1.50193e-08 Reference value :  1.61793e-08 Reference value :  1.73163e-08 Reference value :  1.84263e-08 Reference value :  1.92292e-08 Reference value :  2.03857e-08 Reference value :  2.14917e-08 Reference value :  2.25944e-08 Reference value :  2.37972e-08 Reference value :  2.49534e-08 Reference value :  2.61412e-08 Reference value :  2.73494e-08 Reference value :  2.85704e-08 Reference value :  2.97037e-08
+No. of Data Rows : 120895
+binary raw file "trace.raw"
+Note: Simulation executed from .control section 

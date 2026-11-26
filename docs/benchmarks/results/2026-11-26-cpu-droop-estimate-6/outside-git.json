@@ -1,0 +1,121 @@
+{
+ "note": "Files kept in target/cpu-droop-step8-20261125 of the cell-current-inputs checkout.",
+ "files": {
+  "events-8/events.json": {
+   "bytes": 244857860,
+   "sha256": "d289da0929d4ccd9462b8a4c614bac5b0e6deaf4e4afddc7595185465fe7f70a"
+  },
+  "events-8/events-vss.json": {
+   "bytes": 244998884,
+   "sha256": "44e820677a9fe2ddbd4b4c6db8b205dfb18d82bd82ff767b3e4e0c44415df4a9"
+  },
+  "tables-vdd/tables.bin": {
+   "bytes": 561792000,
+   "sha256": "ebf203e716c3661dcba3e473b953506a2ac1abaaf9639939c98c86ff394b93d6"
+  },
+  "tables-vss/tables.bin": {
+   "bytes": 927744000,
+   "sha256": "e9c6d1f53fc2079b36003a210b26f2169b6fac3305eceeb318c6a084e675dcbc"
+  },
+  "estimate-6/charges.json": {
+   "bytes": 52357452,
+   "sha256": "2215420e6b82ac42b0b7ac765b51187bf2b250e142914d84e640b9a82c35a93d"
+  },
+  "estimate-6/charges-vss.json": {
+   "bytes": 52710894,
+   "sha256": "6e55d91e5caeadc1b8661e95cc9a0dc9600fec2b232f01550855a37bec4b40ca"
+  },
+  "estimate-6/vdd-final/solve.json": {
+   "bytes": 100028522,
+   "sha256": "8d3370ef01cac2a328b2580dc96a66088a69f2604a62f75562fe944009604076"
+  },
+  "estimate-6/vss-final/solve.json": {
+   "bytes": 120520032,
+   "sha256": "e45f79c8eb676abd03886acacf5a5a2564dce585894105829956ac0b668b1921"
+  },
+  "estimate-6/vdd-trace/solve.json": {
+   "bytes": 488816339,
+   "sha256": "d0dba39bf7d454f63f1a4448de68eadc95106ced7ed28890c8718b8af4c7b1ba"
+  },
+  "estimate-6/vss-trace/solve.json": {
+   "bytes": 599149210,
+   "sha256": "a56d733471c9183856d6e2e504e21441e39136037500b19baab57279e1ecffcb"
+  },
+  "estimate-6/vdd-batch-0/solve.json": {
+   "bytes": 26876662,
+   "sha256": "10c26ce5dab512c3560ad7c1c33287bd08c0a3664a58408755291422a7fc0ce9"
+  },
+  "estimate-6/vdd-batch-1/solve.json": {
+   "bytes": 26880661,
+   "sha256": "863c188e16da6d594fc0f0cd44a89db9f691036f10d77895292b8c5885b66c8e"
+  },
+  "estimate-6/vdd-batch-2/solve.json": {
+   "bytes": 26885248,
+   "sha256": "30505b366db6854f096b8376536b1d5462cd451c65f7431134f7b9416b48e043"
+  },
+  "estimate-6/vdd-batch-3/solve.json": {
+   "bytes": 26876679,
+   "sha256": "025f6725a566b205750825701c37c31a41e1e476eba5550e7d30485b3caf055b"
+  },
+  "estimate-6/vdd-batch-4/solve.json": {
+   "bytes": 26884229,
+   "sha256": "1337b5c051770a89456a1f19aedfa0e10577a884e1e75e80df659df05d23196d"
+  },
+  "estimate-6/vdd-batch-5/solve.json": {
+   "bytes": 26885493,
+   "sha256": "e7ca86e1c56ea85f1ba39e7e7bc1d5ca0b0a1f12d8871862e2cbf0a7ea816e11"
+  },
+  "estimate-6/vdd-map-x1/solve.json": {
+   "bytes": 14616724,
+   "sha256": "0e67cec71937109e5601fdce1b84239edb91a187d03c16439852c1431738bb88"
+  },
+  "estimate-6/vdd-map-x0.5/solve.json": {
+   "bytes": 14616427,
+   "sha256": "7f4afbe25709b5cb8110232fb408ff1c1be9ee4af6642ee473599ce426867018"
+  },
+  "estimate-6/vdd-map-x2/solve.json": {
+   "bytes": 14618064,
+   "sha256": "20703c1d29dda3ff69a4c8c8c4fe362ed51a2cf2f7a02931f07ff62d4309466c"
+  },
+  "estimate-6/vss-batch-0/solve.json": {
+   "bytes": 30290559,
+   "sha256": "970d9862bb06df65b8540ee2a06c10ff4ef4eb40401c6c1fe7cfa2168a328c61"
+  },
+  "estimate-6/vss-batch-1/solve.json": {
+   "bytes": 30282614,
+   "sha256": "425e6487fe80b9221f96fac5b7c5acd159008a4e4b1177df701a6c13fd9dfc9e"
+  },
+  "estimate-6/vss-batch-2/solve.json": {
+   "bytes": 30284028,
+   "sha256": "da43849d1f405f6ffbf1114a605e0e851a1ccc50524014d2b4bd33678b875d97"
+  },
+  "estimate-6/vss-batch-3/solve.json": {
+   "bytes": 30252631,
+   "sha256": "485b725a3217acd2a2907558c31da7d25516b1224084bec2596d66bf97cd6d95"
+  },
+  "estimate-6/vss-batch-4/solve.json": {
+   "bytes": 30291846,
+   "sha256": "6669270ca488beb92bf7bf4504a13508a9bac4d0e857ac153a49d59a189cc270"
+  },
+  "estimate-6/vss-batch-5/solve.json": {
+   "bytes": 30300855,
+   "sha256": "e7fdc1aece6e41004dcec24dc37d8b3fa06a39288e38daf499acc23c0901d0af"
+  },
+  "estimate-6/vss-map-x1/solve.json": {
+   "bytes": 15107262,
+   "sha256": "0c2fbb0f66dcd5176f4bf8489b538a284fa2d30a8790ad0ef75b421cb644e483"
+  },
+  "estimate-6/vss-map-x0.5/solve.json": {
+   "bytes": 15107975,
+   "sha256": "981b16d0075e92ce34e874e4ae5cdf4df19e8f34b13d9e9b937a05a43e8a0d0c"
+  },
+  "estimate-6/vss-map-x2/solve.json": {
+   "bytes": 15107458,
+   "sha256": "9f0971d557e4fa18517f7e53edd1e0e2c91a2b3aa2a37378a942c5597544d4b3"
+  },
+  "solver binary (target/cpu-droop-step6-20261112/cpu_droop-step6)": {
+   "bytes": 6808224,
+   "sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+  }
+ }
+}

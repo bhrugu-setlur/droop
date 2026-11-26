@@ -1,0 +1,1 @@
+{'edge-0253-rise/L0': 0, 'edge-0253-rise/L1': 0, 'edge-0245-rise/L0': 0, 'edge-0245-rise/L1': 0, 'edge-0230-fall/L0': 0, 'edge-0230-fall/L1': 0}

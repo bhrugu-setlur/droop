@@ -1,0 +1,255 @@
+{
+ "note": "Step 7 ground classes left to rough pulses (VDD unchanged).",
+ "classes": [
+  {
+   "key": "[\"sky130_fd_sc_hd__inv_1\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__inv_1\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"fall\", [[\"A\", true], [\"B\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"fall\", [[\"A\", true], [\"B\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"rise\", [[\"A\", false], [\"B\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"rise\", [[\"A\", false], [\"B\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"fall\", [[\"A\", false], [\"B\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"fall\", [[\"A\", true], [\"B\", true]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"rise\", [[\"A\", false], [\"B\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"rise\", [[\"A\", true], [\"B\", false]], null]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]",
+   "variant": "accepted range",
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], true]",
+   "variant": null,
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  },
+  {
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "variant": null,
+   "reason": "fails the ground grid-density check with five points per axis and carries little charge (the 50 left-out classes together: 72.4 pC, 0.23% of estimate 4); rough pulse on ground"
+  }
+ ]
+}

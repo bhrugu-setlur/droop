@@ -1,0 +1,12 @@
+#!/bin/sh
+# OpenROAD via the ORFS container. macOS/ARM has no native build, so this runs
+# the linux/amd64 image under emulation. $HOME/dev is mounted at the same path
+# inside the container so DEF/LEF paths work unchanged; the working directory is
+# preserved. Requires Docker to be running.
+set -e
+exec docker run --rm -i --platform linux/amd64 \
+  -v "$HOME/dev:$HOME/dev" \
+  -e HOME="$HOME" \
+  -w "$PWD" \
+  openroad/orfs:latest \
+  /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad "$@"

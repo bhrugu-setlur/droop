@@ -1,0 +1,337 @@
+{
+ "format": "droop-cell-char-held-out-contract-v2",
+ "design": "docs/development/cpu-droop-step8-design.md",
+ "tool_commit": "f9acec45118959d9dd1a81f5e5b9278f4a0e2d5b",
+ "seed": 20261125,
+ "extra_classes": [
+  0,
+  1
+ ],
+ "plan_sha256": "3e1c236a355bc8aa19510ec88a7bc36e52b9ba155b2af8f2cc4c546b0a08c296",
+ "builds": {
+  "vdd": {
+   "build_report_sha256": "5f43312a02b96eaa11e8528403a7eb27dfe3dca80b9be18dfaca7e6f0dcab6ea",
+   "tables_json_sha256": "3c60dbdc210a41ffb31d6dc62dc4263fedfa5aa53f636a266cc366a305382fe0",
+   "tables_bin_sha256": "fade868ec955d519d37041941568f91d2e00216d0329d71262a6e8b81a1f2c5b",
+   "cells": "all",
+   "left_out": [
+    {
+     "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+     "variant": null,
+     "reason": "its VDD side is already tabled (step 5 follow-up 1, the whole CPU range); step 8 adds its ground side only"
+    }
+   ]
+  },
+  "vss": {
+   "build_report_sha256": "b599c6cb17f17b38b38973b710faefa4ceff922e04384cf6871401f12d082ed6",
+   "tables_json_sha256": "0a99dbe8b007a56405bb7456a770998635304c818dea000abe92bb614c2b05ea",
+   "tables_bin_sha256": "201c13517fc02c30ea5d0a96e5695dc3166ad111384ce9a3be6572b73d5ceda1",
+   "cells": "all",
+   "left_out": []
+  }
+ },
+ "classes_not_checked": [],
+ "source_files_sha256": {
+  "liberty": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+  "hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice": "624808d817faf1b89a4299580acb8873fc0b6e9898cc3cfab8493bff836f1101",
+  "hd/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice": "177efc583f3a22372d2ba074cbf77d9042f99b379313c7df4f53c6131d676fdf",
+  "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice": "3ed30faa0667a26d546e91d24d5678439a1665a559ca208b993aaad2d0d6dbf2",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_6.spice": "ef7e92b919b4d952e41b8f995fc5e5e2d47c060dd4ff7e0b59033c935417230c",
+  "hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice": "1e11557f4f816c4e4e4e941cd5507c76ca15720106156b3d0095a48f9c3271d3",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+  "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+  "hd/cells/buf/sky130_fd_sc_hd__buf_12.spice": "4288d2f35a81e4b0137698998b276f8afd66d675b69b2979054345f4f35f1146",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_16.spice": "c016c54d03f4c3acdc2a482816434d59e4176fa42e99568f210c71f4dab442de",
+  "hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice": "50e6740d3fec5a66844946f12be71a5c4b2f2c737cc050774f4da855e488092b",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice": "80812164ffa70bdba0d1723455607dd4eb4db31df8d3230580dfc3aab2dde87c",
+  "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+  "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+  "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_8.spice": "2d248069ec9f2eea71341a5b1aac46905533f7d9dbf9dc588676b3ef9ace77fe"
+ },
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ },
+ "deck_rules": {
+  "origin_s": 1.9e-08,
+  "stop_s": 3e-08,
+  "levels_max_step_s": {
+   "0": 2.5e-13,
+   "1": 1.25e-13
+  },
+  "slew_fraction": 0.6,
+  "options": ".option method=gear reltol=7.5e-7 abstol=1e-12 chgtol=4e-22 vntol=1e-6 trtol=1\n.option itl4=1000000\n"
+ },
+ "curve_window_s": [
+  -2e-09,
+  1e-08
+ ],
+ "bin_s": 2.5e-13,
+ "limits": {
+  "energy_share": 0.1,
+  "integrated_share": 0.2,
+  "peak_share": 0.2,
+  "peak_floor_a": 1e-05,
+  "averaging_s": 1e-11,
+  "timing_share": 0.1,
+  "timing_floor_s": 2e-11,
+  "quiescent_share": 0.1,
+  "quiescent_floor_a": 1e-09,
+  "charge_floor_c": 1e-16,
+  "activity_floor_c": 2e-17,
+  "baseline_factor": 10.0
+ },
+ "rules": [
+  "Every deck runs once at levels 0 and 1; no retries, no resume, no replacement points.",
+  "A reference is invalid if ngspice fails, its output logic or the quiet windows of a checked rail are wrong, or levels 0 and 1 differ by more than 0.1 of any allowance on a checked rail.",
+  "A valid point passes when, on every rail it lists, every ratio of the saved prediction against the level-0 reference is at most 1.0; an active reference with unresolved timing is invalid.",
+  "Outcome: PASS if every point is valid and passes; FAIL if any valid point fails; otherwise INVALID. Every point is reported."
+ ],
+ "points": [
+  {
+   "point": 0,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.8497952426965603e-10,
+   "load_f": 4.69049814592691e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vss": {
+     "prediction": "predictions/h00-vss.bin",
+     "prediction_sha256": "d61611125b70a53b6420593cc249ea0eadbacf4f66dd5413ed715bcede3acb98"
+    }
+   }
+  },
+  {
+   "point": 1,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.3692761353904344e-10,
+   "load_f": 3.1190003308795446e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vss": {
+     "prediction": "predictions/h01-vss.bin",
+     "prediction_sha256": "333d036b2dc6c07b8a144597c00c9d0781bf30f7053f76c846182fdadce8c1e0"
+    }
+   }
+  },
+  {
+   "point": 2,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.211251201984116e-10,
+   "load_f": 3.7713876854699526e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vss": {
+     "prediction": "predictions/h02-vss.bin",
+     "prediction_sha256": "542c865fd75536431a8e5859e1b62cc9bafb9275084872ff5b34a87a2a1727a3"
+    }
+   }
+  },
+  {
+   "point": 3,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.7931096838392456e-10,
+   "load_f": 3.928394587346306e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vss": {
+     "prediction": "predictions/h03-vss.bin",
+     "prediction_sha256": "3594e6bddc8ca7339e004ab53234cc3c5a98dfe944e95b9c4e2611dd49c7a60f"
+    }
+   }
+  },
+  {
+   "point": 4,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 2.0143050357092888e-10,
+   "load_f": 1.7330064567085272e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vdd": {
+     "prediction": "predictions/h04-vdd.bin",
+     "prediction_sha256": "ec53e92217c3df18f61f2b707e5fd01a168b93f1e13e56b84f3bda734143f62e"
+    },
+    "vss": {
+     "prediction": "predictions/h04-vss.bin",
+     "prediction_sha256": "4e4d285a47b68b119658878da0a9984f9b328d15c9857d5305c8e6c4538ab836"
+    }
+   }
+  },
+  {
+   "point": 5,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 2.211516803189603e-10,
+   "load_f": 2.3430205398948537e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vdd": {
+     "prediction": "predictions/h05-vdd.bin",
+     "prediction_sha256": "b8d7ae7bca5847d4deacb5a224740955ccbc1d56bdf20a1c90cbc18a9401faad"
+    },
+    "vss": {
+     "prediction": "predictions/h05-vss.bin",
+     "prediction_sha256": "a0e0780dc9421e8ee87c65c81558a33dd685a4fae19038c70a0eb28c190c498b"
+    }
+   }
+  },
+  {
+   "point": 6,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.3793962133469764e-10,
+   "load_f": 2.1257159170807364e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vdd": {
+     "prediction": "predictions/h06-vdd.bin",
+     "prediction_sha256": "c5171173e6d15c00ed31d921ecee05b9c30a32faaf4fd862f9e5db60446b939f"
+    },
+    "vss": {
+     "prediction": "predictions/h06-vss.bin",
+     "prediction_sha256": "396a4c6885e0ae11d49424e9ec496220d11bebc45a396eb9becb4e08767ff1c4"
+    }
+   }
+  },
+  {
+   "point": 7,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.651463275656293e-10,
+   "load_f": 2.011554155188748e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "rails": {
+    "vdd": {
+     "prediction": "predictions/h07-vdd.bin",
+     "prediction_sha256": "3d37ad9c5279c91020cd9c315057e33f5c9446b66d6e24698c7510a84b0c1237"
+    },
+    "vss": {
+     "prediction": "predictions/h07-vss.bin",
+     "prediction_sha256": "a4a01564c9c9d72dea7f7723591d5daedcb469b714fa58a4591c7dafa1ea549e"
+    }
+   }
+  }
+ ],
+ "jobs": [
+  {
+   "name": "h00-L0",
+   "deck_sha256": "4901628137a236eee5687988835da1455b434f2f141f0f8964e56ceebd9858f7"
+  },
+  {
+   "name": "h00-L1",
+   "deck_sha256": "e7bebe09afb83a7c5f20407753feaf1ef035c3dd8d250384f4673fcc841b32c1"
+  },
+  {
+   "name": "h01-L0",
+   "deck_sha256": "30c764693ee25ecf5f5d392ca001fd8ddc49ddfcf1faa4f061845715199bad1c"
+  },
+  {
+   "name": "h01-L1",
+   "deck_sha256": "595d7326fbddfe88318b9e675327d6a0624ea10e3be71ddce2d7142b8c1019a3"
+  },
+  {
+   "name": "h02-L0",
+   "deck_sha256": "e65d6a0d355341814ca59578ef690e057d0d7efc971f4c934031fd3f32ae30e2"
+  },
+  {
+   "name": "h02-L1",
+   "deck_sha256": "d08a990f0a31b1709bf1546b8477b4ca5523a59b6a4ce2db9ca0c63cb83a36ce"
+  },
+  {
+   "name": "h03-L0",
+   "deck_sha256": "2e6d519b1a8d408e5ffe7d1ca8723dc3d0637d92788b5837a9204a9725e2cffe"
+  },
+  {
+   "name": "h03-L1",
+   "deck_sha256": "3319a560ea928acc0a38fab009dfe9223f4b86cd34aa19735a1d7a66c9486923"
+  },
+  {
+   "name": "h04-L0",
+   "deck_sha256": "b5699d229813f3f26e6c3d140d348a32276e3adcbcc778eb4af6f55dda0f5d39"
+  },
+  {
+   "name": "h04-L1",
+   "deck_sha256": "1d43b44fe1ab7eddab39bcbe36283c5a95655b3ad3c1b1dff150654f5ee23008"
+  },
+  {
+   "name": "h05-L0",
+   "deck_sha256": "5b47fbda8ea9bc03a53dbd404e6c0065f9ecf83a4778166bcc3ae8ea6081e8f5"
+  },
+  {
+   "name": "h05-L1",
+   "deck_sha256": "a81d5a5ec885f97ba1ad09b0824afbe99805249db9227d1fcdce3f8f7b41953b"
+  },
+  {
+   "name": "h06-L0",
+   "deck_sha256": "96065d60633e0b69db34118107076f6b24da3612e1a2ff18c45df4227a03d620"
+  },
+  {
+   "name": "h06-L1",
+   "deck_sha256": "607ac2532d945738a412c9c0a57d1a045893c2e7acac09881544b520f8eabb30"
+  },
+  {
+   "name": "h07-L0",
+   "deck_sha256": "63cfd59f4b3def6963eba72b7f360cdc2c527fcc55d14086470bcdb2b5bd7908"
+  },
+  {
+   "name": "h07-L1",
+   "deck_sha256": "c63d4ed6940fbc367249ebf36137af93fdd82888644c1eb57fb60b0cbe6edd93"
+  }
+ ]
+}

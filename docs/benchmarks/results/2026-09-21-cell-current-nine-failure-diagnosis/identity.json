@@ -1,0 +1,13 @@
+{
+  "implementation_head": "bcc976938562072ce10532e7c330cfbc5ea64a96",
+  "profile_sha256": "34203ef00e88c8d4ea9848e86ede04a187f58622a20577894895271f3f8fed5c",
+  "mode": "offline saved-trace diagnostic; no native invocation or acceptance claim",
+  "existing_test_instrumentation_preserved": true,
+  "files": {
+    "temporary-instrumentation.patch": "0f60f1fd453a2ee01bc6cf71d91e50bc8733805cc11e3e43d9c0817d5f26b2d6",
+    "production-local.jsonl": "31a97aee301c78eaa0fa60a37504c5d79f9d14d09a9da451853a003e65a89956",
+    "shift-analysis.json": "c6ceb7f501c8fd9effef2503d42e347f349e2a7b23feac88745b554c952075af",
+    "production-peaks.jsonl": "cf334eff66990482ab9dff0bf10cab99412c4cc81caa7fdcc6a62071794eae8e",
+    "analyze.py": "3960de8abf8026336c7b73ddaaef4b9b75b186bc5cd0e1697abda0ae77f641e0"
+  }
+}

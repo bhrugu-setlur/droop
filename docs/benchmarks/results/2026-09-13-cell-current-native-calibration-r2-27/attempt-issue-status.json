@@ -1,0 +1,9 @@
+{
+  "status": "replied_non_contradictory",
+  "issue_identity": "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5",
+  "comment_identities": [
+    "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5#issuecomment-5465847439",
+    "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5#issuecomment-5465895330"
+  ],
+  "judgment_basis": "Fresh official issue and replies checked read-only on September 13, 2026 UTC before this attempt; decision-relevant contents are unchanged from the preceding inspection. Replies provide provenance leads through rebuilt Liberty and open-pdks without contradicting the recorded user assumption or confirming the exact pinned historical blob. No exact-blob license confirmation is claimed."
+}

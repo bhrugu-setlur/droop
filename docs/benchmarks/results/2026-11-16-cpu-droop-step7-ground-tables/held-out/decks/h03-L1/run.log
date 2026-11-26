@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop cell_char: sky130_fd_sc_hd__bufinv_16 a rise slew 4.473154e-11 s load 0.000000e+00 f level 1
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+in_a                                         0
+out_y                                      1.8
+v_in_a#branch                                0
+v_vnb#branch                       3.43914e-11
+v_vgnd#branch                       5.2102e-11
+v_vpb#branch                      -1.55731e-11
+v_vpwr#branch                     -5.21047e-11
+
+ Reference value :  0.00000e+00 Reference value :  3.22035e-10 Reference value :  6.44410e-10 Reference value :  9.91910e-10 Reference value :  1.28066e-09 Reference value :  1.57303e-09 Reference value :  1.92603e-09 Reference value :  2.22466e-09 Reference value :  2.54179e-09 Reference value :  2.81591e-09 Reference value :  3.13979e-09 Reference value :  3.47566e-09 Reference value :  3.79441e-09 Reference value :  4.15291e-09 Reference value :  4.45966e-09 Reference value :  4.78129e-09 Reference value :  5.12204e-09 Reference value :  5.37554e-09 Reference value :  5.69429e-09 Reference value :  6.00241e-09 Reference value :  6.33541e-09 Reference value :  6.67741e-09 Reference value :  6.98041e-09 Reference value :  7.29154e-09 Reference value :  7.59304e-09 Reference value :  7.88204e-09 Reference value :  8.23104e-09 Reference value :  8.55216e-09 Reference value :  8.88166e-09 Reference value :  9.17516e-09 Reference value :  9.47779e-09 Reference value :  9.81579e-09 Reference value :  1.01407e-08 Reference value :  1.03925e-08 Reference value :  1.07618e-08 Reference value :  1.10583e-08 Reference value :  1.13728e-08 Reference value :  1.16790e-08 Reference value :  1.20029e-08 Reference value :  1.22775e-08 Reference value :  1.25969e-08 Reference value :  1.29094e-08 Reference value :  1.32368e-08 Reference value :  1.34873e-08 Reference value :  1.37850e-08 Reference value :  1.40937e-08 Reference value :  1.44153e-08 Reference value :  1.47359e-08 Reference value :  1.50769e-08 Reference value :  1.54023e-08 Reference value :  1.57598e-08 Reference value :  1.61207e-08 Reference value :  1.64267e-08 Reference value :  1.67328e-08 Reference value :  1.70529e-08 Reference value :  1.73978e-08 Reference value :  1.77460e-08 Reference value :  1.80505e-08 Reference value :  1.83580e-08 Reference value :  1.86557e-08 Reference value :  1.89490e-08 Reference value :  1.90449e-08 Reference value :  1.92151e-08 Reference value :  1.95785e-08 Reference value :  1.99295e-08 Reference value :  2.02135e-08 Reference value :  2.05131e-08 Reference value :  2.08370e-08 Reference value :  2.11271e-08 Reference value :  2.14542e-08 Reference value :  2.18134e-08 Reference value :  2.21529e-08 Reference value :  2.24919e-08 Reference value :  2.28316e-08 Reference value :  2.31744e-08 Reference value :  2.34874e-08 Reference value :  2.38094e-08 Reference value :  2.41559e-08 Reference value :  2.44712e-08 Reference value :  2.48159e-08 Reference value :  2.51575e-08 Reference value :  2.54776e-08 Reference value :  2.58006e-08 Reference value :  2.61297e-08 Reference value :  2.64389e-08 Reference value :  2.67779e-08 Reference value :  2.71242e-08 Reference value :  2.74616e-08 Reference value :  2.78065e-08 Reference value :  2.81422e-08 Reference value :  2.85112e-08 Reference value :  2.88369e-08 Reference value :  2.91882e-08 Reference value :  2.95269e-08 Reference value :  2.97797e-08
+No. of Data Rows : 242209
+binary raw file "trace.raw"
+Note: Simulation executed from .control section 

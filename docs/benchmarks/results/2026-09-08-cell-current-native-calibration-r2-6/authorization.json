@@ -1,0 +1,25 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "recorded_at_utc": "2026-09-08T18:56:18.479505+00:00",
+  "attempt_label": "calibration-20260908-r2-6",
+  "implementation_commit": "0657880e385176dd73e4654c75d530ec388e114f",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "ddf3c44fe0ff22c07bac892ceb89fd6c5038873de352c7ee1e53c2e568bb0d72",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "numerical_fix": "Restore original approved R2 RELTOL 1e-5 and ABSTOL 1e-12 at all three levels; retain charge/timestep refinement and every comparison/pass limit. New independent review and exact version-2 run binding precede execution."
+}

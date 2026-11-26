@@ -1,0 +1,46 @@
+{
+  "format": "fixed-nand-baseline-probe-contract-v1",
+  "authorization_basis": "Continuing calibration-fix authorization and current user instruction to proceed; operator-selected fixed candidate, not a new parameter-specific user utterance.",
+  "label": "nand-baseline-probe-20261016-r2-1",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "conditions": [
+    [
+      2,
+      2,
+      4
+    ]
+  ],
+  "roles": [
+    "calibration",
+    "calibration_initial_control",
+    "calibration_final_control"
+  ],
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "requests": 9,
+  "fresh_native_calls": 9,
+  "aliases": 0,
+  "deck_matrix_sha256": "3db69168340656a77f6e21a963e4431c9b4485d4866a9b62a3f5525a2534d986",
+  "prior_full51_archive_seal_sha256": "ef743c18604bb81e21cd003ea0a5fe0f7cdd2922ebb59c0a5275db041bc5f5bf",
+  "failed_full52_summary_sha256": "82683db0ad877084bd19a7985eeaeb3c2cf3b50942dd5eece736451fbb2197c3",
+  "selection": "Saved failed full52 condition. Restore NAND simulator RELTOL to1e-6 at every role/level; all9 decks reproduce the earlier passing full51 bytes. Other cells retain the exact midpoint recipe. No result-dependent choice or automatic retry.",
+  "resources": {
+    "workers": 4,
+    "per_child_wall_timeout_s": 120,
+    "total_attempt_wall_timeout_s": 1800,
+    "attempt_byte_cap": 4294967296,
+    "maximum_child_invocations": 9,
+    "raw_byte_cap": 33554432,
+    "maximum_samples": 1000000,
+    "per_stream_byte_cap": 1048576,
+    "required_free_bytes": 42949672960
+  },
+  "accuracy_limits_changed": false,
+  "held_out_references_authorized": false,
+  "full_native_admission_approved": false,
+  "claim_limit": "One fixed calibration condition only. Actual clean-build independent native admission remains required. A pass plus unchanged690qualification and separate final admission must precede fresh full calibration."
+}

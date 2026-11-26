@@ -1,0 +1,629 @@
+{
+  "candidate": {
+    "candidate_file_count": 16,
+    "candidate_manifest_sha256": "76e8bd0a6869c76720641c94fad3cac9c621d4799640c91eb3cda2caf7f9f40c",
+    "candidate_total_bytes": 15421694,
+    "native_calls": 0,
+    "native_recipe_approved": false
+  },
+  "entries": [
+    {
+      "bytes": 11358,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache License 2.0 text in this exact file",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/LICENSE",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_repository_license",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/LICENSE",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "bytes": 3504,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_cell_spice",
+      "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "upstream_path": "cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice"
+    },
+    {
+      "bytes": 3421,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_cell_spice",
+      "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "upstream_path": "cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice"
+    },
+    {
+      "bytes": 813,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_cell_spice",
+      "sha256": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "upstream_path": "cells/inv/sky130_fd_sc_hd__inv_1.spice"
+    },
+    {
+      "bytes": 1719,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_cell_spice",
+      "sha256": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "upstream_path": "cells/mux2/sky130_fd_sc_hd__mux2_2.spice"
+    },
+    {
+      "bytes": 953,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "candidate_cell_spice",
+      "sha256": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "upstream_path": "cells/nand2/sky130_fd_sc_hd__nand2_1.spice"
+    },
+    {
+      "bytes": 12800135,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "exact raw file has no license notice; exact ORFS README directs platform licenses to flow/platforms/sky130hd, but the exact platform tree has no license file; ORFS root script license expressly excludes platform libraries",
+        "status": "unproved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "candidate_liberty",
+      "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+      "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "upstream_path": "flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    },
+    {
+      "bytes": 11358,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache License 2.0 text in this exact file",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/LICENSE",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_repository_license",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/LICENSE",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "bytes": 962,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_mismatch_parameters",
+      "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+    },
+    {
+      "bytes": 66384,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_tt_corner",
+      "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice"
+    },
+    {
+      "bytes": 1109307,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_pm3_model",
+      "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice"
+    },
+    {
+      "bytes": 1039,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_mismatch_parameters",
+      "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice"
+    },
+    {
+      "bytes": 88134,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_tt_corner",
+      "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice"
+    },
+    {
+      "bytes": 1314282,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_pm3_model",
+      "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice"
+    },
+    {
+      "bytes": 4728,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "same-repository Apache-2.0 LICENSE byte; source file has no separate header",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/models/all.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_aggregate_not_recipe",
+      "sha256": "5739aa5c696842bff5e4cd2774fb27a25dc64c92a7086632763e06647bccb0de",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/models/all.spice",
+      "upstream_path": "models/all.spice"
+    },
+    {
+      "bytes": 3597,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "same-repository Apache-2.0 LICENSE byte; source file has no separate header",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/pr/models/parameters/lod.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "candidate_auxiliary_not_target_closure",
+      "sha256": "6200b50c14eebb68d8009ca68e452d4c045e2d25d7438ee417c155883527fd7c",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/models/parameters/lod.spice",
+      "upstream_path": "models/parameters/lod.spice"
+    },
+    {
+      "bytes": 6641,
+      "commit": null,
+      "license_basis": {
+        "basis": "locally prepared candidate ledger; not upstream source or license evidence",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate/source-inventory.json",
+      "repository": null,
+      "role": "prepared_candidate_ledger",
+      "sha256": "76e8bd0a6869c76720641c94fad3cac9c621d4799640c91eb3cda2caf7f9f40c",
+      "source_url": null,
+      "upstream_path": null
+    },
+    {
+      "bytes": 1057553,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/hd-commit.json",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_commit_identity",
+      "sha256": "897e30788f94772a9b1fb0996b1660fa66bfdede4e5fe98e1c74bccdf3a58caf",
+      "source_url": "https://api.github.com/repos/google/skywater-pdk-libs-sky130_fd_sc_hd/commits/cda3df2a40a56fbc51a320205445be338492363e",
+      "upstream_path": ".git/commit"
+    },
+    {
+      "bytes": 2025,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-LICENSE_BUILD_RUN_SCRIPTS",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_license_scope",
+      "sha256": "7b4224d576f91840664ea664cbc7ca2e549bcbb42c469d2dc084800ec0f308a9",
+      "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a/LICENSE_BUILD_RUN_SCRIPTS",
+      "upstream_path": "LICENSE_BUILD_RUN_SCRIPTS"
+    },
+    {
+      "bytes": 2582,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-README.md",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_license_location_guidance",
+      "sha256": "a5f70cec2c7724ea711f413bec2625e50523a6fbf078b2b9146511e5420d8c76",
+      "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a/README.md",
+      "upstream_path": "README.md"
+    },
+    {
+      "bytes": 7959,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-commit.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_commit_identity",
+      "sha256": "13da2b5792f89d99c7e3c05bd87c20014e75dc481c04510003858493b1009862",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/commits/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "upstream_path": ".git/commit"
+    },
+    {
+      "bytes": 2202,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-flow-tree.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_tree_identity",
+      "sha256": "1b59abf3c0af9d021ba27d4b00a5aa39e65e0e3497435ba9f057e5e335015479",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/git/trees/1ec5af4793fce292c61092ec7947c86307378761",
+      "upstream_path": "flow"
+    },
+    {
+      "bytes": 6124,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-lib-history.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_file_history",
+      "sha256": "324d6b7de0f80d70371840e4438cb73035d5140e75e2edc15899934f9f5abcaa",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/commits?path=flow%2Fplatforms%2Fsky130hd%2Flib%2Fsky130_fd_sc_hd__tt_025C_1v80.lib&sha=b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a&per_page=10",
+      "upstream_path": "flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    },
+    {
+      "bytes": 12800135,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "exact raw file has no license notice; exact ORFS README directs platform licenses to flow/platforms/sky130hd, but the exact platform tree has no license file; ORFS root script license expressly excludes platform libraries",
+        "status": "unproved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-liberty-b5d.raw",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+      "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "upstream_path": "flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    },
+    {
+      "bytes": 1908,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-platforms-tree.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_tree_identity",
+      "sha256": "94feeebcc3551e921d608ee4cd975e86fc504a322ec338dbb2556c4c16a3c39d",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/git/trees/9c23ce9f988745c8cd607c874802aa43a0e4f4a8",
+      "upstream_path": "flow/platforms"
+    },
+    {
+      "bytes": 4362,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-root-tree.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_tree_identity",
+      "sha256": "fb529581e17000964f5145c0117293e6104604a708962832c962a7f7bd241bfc",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/git/trees/8ea16ee20c9e60137bc4fae6c8db4ccb5677e2f1",
+      "upstream_path": ".git/tree/8ea16ee20c9e60137bc4fae6c8db4ccb5677e2f1"
+    },
+    {
+      "bytes": 870,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-sky130hd-lib-tree.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_tree_identity",
+      "sha256": "45e70cb61fb1c145649268b0c84cc6f5c79bc6c4f8351e0b28a22926bde3c2b4",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/git/trees/c36ac0afb377335c98314d4a60d221f10257e035",
+      "upstream_path": "flow/platforms/sky130hd/lib"
+    },
+    {
+      "bytes": 5319,
+      "commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/orfs-sky130hd-tree.json",
+      "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "role": "official_tree_identity",
+      "sha256": "757ef2460265547ae55e2a2cf7f9b60da47798bf0c853519c9dec3d2ff6ab80b",
+      "source_url": "https://api.github.com/repos/The-OpenROAD-Project/OpenROAD-flow-scripts/git/trees/55ad34577a41cec3488f4d590d7d929b72807294",
+      "upstream_path": "flow/platforms/sky130hd"
+    },
+    {
+      "bytes": 14539,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "official provenance or license-scope evidence, not a source artifact to be licensed here",
+        "status": "not_applicable"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/pr-commit.json",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_commit_identity",
+      "sha256": "75541612742e1c4daa658a4b07972e657ae4f66893872f2e0fd2648aa4fd61d6",
+      "source_url": "https://api.github.com/repos/google/skywater-pdk-libs-sky130_fd_pr/commits/bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "upstream_path": ".git/commit"
+    },
+    {
+      "bytes": 11358,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache License 2.0 text in this exact file",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/LICENSE",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/LICENSE",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "bytes": 3504,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "upstream_path": "cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice"
+    },
+    {
+      "bytes": 3421,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "upstream_path": "cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice"
+    },
+    {
+      "bytes": 813,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "upstream_path": "cells/inv/sky130_fd_sc_hd__inv_1.spice"
+    },
+    {
+      "bytes": 1719,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "upstream_path": "cells/mux2/sky130_fd_sc_hd__mux2_2.spice"
+    },
+    {
+      "bytes": 953,
+      "commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_sc_hd",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "upstream_path": "cells/nand2/sky130_fd_sc_hd__nand2_1.spice"
+    },
+    {
+      "bytes": 11358,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache License 2.0 text in this exact file",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/LICENSE",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/LICENSE",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "bytes": 962,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+    },
+    {
+      "bytes": 66384,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice"
+    },
+    {
+      "bytes": 1109307,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "upstream_path": "cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice"
+    },
+    {
+      "bytes": 1039,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice"
+    },
+    {
+      "bytes": 88134,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice"
+    },
+    {
+      "bytes": 1314282,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "Apache-2.0 text at source lines 1-13 and same-repository LICENSE byte",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "upstream_path": "cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice"
+    },
+    {
+      "bytes": 4728,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "same-repository Apache-2.0 LICENSE byte; source file has no separate header",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/models/all.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "5739aa5c696842bff5e4cd2774fb27a25dc64c92a7086632763e06647bccb0de",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/models/all.spice",
+      "upstream_path": "models/all.spice"
+    },
+    {
+      "bytes": 3597,
+      "commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license_basis": {
+        "basis": "same-repository Apache-2.0 LICENSE byte; source file has no separate header",
+        "status": "proved"
+      },
+      "local_relative_path": ".superpowers/sdd/2026-08-28-cell-current-validation/task-8-unblock/terra-primary/raw/pr/models/parameters/lod.spice",
+      "repository": "google/skywater-pdk-libs-sky130_fd_pr",
+      "role": "official_primary_raw_byte_verification",
+      "sha256": "6200b50c14eebb68d8009ca68e452d4c045e2d25d7438ee417c155883527fd7c",
+      "source_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/models/parameters/lod.spice",
+      "upstream_path": "models/parameters/lod.spice"
+    }
+  ],
+  "purpose": "Task 8 source-provenance audit. This inventory does not approve a native recipe or a simulator run.",
+  "schema_version": 1
+}

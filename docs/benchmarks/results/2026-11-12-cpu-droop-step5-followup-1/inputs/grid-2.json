@@ -1,0 +1,9 @@
+{
+ "note": "Step 5 follow-up 1 (November 12): buf_12 (place2563 sits at 84% of the worst dip on a rough pulse) and inv_16 (sets the falling-edge worst). inv_16 is a clock-load inverter with no load: 17 slew points, as clkinv_16 and inv_6 needed. buf_12 keeps the default 5 x 5. Attempt 2: buf_12 A fall failed the density check with 5 points per axis (worst 1.63, averaged current, between slew points); it gets 9.",
+ "points": {
+  "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"rise\", [[\"A\", false]], null]": 17,
+  "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"fall\", [[\"A\", true]], null]": 17,
+  "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"fall\", [[\"A\", true]], null]": 9
+ },
+ "exclude": {}
+}

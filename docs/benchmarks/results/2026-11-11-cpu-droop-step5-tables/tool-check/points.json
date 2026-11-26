@@ -1,0 +1,7 @@
+[
+ {"event": 34, "slew_s": 1.57438e-10, "load_f": 1.434021e-13, "why": "clkbuf_6_8_0_clk rising: the instance at estimate 1's worst node"},
+ {"event": 35, "slew_s": 9.9744e-11, "load_f": 1.434021e-13, "why": "the same instance falling"},
+ {"event": 35, "slew_s": 9.4344e-11, "load_f": 2.90963e-14, "why": "median clkbuf_16 falling condition in the first 20 windows"},
+ {"event": 36, "slew_s": 5.3282e-11, "load_f": 2.428658e-15, "why": "most common edfxtp_1 class (clock rise, D=DE=Q=0), median condition"},
+ {"event": 44, "slew_s": 4.1238e-11, "load_f": 2.382224e-15, "why": "second most common edfxtp_1 class (clock fall), median condition"}
+]

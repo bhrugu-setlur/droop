@@ -1,0 +1,1467 @@
+{
+  "diagnostic_only": true,
+  "completed_simulations": 315,
+  "planned_simulations": 315,
+  "conditions_checked": 35,
+  "validated_conditions": 35,
+  "cases": [
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 2.1056236936572545e-07,
+            "maximum_jump_limit_difference_a": 1.6494744307408928e-07,
+            "maximum_jump_time_difference_s": 2.9863360194845096e-16,
+            "maximum_smooth_difference_a": 3.7818851626195456e-07,
+            "original_maximum_difference_a": 1.3952005381134616e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -2.1527777777777778e-10,
+                -2.1527777777777778e-10
+              ],
+              [
+                2.1527777777777778e-10,
+                2.1527777777777778e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    2.1527777777777778e-10,
+                    2.1527777777777778e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    2.1527777777777778e-10,
+                    2.1527777777777778e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 0.0,
+                "maximum_estimation_time_difference_s": 0.0,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [],
+              "retained_baseline_pairs_s": [
+                [
+                  2.1527777777777778e-10,
+                  2.1527777777777778e-10
+                ]
+              ],
+              "turning_point_pairs_s": []
+            }
+          },
+          "final_endpoint_difference_a": 2.3410150296915314e-15,
+          "initial_endpoint_difference_a": 6.586778920429007e-16,
+          "integrated_absolute_current_difference_c": 8.058874276525822e-20,
+          "maximum_current_difference_a": 1.3952005381134616e-06,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.2959680836943497e-20
+        },
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 6.028404569054246e-10,
+            "maximum_jump_limit_difference_a": 5.215932317983107e-10,
+            "maximum_jump_time_difference_s": 5.964103820942787e-17,
+            "maximum_smooth_difference_a": 3.7379102781932e-07,
+            "original_maximum_difference_a": 1.675967794246215e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -2.1527777777777778e-10,
+                -2.1527777777777778e-10
+              ],
+              [
+                2.1527777777777778e-10,
+                2.1527777777777778e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    2.1527777777777778e-10,
+                    2.1527777777777778e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    2.1527777777777778e-10,
+                    2.1527777777777778e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 0.0,
+                "maximum_estimation_time_difference_s": 0.0,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [],
+              "retained_baseline_pairs_s": [
+                [
+                  2.1527777777777778e-10,
+                  2.1527777777777778e-10
+                ]
+              ],
+              "turning_point_pairs_s": []
+            }
+          },
+          "final_endpoint_difference_a": 9.839223817133585e-16,
+          "initial_endpoint_difference_a": 1.925762037857817e-16,
+          "integrated_absolute_current_difference_c": 2.971098366129468e-20,
+          "maximum_current_difference_a": 1.675967794246215e-06,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.2649683589901178e-21
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.7047687903566647e-15,
+          "initial_endpoint_difference_a": 9.352536223938202e-16,
+          "integrated_absolute_current_difference_c": 4.507604298745506e-20,
+          "maximum_current_difference_a": 4.420074065027218e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.7742789561560564e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0075434728809728e-15,
+          "initial_endpoint_difference_a": 1.856061429571644e-16,
+          "integrated_absolute_current_difference_c": 1.4238964901262025e-20,
+          "maximum_current_difference_a": 7.244083876063776e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.772101397157328e-21
+        }
+      ],
+      "failures": [],
+      "load": 1,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.7608685083043045e-15,
+          "initial_endpoint_difference_a": 8.883009603040204e-16,
+          "integrated_absolute_current_difference_c": 4.631420408736597e-20,
+          "maximum_current_difference_a": 3.9150832294538776e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.198841213692244e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0071834137748329e-15,
+          "initial_endpoint_difference_a": 6.803408626529157e-17,
+          "integrated_absolute_current_difference_c": 1.438119574414449e-20,
+          "maximum_current_difference_a": 7.244364107958187e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.9711285235459444e-21
+        }
+      ],
+      "failures": [],
+      "load": 2,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.7540186223430305e-15,
+          "initial_endpoint_difference_a": 8.123392341914344e-16,
+          "integrated_absolute_current_difference_c": 4.834880309199481e-20,
+          "maximum_current_difference_a": 3.948221705714192e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.34854982598183e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0049794187432358e-15,
+          "initial_endpoint_difference_a": 1.1207572276286622e-17,
+          "integrated_absolute_current_difference_c": 1.8627475941742038e-20,
+          "maximum_current_difference_a": 7.244405987078814e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.0584759985261535e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.7594580100567416e-15,
+          "initial_endpoint_difference_a": 1.0501284552799847e-15,
+          "integrated_absolute_current_difference_c": 4.922916053044592e-20,
+          "maximum_current_difference_a": 3.483942903562004e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.8337414332886814e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0083153881092351e-15,
+          "initial_endpoint_difference_a": 8.245711720490556e-17,
+          "integrated_absolute_current_difference_c": 2.161827766350035e-20,
+          "maximum_current_difference_a": 7.244386484818154e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.1895119791908893e-20
+        }
+      ],
+      "failures": [],
+      "load": 4,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.757961799560901e-15,
+          "initial_endpoint_difference_a": 3.866937851066995e-15,
+          "integrated_absolute_current_difference_c": 4.995773965381797e-20,
+          "maximum_current_difference_a": 4.953519893336045e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.504759172778635e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.011181606154859e-15,
+          "initial_endpoint_difference_a": 8.78504678093938e-16,
+          "integrated_absolute_current_difference_c": 1.9583887459269417e-20,
+          "maximum_current_difference_a": 7.244362222751071e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 8.119271576999958e-21
+        }
+      ],
+      "failures": [],
+      "load": 5,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.7473571079479064e-15,
+          "initial_endpoint_difference_a": 1.6506452736993495e-14,
+          "integrated_absolute_current_difference_c": 4.6621270107842326e-20,
+          "maximum_current_difference_a": 3.99652457850607e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.089444866980616e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0071916183725336e-15,
+          "initial_endpoint_difference_a": 1.6964335633544133e-15,
+          "integrated_absolute_current_difference_c": 2.0766101817035896e-20,
+          "maximum_current_difference_a": 7.244378250631269e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0204705982603555e-20
+        }
+      ],
+      "failures": [],
+      "load": 6,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 28,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 5.158181688093826e-17,
+          "initial_endpoint_difference_a": 8.123392341914344e-16,
+          "integrated_absolute_current_difference_c": 2.754022129086179e-20,
+          "maximum_current_difference_a": 2.3729874326173448e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 8.747971781817052e-22
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 3.88614497579149e-17,
+          "initial_endpoint_difference_a": 1.1207572276286622e-17,
+          "integrated_absolute_current_difference_c": 1.183309612294731e-20,
+          "maximum_current_difference_a": 2.498290380094455e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 8.614758115551603e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1791274623779416e-15,
+          "initial_endpoint_difference_a": 4.827500945401061e-18,
+          "integrated_absolute_current_difference_c": 2.7753624228266546e-20,
+          "maximum_current_difference_a": 3.6070922755831447e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.7744033903506447e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.450566370346743e-16,
+          "initial_endpoint_difference_a": 4.887415043536877e-17,
+          "integrated_absolute_current_difference_c": 9.759559903246108e-21,
+          "maximum_current_difference_a": 7.191630034449307e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.4358455160454291e-21
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.237372111249322e-15,
+          "initial_endpoint_difference_a": 1.293444566010096e-16,
+          "integrated_absolute_current_difference_c": 3.16305828997631e-20,
+          "maximum_current_difference_a": 3.685631574839652e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.1960155365185281e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 8.278492651385583e-16,
+          "initial_endpoint_difference_a": 1.1964094414984572e-15,
+          "integrated_absolute_current_difference_c": 9.877384571810537e-21,
+          "maximum_current_difference_a": 7.209881582154403e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.441209974207346e-22
+        }
+      ],
+      "failures": [],
+      "load": 1,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.543924811371267e-15,
+          "initial_endpoint_difference_a": 2.8805526582196176e-16,
+          "integrated_absolute_current_difference_c": 3.338818120376449e-20,
+          "maximum_current_difference_a": 4.080519020675227e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.063626725389553e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 3.787459735502693e-16,
+          "initial_endpoint_difference_a": 1.8172646919091923e-15,
+          "integrated_absolute_current_difference_c": 1.0344267331526624e-20,
+          "maximum_current_difference_a": 7.21010050967485e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.745213262169404e-22
+        }
+      ],
+      "failures": [],
+      "load": 2,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.5284846898004083e-15,
+          "initial_endpoint_difference_a": 3.7195727370269727e-17,
+          "integrated_absolute_current_difference_c": 3.644505701984539e-20,
+          "maximum_current_difference_a": 3.9197729964170426e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.9056454888569818e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.7533087685029955e-16,
+          "initial_endpoint_difference_a": 2.4312774553099024e-16,
+          "integrated_absolute_current_difference_c": 1.3789107722697088e-20,
+          "maximum_current_difference_a": 7.210258382672985e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.2335304054424185e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.5344242146939116e-15,
+          "initial_endpoint_difference_a": 5.581775601335948e-17,
+          "integrated_absolute_current_difference_c": 3.9354165761758975e-20,
+          "maximum_current_difference_a": 4.0850315132517815e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0004522821759145e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 5.715053140896945e-16,
+          "initial_endpoint_difference_a": 1.8098346069922284e-16,
+          "integrated_absolute_current_difference_c": 1.6189226381121896e-20,
+          "maximum_current_difference_a": 7.21027207952528e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0455420594297644e-20
+        }
+      ],
+      "failures": [],
+      "load": 4,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.673487083479848e-15,
+          "initial_endpoint_difference_a": 2.4837438350495007e-15,
+          "integrated_absolute_current_difference_c": 3.9317243119774485e-20,
+          "maximum_current_difference_a": 3.7677275503228624e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0912508791862241e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.214084704525438e-15,
+          "initial_endpoint_difference_a": 3.851584439220835e-16,
+          "integrated_absolute_current_difference_c": 1.9794548656613147e-20,
+          "maximum_current_difference_a": 7.210323395937524e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.7132426361088676e-20
+        }
+      ],
+      "failures": [],
+      "load": 5,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.5379769537704656e-15,
+          "initial_endpoint_difference_a": 1.2976228636592988e-14,
+          "integrated_absolute_current_difference_c": 3.8053974118639726e-20,
+          "maximum_current_difference_a": 3.7992148990253465e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 8.910515978114441e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.23242252084577e-15,
+          "initial_endpoint_difference_a": 9.653197086749343e-17,
+          "integrated_absolute_current_difference_c": 2.1145149668914233e-20,
+          "maximum_current_difference_a": 7.210262652110906e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.9595814098559697e-20
+        }
+      ],
+      "failures": [],
+      "load": 6,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 29,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.2444805304862183e-16,
+          "initial_endpoint_difference_a": 3.7195727370269727e-17,
+          "integrated_absolute_current_difference_c": 1.8323508298564662e-20,
+          "maximum_current_difference_a": 6.042455199863924e-08,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.9215767427371166e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.3781125239190312e-17,
+          "initial_endpoint_difference_a": 2.4312774553099024e-16,
+          "integrated_absolute_current_difference_c": 7.647506638002771e-21,
+          "maximum_current_difference_a": 2.486664278862757e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.6109191653371946e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.2267495870440374e-15,
+          "initial_endpoint_difference_a": 1.509076751567399e-15,
+          "integrated_absolute_current_difference_c": 1.542624538327084e-20,
+          "maximum_current_difference_a": 5.0713334857722e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.835265347123246e-22
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.86278090336611e-16,
+          "initial_endpoint_difference_a": 4.182815026700261e-14,
+          "integrated_absolute_current_difference_c": 6.174590110681256e-21,
+          "maximum_current_difference_a": 6.313268690004847e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.185054264379378e-21
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.3023145025192653e-15,
+          "initial_endpoint_difference_a": 4.1597990574831673e-16,
+          "integrated_absolute_current_difference_c": 1.6235193741918686e-20,
+          "maximum_current_difference_a": 5.300842665020742e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.2065515953091723e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.788774196504212e-16,
+          "initial_endpoint_difference_a": 3.890072164414621e-14,
+          "integrated_absolute_current_difference_c": 6.138946245690873e-21,
+          "maximum_current_difference_a": 6.318250253559081e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.7804201783720422e-21
+        }
+      ],
+      "failures": [],
+      "load": 1,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.2910611594962527e-15,
+          "initial_endpoint_difference_a": 1.0115325169742963e-14,
+          "integrated_absolute_current_difference_c": 1.682070796904252e-20,
+          "maximum_current_difference_a": 5.940907971548846e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.5062214853653175e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.72645426439786e-16,
+          "initial_endpoint_difference_a": 5.1373513536626965e-14,
+          "integrated_absolute_current_difference_c": 6.5706288241400356e-21,
+          "maximum_current_difference_a": 6.318341065231118e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.48638798041377e-21
+        }
+      ],
+      "failures": [],
+      "load": 2,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.2968572932509555e-15,
+          "initial_endpoint_difference_a": 2.4794738214008175e-15,
+          "integrated_absolute_current_difference_c": 1.6280728657561563e-20,
+          "maximum_current_difference_a": 5.08305335781367e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 8.77803689596849e-22
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.737500863656329e-16,
+          "initial_endpoint_difference_a": 4.2603781595894986e-14,
+          "integrated_absolute_current_difference_c": 6.246705978787468e-21,
+          "maximum_current_difference_a": 6.318353743092926e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.943261494396217e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.283389011028155e-15,
+          "initial_endpoint_difference_a": 2.323768877643388e-16,
+          "integrated_absolute_current_difference_c": 1.6208411465901367e-20,
+          "maximum_current_difference_a": 5.836120337064379e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0447377232823935e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.687950200867032e-16,
+          "initial_endpoint_difference_a": 4.331226695029252e-14,
+          "integrated_absolute_current_difference_c": 6.335418880731044e-21,
+          "maximum_current_difference_a": 6.473868736812255e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.9747835683752817e-21
+        }
+      ],
+      "failures": [],
+      "load": 4,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.2906872367396488e-15,
+          "initial_endpoint_difference_a": 4.027678887321763e-15,
+          "integrated_absolute_current_difference_c": 1.6350113870445944e-20,
+          "maximum_current_difference_a": 4.911086794489674e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 7.010292424742311e-22
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.686181338458103e-16,
+          "initial_endpoint_difference_a": 3.923582727567217e-14,
+          "integrated_absolute_current_difference_c": 6.235961198095088e-21,
+          "maximum_current_difference_a": 6.318380988324788e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.6933237860537472e-21
+        }
+      ],
+      "failures": [],
+      "load": 5,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.2496812966609163e-15,
+          "initial_endpoint_difference_a": 3.316725801900872e-15,
+          "integrated_absolute_current_difference_c": 1.639281632915046e-20,
+          "maximum_current_difference_a": 4.770190992226805e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.3848202885589636e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.595965872655357e-16,
+          "initial_endpoint_difference_a": 4.279947753224732e-14,
+          "integrated_absolute_current_difference_c": 6.2374218866022074e-21,
+          "maximum_current_difference_a": 6.318380864054941e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.9499848848939343e-21
+        }
+      ],
+      "failures": [],
+      "load": 6,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 30,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.7393794706591725e-16,
+          "initial_endpoint_difference_a": 2.479473822227998e-15,
+          "integrated_absolute_current_difference_c": 6.471762613592634e-21,
+          "maximum_current_difference_a": 2.6280964129909493e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.5586841669274113e-22
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 3.027390694434145e-17,
+          "initial_endpoint_difference_a": 4.2603781595481396e-14,
+          "integrated_absolute_current_difference_c": 3.3782820418107067e-21,
+          "maximum_current_difference_a": 2.7932206487672273e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.894178666692118e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 2.3707379148593362e-09,
+            "maximum_jump_limit_difference_a": 2.6113229746816324e-09,
+            "maximum_jump_time_difference_s": 2.3726038053470744e-16,
+            "maximum_smooth_difference_a": 3.182129520691079e-07,
+            "original_maximum_difference_a": 1.6148239003149176e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -2.1527777777777778e-10,
+                -2.1527777777777778e-10
+              ],
+              [
+                2.1527777777777778e-10,
+                2.1527777777777778e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    -2.1527777777777778e-10,
+                    -2.1527777777777778e-10
+                  ],
+                  [
+                    1.0369330003001386e-10,
+                    1.0369292827221536e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    -2.1527777777777778e-10,
+                    -2.1527777777777778e-10
+                  ],
+                  [
+                    1.0369331026946912e-10,
+                    1.0369293502726597e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 3.7175779850021287e-16,
+                "maximum_estimation_time_difference_s": 3.752422031523881e-16,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  1.0369330003001386e-10,
+                  1.0369292827221536e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [
+                [
+                  -2.1527777777777778e-10,
+                  -2.1527777777777778e-10
+                ]
+              ],
+              "turning_point_pairs_s": [
+                [
+                  1.036933324155343e-10,
+                  1.0369294727426885e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 1.0256331551180279e-14,
+          "initial_endpoint_difference_a": 4.679254130582841e-16,
+          "integrated_absolute_current_difference_c": 4.93894830409241e-20,
+          "maximum_current_difference_a": 1.6148239003149176e-06,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.1702510421061257e-20
+        },
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 4.720553800147608e-10,
+            "maximum_jump_limit_difference_a": 3.768002054374054e-10,
+            "maximum_jump_time_difference_s": 8.474894599625622e-17,
+            "maximum_smooth_difference_a": 4.324639783459224e-07,
+            "original_maximum_difference_a": 1.8818186556248282e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -2.1527777777777778e-10,
+                -2.1527777777777778e-10
+              ],
+              [
+                2.1527777777777778e-10,
+                2.1527777777777778e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    -2.1527777777777778e-10,
+                    -2.1527777777777778e-10
+                  ],
+                  [
+                    1.0369292827221536e-10,
+                    1.0369273109982005e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    -2.1527777777777778e-10,
+                    -2.1527777777777778e-10
+                  ],
+                  [
+                    1.0369293502726597e-10,
+                    1.0369273281507972e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 1.971723953131876e-16,
+                "maximum_estimation_time_difference_s": 2.0221218625136708e-16,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  1.0369292827221536e-10,
+                  1.0369273109982005e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [
+                [
+                  -2.1527777777777778e-10,
+                  -2.1527777777777778e-10
+                ]
+              ],
+              "turning_point_pairs_s": [
+                [
+                  1.0369294727426885e-10,
+                  1.0369273697198572e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 2.1959494506836283e-15,
+          "initial_endpoint_difference_a": 1.23137183923703e-16,
+          "integrated_absolute_current_difference_c": 1.9274909930236506e-20,
+          "maximum_current_difference_a": 1.8818186556248282e-06,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 5.1450266523170925e-21
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0211841390471208e-14,
+          "initial_endpoint_difference_a": 6.833062708209229e-16,
+          "integrated_absolute_current_difference_c": 2.48684127633478e-20,
+          "maximum_current_difference_a": 5.740501104929154e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.181469328774131e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1802049304730603e-15,
+          "initial_endpoint_difference_a": 1.457875236349756e-16,
+          "integrated_absolute_current_difference_c": 6.875961497748806e-21,
+          "maximum_current_difference_a": 5.772554296732738e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.7979953778980143e-22
+        }
+      ],
+      "failures": [],
+      "load": 1,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0206837555122627e-14,
+          "initial_endpoint_difference_a": 6.25412860518618e-16,
+          "integrated_absolute_current_difference_c": 2.5930395312394245e-20,
+          "maximum_current_difference_a": 6.183007282839565e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.607473818849168e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1778173944032954e-15,
+          "initial_endpoint_difference_a": 4.915131105309793e-17,
+          "integrated_absolute_current_difference_c": 6.922463510370483e-21,
+          "maximum_current_difference_a": 5.774241690336895e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.5919671234172946e-22
+        }
+      ],
+      "failures": [],
+      "load": 2,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0202134249586633e-14,
+          "initial_endpoint_difference_a": 6.159951234538001e-16,
+          "integrated_absolute_current_difference_c": 4.173546871922409e-20,
+          "maximum_current_difference_a": 6.571435163688641e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.524201369048911e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.181048231388186e-15,
+          "initial_endpoint_difference_a": 8.204110780892764e-17,
+          "integrated_absolute_current_difference_c": 8.667349028187364e-21,
+          "maximum_current_difference_a": 5.774838750730033e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.526422538825104e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0200915051331384e-14,
+          "initial_endpoint_difference_a": 8.373799318991316e-16,
+          "integrated_absolute_current_difference_c": 5.3830508206115153e-20,
+          "maximum_current_difference_a": 6.425660747446605e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 5.775020289251605e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1782316671335773e-15,
+          "initial_endpoint_difference_a": 6.436760365065691e-17,
+          "integrated_absolute_current_difference_c": 8.383015848354155e-21,
+          "maximum_current_difference_a": 5.77515168226815e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 2.727541232085162e-21
+        }
+      ],
+      "failures": [],
+      "load": 4,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0206559380693275e-14,
+          "initial_endpoint_difference_a": 2.54721758360792e-15,
+          "integrated_absolute_current_difference_c": 5.466554063533914e-20,
+          "maximum_current_difference_a": 5.476377579636814e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 5.959956856439592e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1808566131381316e-15,
+          "initial_endpoint_difference_a": 8.37006793619941e-16,
+          "integrated_absolute_current_difference_c": 1.1771109569139756e-20,
+          "maximum_current_difference_a": 5.775339603592499e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 9.778287207664563e-21
+        }
+      ],
+      "failures": [],
+      "load": 5,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.0204950019541058e-14,
+          "initial_endpoint_difference_a": 4.930655918905042e-15,
+          "integrated_absolute_current_difference_c": 5.742392771818628e-20,
+          "maximum_current_difference_a": 6.38681967234301e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.487153341559134e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.1760917078755107e-15,
+          "initial_endpoint_difference_a": 2.7460999526490937e-15,
+          "integrated_absolute_current_difference_c": 9.817078152244067e-21,
+          "maximum_current_difference_a": 5.793115610864351e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.2711048222347305e-21
+        }
+      ],
+      "failures": [],
+      "load": 6,
+      "slew": 1,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 31,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 6.112926518606198e-15,
+          "initial_endpoint_difference_a": 6.159951234538001e-16,
+          "integrated_absolute_current_difference_c": 3.102909510449174e-20,
+          "maximum_current_difference_a": 2.996073170328503e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.7107010142645844e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.4503467196266197e-15,
+          "initial_endpoint_difference_a": 8.204110780892764e-17,
+          "integrated_absolute_current_difference_c": 5.493107923427406e-21,
+          "maximum_current_difference_a": 2.8786106687985234e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.299907951779958e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 32,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 3.7494309869064765e-10,
+            "maximum_jump_limit_difference_a": 8.89266892978649e-10,
+            "maximum_jump_time_difference_s": 7.18375491621844e-17,
+            "maximum_smooth_difference_a": 1.8996252158717147e-07,
+            "original_maximum_difference_a": 5.210461691884172e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -6.291666666666682e-10,
+                -6.291666666666682e-10
+              ],
+              [
+                6.291666666666649e-10,
+                6.291666666666649e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    2.3248779650320182e-10,
+                    2.32487921547382e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    2.3248779800638224e-10,
+                    2.3248792296749941e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 1.2504418019580257e-16,
+                "maximum_estimation_time_difference_s": 1.2496111717438244e-16,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  2.3248779650320182e-10,
+                  2.32487921547382e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [],
+              "turning_point_pairs_s": [
+                [
+                  2.3248780496977227e-10,
+                  2.324879299731195e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 4.0616011506522564e-16,
+          "initial_endpoint_difference_a": 5.987934696642574e-17,
+          "integrated_absolute_current_difference_c": 8.766796931099459e-20,
+          "maximum_current_difference_a": 5.210461691884172e-06,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 3.117060982962178e-20
+        },
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 2.820175773818193e-10,
+            "maximum_jump_limit_difference_a": 9.993056744914781e-10,
+            "maximum_jump_time_difference_s": 2.868653281890774e-16,
+            "maximum_smooth_difference_a": 1.7568369837471956e-07,
+            "original_maximum_difference_a": 4.387536898649302e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -6.291666666666682e-10,
+                -6.291666666666682e-10
+              ],
+              [
+                6.291666666666649e-10,
+                6.291666666666649e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    2.32487921547382e-10,
+                    2.324879769057878e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    2.3248792296749941e-10,
+                    2.324879782618309e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 5.535840579125319e-17,
+                "maximum_estimation_time_difference_s": 5.529433147627604e-17,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  2.32487921547382e-10,
+                  2.324879769057878e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [],
+              "turning_point_pairs_s": [
+                [
+                  2.324879299731195e-10,
+                  2.3248798499398754e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 1.2766363865832383e-16,
+          "initial_endpoint_difference_a": 4.50446816795665e-16,
+          "integrated_absolute_current_difference_c": 3.256668355686786e-20,
+          "maximum_current_difference_a": 4.387536898649302e-06,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.854469582688444e-20
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 32,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 4.38182126153003e-16,
+          "initial_endpoint_difference_a": 9.129399144827765e-17,
+          "integrated_absolute_current_difference_c": 2.0370433109194858e-19,
+          "maximum_current_difference_a": 9.107205564932053e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.1025458779795999e-20
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.4704088551537625e-17,
+          "initial_endpoint_difference_a": 7.929648994039068e-17,
+          "integrated_absolute_current_difference_c": 4.647053715415587e-20,
+          "maximum_current_difference_a": 8.706833600257081e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.0462644263026513e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 8e-22,
+      "event": 33,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 9.753712191173811e-15,
+          "initial_endpoint_difference_a": 5.803888366150248e-18,
+          "integrated_absolute_current_difference_c": 1.0387511957931304e-20,
+          "maximum_current_difference_a": 2.362058039174029e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 1.3861486435486562e-21
+        },
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 2.21231000021371e-15,
+          "initial_endpoint_difference_a": 1.2149185902640364e-16,
+          "integrated_absolute_current_difference_c": 5.983083841810812e-21,
+          "maximum_current_difference_a": 2.0538122806677697e-07,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 6.4537672561564366e-21
+        }
+      ],
+      "failures": [],
+      "load": 3,
+      "slew": 3,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    }
+  ],
+  "awake_seconds": 1162.436,
+  "stopped": false,
+  "error": null,
+  "utc": "2026-10-04T15:09:42.335356+00:00"
+}

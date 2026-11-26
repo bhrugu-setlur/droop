@@ -1,0 +1,15 @@
+{
+  "format": "powerscope-readiness-build-handoff-v1",
+  "created_at_utc": "2026-09-05T14:42:08.163662+00:00",
+  "implementation_commit": "93ba3878f8f58c5990136543a3e652fa8ceceded",
+  "branch": "native-readiness-preparation-build",
+  "build_command": "cargo build --release --locked --offline --bin cell_current",
+  "build_elapsed_seconds": 10.743338332998974,
+  "runner_sha256": "8ee59d1447b16eebe22e2bf5a963c1a7d59c98de5752af6d37c9e47a7af3e2f3",
+  "runner_byte_len": 2118512,
+  "input_manifest_sha256": "3305537660fca7c84cbfbb3ad9e040891ebc27393614b5139f3e8f5b8d3579e4",
+  "profile_sha256": "a17b332cf764b6509a078864217671d1d3c55c15b5fcf4842fe52f6198c445da",
+  "native_execution_authorized": false,
+  "native_admission_performed": false,
+  "simulator_executed": false
+}

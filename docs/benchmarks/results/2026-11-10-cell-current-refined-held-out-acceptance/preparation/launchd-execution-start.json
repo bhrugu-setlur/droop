@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-09T23:16:06.817698+00:00",
+  "automatic_retry": false,
+  "parent_pid": 1,
+  "protocol_sha256": "b2b84ee0d001120fe6db2922bc250713bbd072930f0afdb7e4bb5b0ff4db12c5",
+  "supervisor_pid": 65802
+}

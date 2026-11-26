@@ -1,0 +1,371 @@
+{
+  "mode": "diagnostic only",
+  "runs": [
+    {
+      "name": "e52-h62.5-q3.125e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 3.125e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "1c3118c83295bd44d4efbd0ba51fe5008f0e01700b31a9de9f5e0c5a284514cb",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 18.128,
+      "resource_failure": null,
+      "deck.cir_sha256": "1c3118c83295bd44d4efbd0ba51fe5008f0e01700b31a9de9f5e0c5a284514cb",
+      "stdout.txt_sha256": "fec17129307f828470c2805cde234ca9f55965a81caa99e555040f9f208e3eca",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "e917e7b76ad65ab6c3a66ae261c368290155bad34b34f5829952243dcec07f74",
+      "samples": 303740,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h62.5-q1.5625e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 1.5625e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "9b9bda7f7d5c8eacabb4ffcd94e287957743ee9a66a1d3a357567c03e62ed14a",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 18.226,
+      "resource_failure": null,
+      "deck.cir_sha256": "9b9bda7f7d5c8eacabb4ffcd94e287957743ee9a66a1d3a357567c03e62ed14a",
+      "stdout.txt_sha256": "4ea4c4a0ac8b11aa2d7aef2b3e972f35283ca8787f6571409a726b6632803915",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "fcbddf17d75db4daba380ea29939513a04a9ddacba016e45c6f03f5ea9240d80",
+      "samples": 304225,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h31.25-q3.125e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 3.125e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "4f05871413bc1546b2f5aea7f9f6d71422ebc3c9fb88703c7d51b5298eeae49e",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 35.513,
+      "resource_failure": null,
+      "deck.cir_sha256": "4f05871413bc1546b2f5aea7f9f6d71422ebc3c9fb88703c7d51b5298eeae49e",
+      "stdout.txt_sha256": "b37422bd1f57229d2a130ba646f76ef03aff8174c616a6eab592cc8f02d8880f",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "a265b26509e72b258c3c36bbbad67723b4f52feb0265b663471840d279e74984",
+      "samples": 591440,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h31.25-q1.5625e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 1.5625e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "74ce2263b1a89ab4f22c6fbd2019b8671f8fc55e81ee654117ceb01bd1c4652c",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 35.275,
+      "resource_failure": null,
+      "deck.cir_sha256": "74ce2263b1a89ab4f22c6fbd2019b8671f8fc55e81ee654117ceb01bd1c4652c",
+      "stdout.txt_sha256": "c07c180eff6b4cfb2f294bb195fe6b072437a928a7dce9d222590ce2b829973f",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "b8876a662687145fc09d5e439a7ce1c3454c19f1988f838a79079ad46a7f9400",
+      "samples": 591691,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h62.5-q3.125e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 3.125e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "fcffabf9167ead7cb871f39a318dbcfa25c798d42e8331a1fc914bf8927ec638",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 18.411,
+      "resource_failure": null,
+      "deck.cir_sha256": "fcffabf9167ead7cb871f39a318dbcfa25c798d42e8331a1fc914bf8927ec638",
+      "stdout.txt_sha256": "11011016d6ca6c5cb1988aff6ccaa6c8851f4e4d622ca360cc5bd5c7f6c85d91",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "e157ae8535ff63401bfc27f7da9968c3a42df36366f3306f291084d002311dc8",
+      "samples": 307272,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h62.5-q1.5625e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 1.5625e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "741f834c6be6f9172c8ae743174df6fa25dce685daa6a19f831cc53922631511",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 18.322,
+      "resource_failure": null,
+      "deck.cir_sha256": "741f834c6be6f9172c8ae743174df6fa25dce685daa6a19f831cc53922631511",
+      "stdout.txt_sha256": "ffc38274a1d164ee9294800b5d9cd681f70681a3a0c1b1280e234b6396b0dc4a",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "f9331780fe60cfc7baffed6ffde167f38801ff54c861780897c3e3baa3c461aa",
+      "samples": 307877,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h31.25-q3.125e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 3.125e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "0d76eca0f64cd832a16c5f82fb5f3f5a7e9b935a32304555a5f33c891bd282cf",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 35.582,
+      "resource_failure": null,
+      "deck.cir_sha256": "0d76eca0f64cd832a16c5f82fb5f3f5a7e9b935a32304555a5f33c891bd282cf",
+      "stdout.txt_sha256": "cf21e5d67989bf4ea05d239c21e119307166ee52e7647d5a03eb26f1fb4c449b",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "c120f342b9ba086133b9b2fba5802e30a7d73bb8e192bceea74863d60e6a6b35",
+      "samples": 594847,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h31.25-q1.5625e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 1.5625e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "41f5af9066eda2f6f57be019411ee86a8f4f427faff3744b46fb0acc561de149",
+      "baseline_level": null,
+      "recorded_signals": [
+        "time",
+        "i(v_vpwr)",
+        "v(d)"
+      ],
+      "exit_code": 0,
+      "seconds": 35.591,
+      "resource_failure": null,
+      "deck.cir_sha256": "41f5af9066eda2f6f57be019411ee86a8f4f427faff3744b46fb0acc561de149",
+      "stdout.txt_sha256": "986c510205c316c686a7736e2ec7005268ace8b6f251cd4679dba466afc6f851",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "16f0749b3f5ddcf8c8e4e66a4e8a2dc84ba2f197820f42872a78bb1d60d73295",
+      "samples": 595314,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "e52-h62.5-q3.125e-23-v2.5e-07",
+        "e52-h62.5-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.1736460770198208e-06,
+      "raw_local_max_a": 1.1736460770198208e-06,
+      "raw_local_peak_s": -8.333332189817422e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q3.125e-23-v2.5e-07",
+        "e52-h31.25-q3.125e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs"
+      ],
+      "raw_full_max_a": 1.2541136467931957e-06,
+      "raw_local_max_a": 1.2541136467931957e-06,
+      "raw_local_peak_s": -8.333190333944037e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q3.125e-23-v2.5e-07",
+        "e52-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.1765357786981894e-06,
+      "raw_local_max_a": 1.1765357786981894e-06,
+      "raw_local_peak_s": -8.333332189473315e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q1.5625e-23-v2.5e-07",
+        "e52-h31.25-q3.125e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.1732642160616835e-06,
+      "raw_local_max_a": 1.1732642160616835e-06,
+      "raw_local_peak_s": -8.333332189817422e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q1.5625e-23-v2.5e-07",
+        "e52-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs"
+      ],
+      "raw_full_max_a": 9.239201655526415e-07,
+      "raw_local_max_a": 9.239201655526415e-07,
+      "raw_local_peak_s": -8.333190191409237e-12
+    },
+    {
+      "pair": [
+        "e52-h31.25-q3.125e-23-v2.5e-07",
+        "e52-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.2311372496427293e-06,
+      "raw_local_max_a": 1.2311372496427293e-06,
+      "raw_local_peak_s": -8.333190191409237e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q3.125e-23-v2.5e-07",
+        "e55-h62.5-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.9497658874122314e-06,
+      "raw_local_max_a": 1.9497658874122314e-06,
+      "raw_local_peak_s": 5.48732159203503e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q3.125e-23-v2.5e-07",
+        "e55-h31.25-q3.125e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs"
+      ],
+      "raw_full_max_a": 3.426570832638937e-06,
+      "raw_local_max_a": 3.426570832638937e-06,
+      "raw_local_peak_s": 5.487359700077105e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q3.125e-23-v2.5e-07",
+        "e55-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 3.426719507635645e-06,
+      "raw_local_max_a": 3.426719507635645e-06,
+      "raw_local_peak_s": 5.487359700077105e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q1.5625e-23-v2.5e-07",
+        "e55-h31.25-q3.125e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs",
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 3.862781667648263e-06,
+      "raw_local_max_a": 3.862781667648263e-06,
+      "raw_local_peak_s": 5.48732159203503e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q1.5625e-23-v2.5e-07",
+        "e55-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "maximum_step_fs"
+      ],
+      "raw_full_max_a": 3.8629313653455285e-06,
+      "raw_local_max_a": 3.8629313653455285e-06,
+      "raw_local_peak_s": 5.48732159203503e-12
+    },
+    {
+      "pair": [
+        "e55-h31.25-q3.125e-23-v2.5e-07",
+        "e55-h31.25-q1.5625e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.1754881293247326e-06,
+      "raw_local_max_a": 2.646737269007653e-07,
+      "raw_local_peak_s": 5.487496868351047e-12
+    }
+  ]
+}

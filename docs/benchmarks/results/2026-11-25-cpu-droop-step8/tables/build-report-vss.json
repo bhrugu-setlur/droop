@@ -1,0 +1,1209 @@
+{
+ "format": "droop-cell-char-build-v1",
+ "plan_sha256": "3e1c236a355bc8aa19510ec88a7bc36e52b9ba155b2af8f2cc4c546b0a08c296",
+ "rail": "vss",
+ "left_out": [],
+ "invalid": [],
+ "precision": [
+  {
+   "job": "c00-s0-l0-L1",
+   "worst": "averaged_current",
+   "ratio": 0.00010462108151946479,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c00-s0-l4-L1",
+   "worst": "averaged_current",
+   "ratio": 0.00010682205415621233,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c00-s4-l0-L1",
+   "worst": "averaged_current",
+   "ratio": 5.8300358973936826e-05,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c00-s4-l4-L1",
+   "worst": "averaged_current",
+   "ratio": 6.385037796347288e-05,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c01-s0-l0-L1",
+   "worst": "averaged_current",
+   "ratio": 0.00014035219821419956,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c01-s0-l4-L1",
+   "worst": "averaged_current",
+   "ratio": 0.00013953075681002468,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c01-s4-l0-L1",
+   "worst": "averaged_current",
+   "ratio": 9.400323099833103e-05,
+   "timing_status": "eligible"
+  },
+  {
+   "job": "c01-s4-l4-L1",
+   "worst": "averaged_current",
+   "ratio": 9.671974558874273e-05,
+   "timing_status": "eligible"
+  }
+ ],
+ "storage": [
+  {
+   "job": "c00-s0-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004926165981449639
+  },
+  {
+   "job": "c00-s0-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004862609161775738
+  },
+  {
+   "job": "c00-s0-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004816274193308654
+  },
+  {
+   "job": "c00-s0-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0047765295268548565
+  },
+  {
+   "job": "c00-s0-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004751663055753827
+  },
+  {
+   "job": "c00-s1-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.00442959387181118
+  },
+  {
+   "job": "c00-s1-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0043660369180491985
+  },
+  {
+   "job": "c00-s1-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004334761943495625
+  },
+  {
+   "job": "c00-s1-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004300274212749619
+  },
+  {
+   "job": "c00-s1-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004268029957420349
+  },
+  {
+   "job": "c00-s2-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.00403367039840053
+  },
+  {
+   "job": "c00-s2-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004011737719625691
+  },
+  {
+   "job": "c00-s2-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003969658628462965
+  },
+  {
+   "job": "c00-s2-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0039357612134354675
+  },
+  {
+   "job": "c00-s2-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003910055660734743
+  },
+  {
+   "job": "c00-s3-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003731508673352269
+  },
+  {
+   "job": "c00-s3-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003685619891604084
+  },
+  {
+   "job": "c00-s3-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003662684259264848
+  },
+  {
+   "job": "c00-s3-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003639946698570938
+  },
+  {
+   "job": "c00-s3-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0036135867213801126
+  },
+  {
+   "job": "c00-s4-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0034921622507265103
+  },
+  {
+   "job": "c00-s4-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003432497437827886
+  },
+  {
+   "job": "c00-s4-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0033997522729230594
+  },
+  {
+   "job": "c00-s4-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.003382158874255133
+  },
+  {
+   "job": "c00-s4-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0033536380120426515
+  },
+  {
+   "job": "c01-s0-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.007343519843744138
+  },
+  {
+   "job": "c01-s0-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.007270633116572662
+  },
+  {
+   "job": "c01-s0-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.007223094086496005
+  },
+  {
+   "job": "c01-s0-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0071911456677153695
+  },
+  {
+   "job": "c01-s0-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.007162503100113769
+  },
+  {
+   "job": "c01-s1-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.006497986332127846
+  },
+  {
+   "job": "c01-s1-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.006430508508352994
+  },
+  {
+   "job": "c01-s1-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.006387365510655185
+  },
+  {
+   "job": "c01-s1-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.006350749746098782
+  },
+  {
+   "job": "c01-s1-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.00632293506818564
+  },
+  {
+   "job": "c01-s2-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0057880147052769984
+  },
+  {
+   "job": "c01-s2-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005719396247165074
+  },
+  {
+   "job": "c01-s2-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005673936162339208
+  },
+  {
+   "job": "c01-s2-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005634252908255287
+  },
+  {
+   "job": "c01-s2-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005614399941154512
+  },
+  {
+   "job": "c01-s3-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0054232851379189834
+  },
+  {
+   "job": "c01-s3-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005359499118673985
+  },
+  {
+   "job": "c01-s3-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0053074012648341475
+  },
+  {
+   "job": "c01-s3-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.00527137976184693
+  },
+  {
+   "job": "c01-s3-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0052412241321957995
+  },
+  {
+   "job": "c01-s4-l0-L0",
+   "worst": "integrated_current",
+   "ratio": 0.0051608026438013975
+  },
+  {
+   "job": "c01-s4-l1-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005100050971335476
+  },
+  {
+   "job": "c01-s4-l2-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005052692962557506
+  },
+  {
+   "job": "c01-s4-l3-L0",
+   "worst": "integrated_current",
+   "ratio": 0.005011926112175441
+  },
+  {
+   "job": "c01-s4-l4-L0",
+   "worst": "integrated_current",
+   "ratio": 0.004984993794106433
+  }
+ ],
+ "grid_density": [
+  {
+   "class": 0,
+   "point": [
+    0,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.006922547618790184,
+    "excess_energy": 0.006922547377912088,
+    "integrated_current": 0.08594928150364994,
+    "averaged_current": 0.042012748360611835,
+    "initial_quiescent": 1.1698263454149047e-08,
+    "final_quiescent": 1.161392579134894e-07,
+    "timing": 0.2728653787500549
+   },
+   "worst": "timing",
+   "ratio": 0.2728653787500549,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    0,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.005102608739623931,
+    "excess_energy": 0.005102609010243402,
+    "integrated_current": 0.06440264031283799,
+    "averaged_current": 0.026984624937319686,
+    "initial_quiescent": 3.580292275350062e-09,
+    "final_quiescent": 1.2932270135831177e-07,
+    "timing": 0.20352289634973836
+   },
+   "worst": "timing",
+   "ratio": 0.20352289634973836,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    0,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.003874504403834981,
+    "excess_energy": 0.003874504204279746,
+    "integrated_current": 0.050304025622246604,
+    "averaged_current": 0.018276743428954984,
+    "initial_quiescent": 7.230445162083147e-09,
+    "final_quiescent": 9.38492041755645e-08,
+    "timing": 0.15694110194798844
+   },
+   "worst": "timing",
+   "ratio": 0.15694110194798844,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    1,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.00825409116561719,
+    "excess_energy": 0.008254091161257247,
+    "integrated_current": 0.2785130110553752,
+    "averaged_current": 0.5269105338916209,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 2.0384165823222688e-09,
+    "timing": 0.04091224447011029
+   },
+   "worst": "averaged_current",
+   "ratio": 0.5269105338916209,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    1,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.0013573321258293566,
+    "excess_energy": 0.0013573323624819205,
+    "integrated_current": 0.34746078580083606,
+    "averaged_current": 0.5265545375247814,
+    "initial_quiescent": 1.1698263292590334e-08,
+    "final_quiescent": 1.1379791874356227e-07,
+    "timing": 0.28948966030370704
+   },
+   "worst": "averaged_current",
+   "ratio": 0.5265545375247814,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    1,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.0027478089271375863,
+    "excess_energy": 0.0027478087819071875,
+    "integrated_current": 0.32683572033095976,
+    "averaged_current": 0.5315044091117711,
+    "initial_quiescent": 3.580292275350062e-09,
+    "final_quiescent": 6.952704473932792e-08,
+    "timing": 0.22108950045404016
+   },
+   "worst": "averaged_current",
+   "ratio": 0.5315044091117711,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    1,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.003615813704886089,
+    "excess_energy": 0.003615813850571673,
+    "integrated_current": 0.3126355396764387,
+    "averaged_current": 0.5348912392518135,
+    "initial_quiescent": 7.230445136233753e-09,
+    "final_quiescent": 6.792407937991882e-08,
+    "timing": 0.17447339049295046
+   },
+   "worst": "averaged_current",
+   "ratio": 0.5348912392518135,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    1,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.007135858779589364,
+    "excess_energy": 0.007135858969644988,
+    "integrated_current": 0.269653580695453,
+    "averaged_current": 0.5387023422667154,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 9.087677628146056e-08,
+    "timing": 0.026245819234622807
+   },
+   "worst": "averaged_current",
+   "ratio": 0.5387023422667154,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    2,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.006042060233926259,
+    "excess_energy": 0.006042060203131988,
+    "integrated_current": 0.20875559922180134,
+    "averaged_current": 0.370144012163248,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 1.4376201136747717e-08,
+    "timing": 0.2303854439906208
+   },
+   "worst": "averaged_current",
+   "ratio": 0.370144012163248,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    2,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.0004329876224966265,
+    "excess_energy": 0.0004329873898226123,
+    "integrated_current": 0.278719014450932,
+    "averaged_current": 0.3678898984637066,
+    "initial_quiescent": 1.1698263331364425e-08,
+    "final_quiescent": 1.1175950216770236e-07,
+    "timing": 0.2312738438872809
+   },
+   "worst": "averaged_current",
+   "ratio": 0.3678898984637066,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    2,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.0009274207136189467,
+    "excess_energy": 0.0009274206069514768,
+    "integrated_current": 0.25925766262878797,
+    "averaged_current": 0.3721807393501873,
+    "initial_quiescent": 3.5802922818124107e-09,
+    "final_quiescent": 5.118129553073924e-08,
+    "timing": 0.2112715525504854
+   },
+   "worst": "averaged_current",
+   "ratio": 0.3721807393501873,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    2,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.0018105376786923812,
+    "excess_energy": 0.0018105375523407977,
+    "integrated_current": 0.24527756381104862,
+    "averaged_current": 0.3749936451368474,
+    "initial_quiescent": 7.230445233168981e-09,
+    "final_quiescent": 6.152483972322832e-08,
+    "timing": 0.16645865241408145
+   },
+   "worst": "averaged_current",
+   "ratio": 0.3749936451368474,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    2,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.005312472501291914,
+    "excess_energy": 0.005312472392235069,
+    "integrated_current": 0.20211818297069095,
+    "averaged_current": 0.3785051311121764,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 5.2077441519070315e-08,
+    "timing": 0.018805800019706602
+   },
+   "worst": "averaged_current",
+   "ratio": 0.3785051311121764,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    3,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.004650228260073224,
+    "excess_energy": 0.004650228267821132,
+    "integrated_current": 0.1635683591628074,
+    "averaged_current": 0.26664452734320016,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 3.616138392764292e-09,
+    "timing": 0.09045539573462337
+   },
+   "worst": "averaged_current",
+   "ratio": 0.26664452734320016,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    3,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.001462112801133207,
+    "excess_energy": 0.0014621126647671396,
+    "integrated_current": 0.22268418654693906,
+    "averaged_current": 0.2630426611272307,
+    "initial_quiescent": 1.1698263215042152e-08,
+    "final_quiescent": 6.644733177180743e-08,
+    "timing": 0.017707704192614953
+   },
+   "worst": "averaged_current",
+   "ratio": 0.2630426611272307,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    3,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.00015887297623398434,
+    "excess_energy": 0.00015887311318822281,
+    "integrated_current": 0.2151482624467743,
+    "averaged_current": 0.2670456997464466,
+    "initial_quiescent": 3.5802923852099873e-09,
+    "final_quiescent": 6.548807690459634e-08,
+    "timing": 0.1663096498703375
+   },
+   "worst": "averaged_current",
+   "ratio": 0.2670456997464466,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    3,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.0007089297162884442,
+    "excess_energy": 0.0007089296151625016,
+    "integrated_current": 0.20226123848785363,
+    "averaged_current": 0.26959603611459315,
+    "initial_quiescent": 7.230445136233753e-09,
+    "final_quiescent": 4.9515221298912466e-08,
+    "timing": 0.1598282061908436
+   },
+   "worst": "averaged_current",
+   "ratio": 0.26959603611459315,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    3,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.004150441275612597,
+    "excess_energy": 0.004150441213151449,
+    "integrated_current": 0.15903296560428323,
+    "averaged_current": 0.27305186957514893,
+    "initial_quiescent": 1.2084591761516889e-15,
+    "final_quiescent": 2.981894221412307e-08,
+    "timing": 0.014015466056977507
+   },
+   "worst": "averaged_current",
+   "ratio": 0.27305186957514893,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    4,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.005702637609250244,
+    "excess_energy": 0.005702637364142375,
+    "integrated_current": 0.08469409793845789,
+    "averaged_current": 0.06172475130492743,
+    "initial_quiescent": 1.1698263454149047e-08,
+    "final_quiescent": 1.1763493818655727e-07,
+    "timing": 0.18411476415577405
+   },
+   "worst": "timing",
+   "ratio": 0.18411476415577405,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    4,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.004381777197428811,
+    "excess_energy": 0.004381777337616514,
+    "integrated_current": 0.0631971821221641,
+    "averaged_current": 0.03969330364576739,
+    "initial_quiescent": 3.580292275350062e-09,
+    "final_quiescent": 6.705317694055482e-08,
+    "timing": 0.16765460142980254
+   },
+   "worst": "timing",
+   "ratio": 0.16765460142980254,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 0,
+   "point": [
+    4,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.003451756751962529,
+    "excess_energy": 0.00345175686830668,
+    "integrated_current": 0.04907885043664737,
+    "averaged_current": 0.02690630348963753,
+    "initial_quiescent": 7.230445162083147e-09,
+    "final_quiescent": 5.6779052517418717e-08,
+    "timing": 0.14467015901593547
+   },
+   "worst": "timing",
+   "ratio": 0.14467015901593547,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    0,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.010004946480664877,
+    "excess_energy": 0.010004946498144662,
+    "integrated_current": 0.11471898706285782,
+    "averaged_current": 0.02888996625613835,
+    "initial_quiescent": 4.2952067234770424e-10,
+    "final_quiescent": 2.7641686118944254e-09,
+    "timing": 0.43197074170958627
+   },
+   "worst": "timing",
+   "ratio": 0.43197074170958627,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    0,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.006488166705987767,
+    "excess_energy": 0.006488166679948606,
+    "integrated_current": 0.08337100640167841,
+    "averaged_current": 0.0176488202033352,
+    "initial_quiescent": 2.3521281949010044e-09,
+    "final_quiescent": 3.5404077426319006e-09,
+    "timing": 0.31171323457996114
+   },
+   "worst": "timing",
+   "ratio": 0.31171323457996114,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    0,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.004427758322650845,
+    "excess_energy": 0.004427758335998241,
+    "integrated_current": 0.0638701256058656,
+    "averaged_current": 0.011494370761836787,
+    "initial_quiescent": 3.379147265011967e-09,
+    "final_quiescent": 1.3883951931889808e-09,
+    "timing": 0.23456228271331458
+   },
+   "worst": "timing",
+   "ratio": 0.23456228271331458,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    1,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.005807219106181119,
+    "excess_energy": 0.005807219106181119,
+    "integrated_current": 0.24751643023789538,
+    "averaged_current": 0.6172482707965253,
+    "initial_quiescent": 5.62224322594636e-16,
+    "final_quiescent": 0.0,
+    "timing": 0.03378899788322553
+   },
+   "worst": "averaged_current",
+   "ratio": 0.6172482707965253,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    1,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.004806571680624259,
+    "excess_energy": 0.004806571682337265,
+    "integrated_current": 0.34368450264910727,
+    "averaged_current": 0.6174529313729008,
+    "initial_quiescent": 4.2952067234770424e-10,
+    "final_quiescent": 3.470987982972452e-10,
+    "timing": 0.4438292876011496
+   },
+   "worst": "averaged_current",
+   "ratio": 0.6174529313729008,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    1,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.0018146983903448838,
+    "excess_energy": 0.0018146983437364577,
+    "integrated_current": 0.3139645000375891,
+    "averaged_current": 0.6204750578541243,
+    "initial_quiescent": 2.3521281949010044e-09,
+    "final_quiescent": 6.670607814548875e-09,
+    "timing": 0.32407612694457616
+   },
+   "worst": "averaged_current",
+   "ratio": 0.6204750578541243,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    1,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.00011351119731740802,
+    "excess_energy": 0.00011351120384208871,
+    "integrated_current": 0.294819857157492,
+    "averaged_current": 0.6223241043099871,
+    "initial_quiescent": 3.379147265011967e-09,
+    "final_quiescent": 3.281661365719409e-10,
+    "timing": 0.24651335684980502
+   },
+   "worst": "averaged_current",
+   "ratio": 0.6223241043099871,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    1,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.004197460784647365,
+    "excess_energy": 0.004197460766767127,
+    "integrated_current": 0.2401141355397801,
+    "averaged_current": 0.62421824457412,
+    "initial_quiescent": 5.606087354607434e-16,
+    "final_quiescent": 2.7610131682735413e-09,
+    "timing": 0.01896313943975051
+   },
+   "worst": "averaged_current",
+   "ratio": 0.62421824457412,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    2,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.004485040730117719,
+    "excess_energy": 0.004485040730117719,
+    "integrated_current": 0.19000951477498385,
+    "averaged_current": 0.46828947138911053,
+    "initial_quiescent": 5.62224322594636e-16,
+    "final_quiescent": 0.0,
+    "timing": 0.025108002347151354
+   },
+   "worst": "averaged_current",
+   "ratio": 0.46828947138911053,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    2,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.005980507110941472,
+    "excess_energy": 0.005980507107938536,
+    "integrated_current": 0.2860361822911642,
+    "averaged_current": 0.46765913625283,
+    "initial_quiescent": 4.2952067234770424e-10,
+    "final_quiescent": 3.691869036434335e-10,
+    "timing": 0.4381758773311159
+   },
+   "worst": "averaged_current",
+   "ratio": 0.46765913625283,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    2,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.002955797858239593,
+    "excess_energy": 0.002955797800028508,
+    "integrated_current": 0.25706512648983926,
+    "averaged_current": 0.4705293527620248,
+    "initial_quiescent": 2.3521281949010044e-09,
+    "final_quiescent": 8.409257249655985e-09,
+    "timing": 0.32045816463135385
+   },
+   "worst": "averaged_current",
+   "ratio": 0.4705293527620248,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    2,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.0011883564415689012,
+    "excess_energy": 0.0011883564573036559,
+    "integrated_current": 0.23837638918346452,
+    "averaged_current": 0.472256236603022,
+    "initial_quiescent": 3.379147265011967e-09,
+    "final_quiescent": 1.7354939914862258e-09,
+    "timing": 0.24389354465350738
+   },
+   "worst": "averaged_current",
+   "ratio": 0.472256236603022,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    2,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.0033208659221169567,
+    "excess_energy": 0.0033208659220964423,
+    "integrated_current": 0.18411121809326345,
+    "averaged_current": 0.4741345955246055,
+    "initial_quiescent": 5.606087354607434e-16,
+    "final_quiescent": 3.1554436208840472e-12,
+    "timing": 0.01421820369091524
+   },
+   "worst": "averaged_current",
+   "ratio": 0.4741345955246055,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    3,
+    0
+   ],
+   "ratios": {
+    "total_energy": 0.0035514316671218637,
+    "excess_energy": 0.0035514316671218637,
+    "integrated_current": 0.16382524925003394,
+    "averaged_current": 0.36170322757368845,
+    "initial_quiescent": 5.62224322594636e-16,
+    "final_quiescent": 0.0,
+    "timing": 0.019419721105997212
+   },
+   "worst": "averaged_current",
+   "ratio": 0.36170322757368845,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    3,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.006759585276904393,
+    "excess_energy": 0.006759585283290751,
+    "integrated_current": 0.2601308771326222,
+    "averaged_current": 0.36148161073287266,
+    "initial_quiescent": 4.2952067234770424e-10,
+    "final_quiescent": 1.0507627257543877e-09,
+    "timing": 0.4331199574413268
+   },
+   "worst": "timing",
+   "ratio": 0.4331199574413268,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    3,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.003750183181691441,
+    "excess_energy": 0.003750183128935479,
+    "integrated_current": 0.2314765990594398,
+    "averaged_current": 0.3649274083599084,
+    "initial_quiescent": 2.3521281949010044e-09,
+    "final_quiescent": 7.547821141154641e-09,
+    "timing": 0.31730778908360247
+   },
+   "worst": "averaged_current",
+   "ratio": 0.3649274083599084,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    3,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.0019555761887035416,
+    "excess_energy": 0.0019555762018479248,
+    "integrated_current": 0.21299278525995763,
+    "averaged_current": 0.36699772080373866,
+    "initial_quiescent": 3.379147265011967e-09,
+    "final_quiescent": 1.331597208013068e-09,
+    "timing": 0.2416919452776103
+   },
+   "worst": "averaged_current",
+   "ratio": 0.36699772080373866,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    3,
+    4
+   ],
+   "ratios": {
+    "total_energy": 0.002682330121586204,
+    "excess_energy": 0.002682330117284741,
+    "integrated_current": 0.1588611801354073,
+    "averaged_current": 0.36915502296606745,
+    "initial_quiescent": 5.606087354607434e-16,
+    "final_quiescent": 6.594877167647659e-10,
+    "timing": 0.011079495503116531
+   },
+   "worst": "averaged_current",
+   "ratio": 0.36915502296606745,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    4,
+    1
+   ],
+   "ratios": {
+    "total_energy": 0.00995528930186234,
+    "excess_energy": 0.009955289317490972,
+    "integrated_current": 0.11468199681355085,
+    "averaged_current": 0.0414382035319437,
+    "initial_quiescent": 4.2952067234770424e-10,
+    "final_quiescent": 2.4391579189433685e-09,
+    "timing": 0.42156025807712943
+   },
+   "worst": "timing",
+   "ratio": 0.42156025807712943,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    4,
+    2
+   ],
+   "ratios": {
+    "total_energy": 0.006810912733328452,
+    "excess_energy": 0.006810912691906481,
+    "integrated_current": 0.0827424788162881,
+    "averaged_current": 0.025341173985571976,
+    "initial_quiescent": 2.3521281949010044e-09,
+    "final_quiescent": 5.806016262426647e-09,
+    "timing": 0.3080701940438747
+   },
+   "worst": "timing",
+   "ratio": 0.3080701940438747,
+   "timing_status": "eligible"
+  },
+  {
+   "class": 1,
+   "point": [
+    4,
+    3
+   ],
+   "ratios": {
+    "total_energy": 0.00485916992721014,
+    "excess_energy": 0.004859169949882365,
+    "integrated_current": 0.06271958380375599,
+    "averaged_current": 0.016515816402041136,
+    "initial_quiescent": 3.379147265011967e-09,
+    "final_quiescent": 2.7767903863779616e-09,
+    "timing": 0.23385454728569585
+   },
+   "worst": "timing",
+   "ratio": 0.23385454728569585,
+   "timing_status": "eligible"
+  }
+ ],
+ "classes": [
+  {
+   "id": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "complete": true,
+   "charge_per_point_c": [
+    [
+     4.689950365960246e-14,
+     4.7244149201578265e-14,
+     4.7523385340986633e-14,
+     4.775412325369543e-14,
+     4.794785677431195e-14
+    ],
+    [
+     4.675369849005338e-14,
+     4.7098349018836727e-14,
+     4.7380823518390426e-14,
+     4.761658893542021e-14,
+     4.7816296907672e-14
+    ],
+    [
+     4.668507449635616e-14,
+     4.702760552945056e-14,
+     4.7311003594915544e-14,
+     4.754949301460892e-14,
+     4.775297851981469e-14
+    ],
+    [
+     4.6672864809786476e-14,
+     4.701202465972719e-14,
+     4.729489042262838e-14,
+     4.7534602494252014e-14,
+     4.7740396969964864e-14
+    ],
+    [
+     4.670406263391008e-14,
+     4.7039087469348915e-14,
+     4.732046340207125e-14,
+     4.756037015129423e-14,
+     4.776744381990217e-14
+    ]
+   ]
+  },
+  {
+   "id": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "complete": true,
+   "charge_per_point_c": [
+    [
+     1.520758543795426e-14,
+     1.532082412685304e-14,
+     1.5403406266069835e-14,
+     1.54660005973648e-14,
+     1.551489909910932e-14
+    ],
+    [
+     1.5115407662892387e-14,
+     1.523389073864648e-14,
+     1.5321572851731863e-14,
+     1.5388806560930217e-14,
+     1.5441830564872643e-14
+    ],
+    [
+     1.5040785436399537e-14,
+     1.5162970560474484e-14,
+     1.5254496944478565e-14,
+     1.5325374601455545e-14,
+     1.5381725219086207e-14
+    ],
+    [
+     1.4979654802456127e-14,
+     1.5104495668945864e-14,
+     1.5198974328891225e-14,
+     1.527275927657555e-14,
+     1.5331835917919632e-14
+    ],
+    [
+     1.4929163921924557e-14,
+     1.5055918770353017e-14,
+     1.5152696667517056e-14,
+     1.5228833999615853e-14,
+     1.5290171557303308e-14
+    ]
+   ]
+  }
+ ],
+ "summary": {
+  "invalid_traces": 0,
+  "precision_worst_ratio": 0.00014035219821419956,
+  "precision_limit": 0.1,
+  "storage_worst_ratio": 0.007343519843744138,
+  "storage_limit": 0.1,
+  "grid_density_worst_ratio": 0.62421824457412,
+  "grid_density_limit": 1.0,
+  "grid_density_failures": 0,
+  "unresolved_timing": 0,
+  "complete_classes": 2,
+  "classes": 2,
+  "left_out_classes": 0
+ }
+}

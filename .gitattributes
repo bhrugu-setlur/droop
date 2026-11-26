@@ -1,0 +1,14 @@
+# Preserve exact simulator output bytes, including native trailing whitespace.
+docs/benchmarks/results/2026-09-05-cell-current-native-readiness-r2-3/trace.raw.txt -text -diff
+docs/benchmarks/results/2026-09-05-cell-current-native-readiness-r2-3/invocations/readiness/event-00-calibration-slew-1-load-1/level-0.stdout.txt -text -diff
+docs/benchmarks/results/2026-09-05-cell-current-native-readiness-r2-4/invocations/readiness/*/*.stdout.txt -text -diff
+docs/benchmarks/results/2026-09-05-cell-current-native-readiness-r2-5/invocations/readiness/*/*.stdout.txt -text -diff
+fixtures/cell-current/ngspice-47-r2-settling-trace.raw.txt -text -diff
+
+# Retained diagnostic evidence must keep exact simulator and source bytes.
+docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/** -text -whitespace
+docs/benchmarks/results/2026-11-10-cell-current-refined-held-out-acceptance/** -text -whitespace
+docs/benchmarks/results/2026-11-10-grid-delivery-1/** -text -whitespace
+
+# Evidence logs restored on November 25, 2026 keep the bytes their archives' hash indexes record.
+docs/benchmarks/results/**/*.log -text -whitespace

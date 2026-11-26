@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "status": "proposed-not-approved",
+  "parent_archive_seal_sha256": "c58644b4d3d518aee602f7ea5fba3c8c05f3cd29d90b93fb360740eceeaaa5ae",
+  "base_precision_profile_sha256": "6707dedbaf8b55040e3c7f6faa6db69358f0b651c17d83c6cb657c7f79a86ff3",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "ordered_coordinates": [
+    [
+      28,
+      3,
+      0
+    ],
+    [
+      34,
+      1,
+      1
+    ],
+    [
+      34,
+      2,
+      1
+    ],
+    [
+      34,
+      2,
+      2
+    ]
+  ],
+  "ordered_arms": [
+    "mux-charge-half-clock-62p5fs",
+    "mux-charge-quarter-clock-125fs"
+  ],
+  "settings": {
+    "mux-charge-half-clock-62p5fs": {
+      "mux_charge_tolerance_all_roles_levels_c": 4e-22,
+      "mux_voltage_tolerances_v": [
+        1e-06,
+        5e-07,
+        2.5e-07
+      ],
+      "clock_voltage_tolerances_v": [
+        1.25e-07,
+        6.25e-08,
+        3.125e-08
+      ],
+      "clock_auxiliary_source_spacing_s": 6.25e-14,
+      "clock_charge_tolerance_c": 4e-20,
+      "transient_iterations_all_cells": 1000000
+    },
+    "mux-charge-quarter-clock-125fs": {
+      "mux_charge_tolerance_all_roles_levels_c": 2e-22,
+      "mux_voltage_tolerances_v": [
+        1e-06,
+        5e-07,
+        2.5e-07
+      ],
+      "clock_voltage_tolerances_v": [
+        1.25e-07,
+        6.25e-08,
+        3.125e-08
+      ],
+      "clock_auxiliary_source_spacing_s": 1.25e-13,
+      "clock_charge_tolerance_c": 4e-20,
+      "transient_iterations_all_cells": 1000000
+    }
+  },
+  "profile_identities": {
+    "mux-charge-half-clock-62p5fs": {
+      "sha256": "4641a35024244f986770229af58a105d7992e70d1d2557b5405ef977cfddf2df",
+      "byte_len": 4152315,
+      "currently_admitted": false
+    },
+    "mux-charge-quarter-clock-125fs": {
+      "sha256": "041aa6f64e0feba7dc84d59ecc35d5b29e23b9a8e52c62d43ecb82846a2c659f",
+      "byte_len": 4152317,
+      "currently_admitted": false
+    }
+  },
+  "deck_matrix_sha256": "f05bb987a9b73fd6414295c68f4fbc279adabfbc31ea58798749703acf46f522",
+  "conditions_per_arm": 4,
+  "requests_per_arm": 36,
+  "distinct_decks_per_arm": 30,
+  "within_arm_aliases_on_complete_arm": 6,
+  "maximum_native_calls": 60,
+  "resources_per_arm": {
+    "workers": 4,
+    "child_wall_timeout_s": 120,
+    "whole_runner_wall_timeout_s": 1800,
+    "raw_byte_cap": 33554432,
+    "maximum_samples": 1000000,
+    "stream_case_terminal_byte_cap": 1048576,
+    "attempt_byte_cap": 4294967296,
+    "required_free_bytes": 35366371328
+  },
+  "retries": false,
+  "prior_or_cross_arm_reuse": false,
+  "runtime_overrides": false,
+  "acceptance_gates_changed": false,
+  "physical_inputs_changed": false,
+  "comparison_algorithm_changed": false,
+  "full_calibration_authorized": false,
+  "replacement_qualification_authorized": false,
+  "held_out_authorized": false,
+  "claims": "unvalidated hypotheses; all four conditions and unchanged numerical/resource gates must pass in one exact arm",
+  "native_launch_prerequisites": [
+    "explicit amendment approval",
+    "guarded implementation and focused/full checks",
+    "actual independent code and measurement reviews",
+    "clean identified build and exact exporter reproducing every frozen deck",
+    "actual version-2 binding, READY, source/tool/provenance/power/disk checks and unused labels",
+    "active supervision through every scientific terminal and independent preservation review"
+  ]
+}

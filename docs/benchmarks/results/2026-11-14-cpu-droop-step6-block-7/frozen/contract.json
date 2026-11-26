@@ -1,0 +1,67 @@
+{
+ "format": "droop-step6-contract-v1",
+ "design": "docs/development/cpu-droop-step6-design.md",
+ "tool_commit": "8da6ab338f6f52d0e02739cd8cec2f1240549cd6",
+ "calibration_edge": "edge-0355-rise",
+ "edges": [
+  "edge-0230-fall",
+  "edge-0159-rise"
+ ],
+ "sha256": {
+  "block.json": "e6335a79f7063f450d4a1fbeeb0293bf781889a3fff7915d3d18305242615163",
+  "grid.sp": "50807de5904638b95d14fc860bc953d842dfa065916f601583986836999dbc2f",
+  "grid-cut.sp": "b38d7238226c036a15223a0d30d7c78311680a09fef64ed20187640b87a84322",
+  "nodes.json": "467b5f75cde87635fc0e33b36d1f45e750ee9fe232dc0b03f1749b6b232c6817",
+  "sources/hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+  "sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice": "80812164ffa70bdba0d1723455607dd4eb4db31df8d3230580dfc3aab2dde87c",
+  "sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+  "sources/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+  "sources/hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice": "50e6740d3fec5a66844946f12be71a5c4b2f2c737cc050774f4da855e488092b",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+  "edge-0230-fall/L0/deck.cir": "69f87677f3c29318887cc39f19f750b94f4a894f4c73de1355d91d5f6781b4b6",
+  "edge-0230-fall/L1/deck.cir": "89a8be7734c4d607871aa6a495d56be33c523659e0c1aec6565f0d4510009f4b",
+  "edge-0230-fall/droop.json": "cb9550f443a0ee07995d6b1ed248ac9bef0b3c4f1d08eb68f46924034edfb86d",
+  "edge-0230-fall/droop-events.json": "bdf08c9b95374ecd28b31c51b5ee98debb4a5e78080f098a8f78cb2cf171c0fb",
+  "edge-0230-fall/expected-outputs.json": "31c7de2cf667e8ba9fac4d7c1189d4ab95398b6bf136d35b4565d2a40ad7d6a1",
+  "edge-0159-rise/L0/deck.cir": "1e28463e0037495eca57d41fc00c0b284201f7bbf52df352e9cb1c21128c0b1d",
+  "edge-0159-rise/L1/deck.cir": "7ae4b6a92f58c382e40faa87d5277688efb08669761050b853b646c9428cd5d3",
+  "edge-0159-rise/droop.json": "652b1f853222de7745f442e8ad669ace3751a2899c8a3ec6e8c3d4c8b4c8d56e",
+  "edge-0159-rise/droop-events.json": "48ae58f98c1bf8c8dc57481560d5c685be860d5f452157842a2a277883d4c0b5",
+  "edge-0159-rise/expected-outputs.json": "3df42cd56660c639c8fa0555f565d2d9dcfc992783121ebf14750b83b8954e87"
+ },
+ "solver_binary_sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996",
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ },
+ "levels": {
+  "0": {
+   "reltol": 1e-05,
+   "step_s": 5e-12
+  },
+  "1": {
+   "reltol": 1e-06,
+   "step_s": 2.5e-12
+  }
+ },
+ "limits": {
+  "block_dip_share": 0.1,
+  "node_dip_share": 0.1,
+  "node_dip_floor_v": 0.0002,
+  "peak_time_s": 5e-11
+ },
+ "rules": [
+  "Each frozen edge runs once at levels 0 and 1 (no retries, no resume).",
+  "An edge is invalid if ngspice fails, a cell output is not at its expected level 1 ns before the edge or at the end of the window, or level 1 differs from level 0 by more than 0.1 of any limit.",
+  "A valid edge passes when every ratio of Droop against ngspice level 0 is at most 1.0.",
+  "Outcome: PASS if every edge is valid and passes; FAIL if any valid edge fails; otherwise INVALID."
+ ]
+}

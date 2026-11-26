@@ -1,0 +1,61 @@
+{
+  "format": "powerscope-actual-refined-drawn-acceptance-grant-publication-v1",
+  "contract_sha256": "cc5d6dea0c830b1886bbbfc4d1a425fd685213e6e2b3fc77abfdfbf275b900b1",
+  "grant_sha256": "81786bb3324c7fbbcb0cbff982474dc924209d4b3122733873b9f3faf35df041",
+  "records_appended": 10,
+  "existing_records_unchanged": 73,
+  "new_consumption_markers_written": false,
+  "native_references_generated": 0,
+  "published_records": [
+    {
+      "name": "41c2c09f6bcb278325a31d9ca154c3e9f4b2e540138822404d74e0ba2ad70811.json",
+      "sha256": "41c2c09f6bcb278325a31d9ca154c3e9f4b2e540138822404d74e0ba2ad70811",
+      "byte_len": 4508
+    },
+    {
+      "name": "425debd52da8fd2402498fbba8d17e4e03bc063122127e3035634c201570fb46.json",
+      "sha256": "425debd52da8fd2402498fbba8d17e4e03bc063122127e3035634c201570fb46",
+      "byte_len": 250
+    },
+    {
+      "name": "5aa57ce861b6797800c0ccb2d51bc2da9f63e027a12986bf0fe40e003a25a837.json",
+      "sha256": "5aa57ce861b6797800c0ccb2d51bc2da9f63e027a12986bf0fe40e003a25a837",
+      "byte_len": 4279
+    },
+    {
+      "name": "97596076ef56a8e8e5d9db7237df44cb6162a5dcdce301537652c21e2c6c0f5c.json",
+      "sha256": "97596076ef56a8e8e5d9db7237df44cb6162a5dcdce301537652c21e2c6c0f5c",
+      "byte_len": 541
+    },
+    {
+      "name": "a4548e18c8509de6bf11e2bd30525e63a3c4648f528ab89d4d8f172560d938ff.json",
+      "sha256": "a4548e18c8509de6bf11e2bd30525e63a3c4648f528ab89d4d8f172560d938ff",
+      "byte_len": 7450
+    },
+    {
+      "name": "b5f1ad4ede7162c4ac8ae81ea54b98fc0c420fd4dfda0d52f7bd5edc71fc8356.json",
+      "sha256": "b5f1ad4ede7162c4ac8ae81ea54b98fc0c420fd4dfda0d52f7bd5edc71fc8356",
+      "byte_len": 4728
+    },
+    {
+      "name": "c0f3309ec607fca1a230f25fdce40202e9cd915957e4d30d5135cdad3bce351e.json",
+      "sha256": "c0f3309ec607fca1a230f25fdce40202e9cd915957e4d30d5135cdad3bce351e",
+      "byte_len": 19958
+    },
+    {
+      "name": "f26a1454ac526e5bea387c805eefbc0383cf6e04662538fcd6460627ffa8b566.json",
+      "sha256": "f26a1454ac526e5bea387c805eefbc0383cf6e04662538fcd6460627ffa8b566",
+      "byte_len": 326
+    },
+    {
+      "name": "ff240da3145048306ae70f833ea3d980e0302190282c465b7254e4257576e775.json",
+      "sha256": "ff240da3145048306ae70f833ea3d980e0302190282c465b7254e4257576e775",
+      "byte_len": 16527
+    },
+    {
+      "name": "cc5d6dea0c830b1886bbbfc4d1a425fd685213e6e2b3fc77abfdfbf275b900b1.grant.json",
+      "sha256": "81786bb3324c7fbbcb0cbff982474dc924209d4b3122733873b9f3faf35df041",
+      "byte_len": 1203
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "e55-h62.5-q1.25e-22-v2.5e-07",
+  "event": 55,
+  "slew": 0,
+  "load": 2,
+  "maximum_step_fs": 62.5,
+  "charge_tolerance_c": 1.25e-22,
+  "voltage_tolerance_v": 2.5e-07,
+  "deck_sha256": "060c7b30fa828bde3fc2346567ac55464c129ef0cfe6ac302fac068bf033cd6b",
+  "baseline_level": null,
+  "exit_code": 0,
+  "seconds": 18.475,
+  "resource_failure": null,
+  "deck.cir_sha256": "060c7b30fa828bde3fc2346567ac55464c129ef0cfe6ac302fac068bf033cd6b",
+  "stdout.txt_sha256": "c81599233de7608070adff94de0800d72a72f37792f0242bff7fe52fb2d94c99",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "trace.raw_sha256": "25268a35013c952fc51d858180978f7fd2661323af6ee786db89b923ccd85a4a"
+}

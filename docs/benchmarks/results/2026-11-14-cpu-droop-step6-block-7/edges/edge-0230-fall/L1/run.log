@@ -1,0 +1,515 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop step 6 block: transistor-level cells on the reduced vdd grid
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+itermnode_li1_101200_440640                1.8
+itermnode_li1_105800_435200                1.8
+itermnode_li1_113160_402560                1.8
+itermnode_li1_113620_386240                1.8
+itermnode_li1_114540_418880                1.8
+itermnode_li1_114540_456960                1.8
+itermnode_li1_115460_391680                1.8
+itermnode_li1_115920_462400                1.8
+itermnode_li1_116840_462400                1.8
+itermnode_li1_118680_413440                1.8
+itermnode_li1_119370_413440                1.8
+itermnode_li1_119600_440640                1.8
+itermnode_li1_120060_397120                1.8
+itermnode_li1_120060_402560                1.8
+itermnode_li1_120060_435200                1.8
+itermnode_li1_120520_386240                1.8
+itermnode_li1_120980_408000                1.8
+itermnode_li1_121440_408000                1.8
+itermnode_li1_121900_391680                1.8
+itermnode_li1_122360_462400                1.8
+itermnode_li1_123280_418880                1.8
+itermnode_li1_125120_435200                1.8
+itermnode_li1_127420_446080                1.8
+itermnode_li1_129720_440640                1.8
+itermnode_li1_130180_440640                1.8
+itermnode_li1_130640_462400                1.8
+itermnode_li1_134780_456960                1.8
+itermnode_li1_56580_413440                 1.8
+itermnode_li1_59340_440640                 1.8
+itermnode_li1_60720_408000                 1.8
+itermnode_li1_67850_402560                 1.8
+itermnode_li1_71760_397120                 1.8
+itermnode_li1_75440_462400                 1.8
+itermnode_li1_76360_424320                 1.8
+itermnode_li1_76820_391680                 1.8
+itermnode_li1_77740_429760                 1.8
+itermnode_li1_78430_451520                 1.8
+itermnode_li1_78660_386240                 1.8
+itermnode_li1_80040_429760                 1.8
+itermnode_li1_81420_386240                 1.8
+itermnode_li1_81420_435200                 1.8
+itermnode_li1_82340_456960                 1.8
+itermnode_li1_82800_397120                 1.8
+itermnode_li1_83720_413440                 1.8
+itermnode_li1_85560_408000                 1.8
+itermnode_li1_85560_424320                 1.8
+itermnode_li1_86480_391680                 1.8
+itermnode_li1_90160_408000                 1.8
+itermnode_li1_91540_440640                 1.8
+itermnode_li1_92000_413440                 1.8
+itermnode_li1_92460_446080                 1.8
+itermnode_li1_93380_413440                 1.8
+itermnode_li1_96140_418880                 1.8
+itermnode_li1_96140_424320                 1.8
+itermnode_li1_96140_446080                 1.8
+itermnode_li1_96140_462400                 1.8
+itermnode_li1_97060_435200                 1.8
+node_supply_0_0                            1.8
+in_u0_a1                                     0
+out_u0_x                           2.67658e-09
+in_u0_a0                                     0
+in_u0_s1                                   1.8
+in_u0_s0                                   1.8
+in_u0_a3                                     0
+in_u0_a2                                     0
+in_u1_a1                                     0
+out_u1_x                           2.67658e-09
+in_u1_a0                                     0
+in_u1_s1                                   1.8
+in_u1_s0                                   1.8
+in_u1_a3                                     0
+in_u1_a2                                     0
+in_u2_a1                                     0
+out_u2_x                           2.67658e-09
+in_u2_a0                                     0
+in_u2_s1                                   1.8
+in_u2_s0                                   1.8
+in_u2_a3                                     0
+in_u2_a2                                     0
+in_u3_a1                                     0
+out_u3_x                           2.67658e-09
+in_u3_a0                                     0
+in_u3_s1                                   1.8
+in_u3_s0                                   1.8
+in_u3_a3                                     0
+in_u3_a2                                     0
+in_u4_a1                                     0
+out_u4_x                           2.67658e-09
+in_u4_a0                                     0
+in_u4_s1                                   1.8
+in_u4_s0                                   1.8
+in_u4_a3                                     0
+in_u4_a2                                     0
+in_u5_a1                                     0
+out_u5_x                           2.67658e-09
+in_u5_a0                                     0
+in_u5_s1                                   1.8
+in_u5_s0                                   1.8
+in_u5_a3                                     0
+in_u5_a2                                     0
+in_u6_a1                                     0
+out_u6_x                           2.67658e-09
+in_u6_a0                                     0
+in_u6_s1                                   1.8
+in_u6_s0                                   1.8
+in_u6_a3                                     0
+in_u6_a2                                     0
+in_u7_a1                                     0
+out_u7_x                           2.67658e-09
+in_u7_a0                                     0
+in_u7_s1                                   1.8
+in_u7_s0                                   1.8
+in_u7_a3                                     0
+in_u7_a2                                     0
+in_u8_a1                                     0
+out_u8_x                           2.67658e-09
+in_u8_a0                                     0
+in_u8_s1                                   1.8
+in_u8_s0                                   1.8
+in_u8_a3                                     0
+in_u8_a2                                     0
+in_u9_a1                                     0
+out_u9_x                           2.67658e-09
+in_u9_a0                                     0
+in_u9_s1                                   1.8
+in_u9_s0                                   1.8
+in_u9_a3                                     0
+in_u9_a2                                     0
+in_u10_a1                                    0
+out_u10_x                          2.67658e-09
+in_u10_a0                                    0
+in_u10_s1                                  1.8
+in_u10_s0                                  1.8
+in_u10_a3                                    0
+in_u10_a2                                    0
+in_u11_a1                                    0
+out_u11_x                          2.67658e-09
+in_u11_a0                                    0
+in_u11_s1                                  1.8
+in_u11_s0                                  1.8
+in_u11_a3                                    0
+in_u11_a2                                    0
+in_u12_a1                                    0
+out_u12_x                          2.67658e-09
+in_u12_a0                                    0
+in_u12_s1                                  1.8
+in_u12_s0                                  1.8
+in_u12_a3                                    0
+in_u12_a2                                    0
+in_u13_a1                                    0
+out_u13_x                          2.67658e-09
+in_u13_a0                                    0
+in_u13_s1                                  1.8
+in_u13_s0                                  1.8
+in_u13_a3                                    0
+in_u13_a2                                    0
+out_u14_x                                  1.8
+in_u14_a                                   1.8
+out_u15_x                                  1.8
+in_u15_a                                   1.8
+out_u16_x                                  1.8
+in_u16_a                                   1.8
+out_u17_x                                  1.8
+in_u17_a                                   1.8
+out_u18_x                                  1.8
+in_u18_a                                   1.8
+out_u19_x                                  1.8
+in_u19_a                                   1.8
+in_u20_a                                   1.8
+out_u20_x                                  1.8
+in_u21_a                                   1.8
+out_u21_x                                  1.8
+in_u22_a                                   1.8
+out_u22_x                                  1.8
+out_u23_x                                  1.8
+in_u23_a                                   1.8
+in_u24_d                                     0
+out_u24_q                          2.67658e-09
+in_u24_de                                    0
+in_u24_clk                                   0
+in_u25_d                                     0
+out_u25_q                          2.67658e-09
+in_u25_de                                    0
+in_u25_clk                                   0
+in_u26_d                                     0
+out_u26_q                          2.67658e-09
+in_u26_de                                    0
+in_u26_clk                                   0
+in_u27_d                                     0
+out_u27_q                          2.67658e-09
+in_u27_de                                    0
+in_u27_clk                                   0
+in_u28_d                                     0
+out_u28_q                          2.67658e-09
+in_u28_de                                    0
+in_u28_clk                                   0
+in_u29_d                                     0
+out_u29_q                          2.67658e-09
+in_u29_de                                    0
+in_u29_clk                                   0
+in_u30_d                                     0
+out_u30_q                          2.67658e-09
+in_u30_de                                    0
+in_u30_clk                                   0
+in_u31_d                                     0
+out_u31_q                          2.67658e-09
+in_u31_de                                    0
+in_u31_clk                                   0
+in_u32_d                                     0
+out_u32_q                          2.67658e-09
+in_u32_de                                    0
+in_u32_clk                                   0
+in_u33_d                                     0
+out_u33_q                          2.67658e-09
+in_u33_de                                    0
+in_u33_clk                                   0
+in_u34_d                                     0
+out_u34_q                          2.67658e-09
+in_u34_de                                    0
+in_u34_clk                                   0
+in_u35_d                                     0
+out_u35_q                          2.67658e-09
+in_u35_de                                    0
+in_u35_clk                                   0
+in_u36_d                                     0
+out_u36_q                          2.67658e-09
+in_u36_de                                    0
+in_u36_clk                                   0
+in_u37_d                                     0
+out_u37_q                          2.67658e-09
+in_u37_de                                    0
+in_u37_clk                                   0
+in_u38_d                                     0
+out_u38_q                          2.67658e-09
+in_u38_de                                    0
+in_u38_clk                                   0
+in_u39_d                                     0
+out_u39_q                          2.67658e-09
+in_u39_de                                    0
+in_u39_clk                                   0
+in_u40_d                                     0
+out_u40_q                          2.67658e-09
+in_u40_de                                    0
+in_u40_clk                                   0
+in_u41_d                                     0
+out_u41_q                          2.67658e-09
+in_u41_de                                    0
+in_u41_clk                                   0
+in_u42_d                                     0
+out_u42_q                          2.67658e-09
+in_u42_de                                    0
+in_u42_clk                                   0
+in_u43_d                                     0
+out_u43_q                          2.67658e-09
+in_u43_de                                    0
+in_u43_clk                                   0
+in_u44_d                                     0
+out_u44_q                          2.67658e-09
+in_u44_de                                    0
+in_u44_clk                                   0
+in_u45_d                                     0
+out_u45_q                          2.67658e-09
+in_u45_de                                    0
+in_u45_clk                                   0
+in_u46_d                                     0
+out_u46_q                          2.67658e-09
+in_u46_de                                    0
+in_u46_clk                                   0
+in_u47_d                                     0
+out_u47_q                          2.67658e-09
+in_u47_de                                    0
+in_u47_clk                                   0
+in_u48_d                                     0
+out_u48_q                          2.67658e-09
+in_u48_de                                    0
+in_u48_clk                                   0
+in_u49_d                                     0
+out_u49_q                          2.67658e-09
+in_u49_de                                    0
+in_u49_clk                                   0
+in_u50_d                                     0
+out_u50_q                          2.67658e-09
+in_u50_de                                    0
+in_u50_clk                                   0
+in_u51_d                                     0
+out_u51_q                          2.67658e-09
+in_u51_de                                    0
+in_u51_clk                                   0
+in_u52_d                                     0
+out_u52_q                          2.67658e-09
+in_u52_de                                    0
+in_u52_clk                                   0
+in_u53_d                                     0
+out_u53_q                          2.67658e-09
+in_u53_de                                    0
+in_u53_clk                                   0
+in_u54_d                                     0
+out_u54_q                          2.67658e-09
+in_u54_de                                    0
+in_u54_clk                                   0
+in_u55_d                                     0
+out_u55_q                          2.67658e-09
+in_u55_de                                    0
+in_u55_clk                                   0
+out_u56_x                          2.67658e-09
+in_u56_a                                     0
+vin_u56_a#branch                             0
+vin_u55_de#branch                            0
+vin_u55_d#branch                             0
+vin_u55_clk#branch                           0
+vin_u54_de#branch                            0
+vin_u54_d#branch                             0
+vin_u54_clk#branch                           0
+vin_u53_de#branch                            0
+vin_u53_d#branch                             0
+vin_u53_clk#branch                           0
+vin_u52_de#branch                            0
+vin_u52_d#branch                             0
+vin_u52_clk#branch                           0
+vin_u51_de#branch                            0
+vin_u51_d#branch                             0
+vin_u51_clk#branch                           0
+vin_u50_de#branch                            0
+vin_u50_d#branch                             0
+vin_u50_clk#branch                           0
+vin_u49_de#branch                            0
+vin_u49_d#branch                             0
+vin_u49_clk#branch                           0
+vin_u48_de#branch                            0
+vin_u48_d#branch                             0
+vin_u48_clk#branch                           0
+vin_u47_de#branch                            0
+vin_u47_d#branch                             0
+vin_u47_clk#branch                           0
+vin_u46_de#branch                            0
+vin_u46_d#branch                             0
+vin_u46_clk#branch                           0
+vin_u45_de#branch                            0
+vin_u45_d#branch                             0
+vin_u45_clk#branch                           0
+vin_u44_de#branch                            0
+vin_u44_d#branch                             0
+vin_u44_clk#branch                           0
+vin_u43_de#branch                            0
+vin_u43_d#branch                             0
+vin_u43_clk#branch                           0
+vin_u42_de#branch                            0
+vin_u42_d#branch                             0
+vin_u42_clk#branch                           0
+vin_u41_de#branch                            0
+vin_u41_d#branch                             0
+vin_u41_clk#branch                           0
+vin_u40_de#branch                            0
+vin_u40_d#branch                             0
+vin_u40_clk#branch                           0
+vin_u39_de#branch                            0
+vin_u39_d#branch                             0
+vin_u39_clk#branch                           0
+vin_u38_de#branch                            0
+vin_u38_d#branch                             0
+vin_u38_clk#branch                           0
+vin_u37_de#branch                            0
+vin_u37_d#branch                             0
+vin_u37_clk#branch                           0
+vin_u36_de#branch                            0
+vin_u36_d#branch                             0
+vin_u36_clk#branch                           0
+vin_u35_de#branch                            0
+vin_u35_d#branch                             0
+vin_u35_clk#branch                           0
+vin_u34_de#branch                            0
+vin_u34_d#branch                             0
+vin_u34_clk#branch                           0
+vin_u33_de#branch                            0
+vin_u33_d#branch                             0
+vin_u33_clk#branch                           0
+vin_u32_de#branch                            0
+vin_u32_d#branch                             0
+vin_u32_clk#branch                           0
+vin_u31_de#branch                            0
+vin_u31_d#branch                             0
+vin_u31_clk#branch                           0
+vin_u30_de#branch                            0
+vin_u30_d#branch                             0
+vin_u30_clk#branch                           0
+vin_u29_de#branch                            0
+vin_u29_d#branch                             0
+vin_u29_clk#branch                           0
+vin_u28_de#branch                            0
+vin_u28_d#branch                             0
+vin_u28_clk#branch                           0
+vin_u27_de#branch                            0
+vin_u27_d#branch                             0
+vin_u27_clk#branch                           0
+vin_u26_de#branch                            0
+vin_u26_d#branch                             0
+vin_u26_clk#branch                           0
+vin_u25_de#branch                            0
+vin_u25_d#branch                             0
+vin_u25_clk#branch                           0
+vin_u24_de#branch                            0
+vin_u24_d#branch                             0
+vin_u24_clk#branch                           0
+vin_u23_a#branch                             0
+vin_u22_a#branch                             0
+vin_u21_a#branch                             0
+vin_u20_a#branch                             0
+vin_u19_a#branch                             0
+vin_u18_a#branch                             0
+vin_u17_a#branch                             0
+vin_u16_a#branch                             0
+vin_u15_a#branch                             0
+vin_u14_a#branch                             0
+vin_u13_s1#branch                            0
+vin_u13_s0#branch                            0
+vin_u13_a3#branch                            0
+vin_u13_a2#branch                            0
+vin_u13_a1#branch                            0
+vin_u13_a0#branch                            0
+vin_u12_s1#branch                            0
+vin_u12_s0#branch                            0
+vin_u12_a3#branch                            0
+vin_u12_a2#branch                            0
+vin_u12_a1#branch                            0
+vin_u12_a0#branch                            0
+vin_u11_s1#branch                            0
+vin_u11_s0#branch                            0
+vin_u11_a3#branch                            0
+vin_u11_a2#branch                            0
+vin_u11_a1#branch                            0
+vin_u11_a0#branch                            0
+vin_u10_s1#branch                            0
+vin_u10_s0#branch                            0
+vin_u10_a3#branch                            0
+vin_u10_a2#branch                            0
+vin_u10_a1#branch                            0
+vin_u10_a0#branch                            0
+vin_u9_s1#branch                             0
+vin_u9_s0#branch                             0
+vin_u9_a3#branch                             0
+vin_u9_a2#branch                             0
+vin_u9_a1#branch                             0
+vin_u9_a0#branch                             0
+vin_u8_s1#branch                             0
+vin_u8_s0#branch                             0
+vin_u8_a3#branch                             0
+vin_u8_a2#branch                             0
+vin_u8_a1#branch                             0
+vin_u8_a0#branch                             0
+vin_u7_s1#branch                             0
+vin_u7_s0#branch                             0
+vin_u7_a3#branch                             0
+vin_u7_a2#branch                             0
+vin_u7_a1#branch                             0
+vin_u7_a0#branch                             0
+vin_u6_s1#branch                             0
+vin_u6_s0#branch                             0
+vin_u6_a3#branch                             0
+vin_u6_a2#branch                             0
+vin_u6_a1#branch                             0
+vin_u6_a0#branch                             0
+vin_u5_s1#branch                             0
+vin_u5_s0#branch                             0
+vin_u5_a3#branch                             0
+vin_u5_a2#branch                             0
+vin_u5_a1#branch                             0
+vin_u5_a0#branch                             0
+vin_u4_s1#branch                             0
+vin_u4_s0#branch                             0
+vin_u4_a3#branch                             0
+vin_u4_a2#branch                             0
+vin_u4_a1#branch                             0
+vin_u4_a0#branch                             0
+vin_u3_s1#branch                             0
+vin_u3_s0#branch                             0
+vin_u3_a3#branch                             0
+vin_u3_a2#branch                             0
+vin_u3_a1#branch                             0
+vin_u3_a0#branch                             0
+vin_u2_s1#branch                             0
+vin_u2_s0#branch                             0
+vin_u2_a3#branch                             0
+vin_u2_a2#branch                             0
+vin_u2_a1#branch                             0
+vin_u2_a0#branch                             0
+vin_u1_s1#branch                             0
+vin_u1_s0#branch                             0
+vin_u1_a3#branch                             0
+vin_u1_a2#branch                             0
+vin_u1_a1#branch                             0
+vin_u1_a0#branch                             0
+vin_u0_s1#branch                             0
+vin_u0_s0#branch                             0
+vin_u0_a3#branch                             0
+vin_u0_a2#branch                             0
+vin_u0_a1#branch                             0
+vin_u0_a0#branch                             0
+vsup#branch                       -1.68423e-09
+
+ Reference value :  0.00000e+00 Reference value :  5.57000e-11 Reference value :  1.35700e-10 Reference value :  2.15700e-10 Reference value :  3.08200e-10 Reference value :  3.98200e-10 Reference value :  4.80700e-10 Reference value :  5.63200e-10 Reference value :  6.15700e-10 Reference value :  6.93200e-10 Reference value :  7.50700e-10 Reference value :  8.28200e-10 Reference value :  9.10700e-10 Reference value :  9.50123e-10 Reference value :  9.57349e-10 Reference value :  9.72519e-10 Reference value :  9.78321e-10 Reference value :  9.82511e-10 Reference value :  9.83525e-10 Reference value :  9.84927e-10 Reference value :  9.89905e-10 Reference value :  9.94872e-10 Reference value :  9.97846e-10 Reference value :  1.00001e-09 Reference value :  1.00192e-09 Reference value :  1.00685e-09 Reference value :  1.01196e-09 Reference value :  1.02546e-09 Reference value :  1.05284e-09 Reference value :  1.16284e-09 Reference value :  1.26784e-09 Reference value :  1.36534e-09 Reference value :  1.46784e-09 Reference value :  1.56034e-09 Reference value :  1.57065e-09 Reference value :  1.67502e-09 Reference value :  1.78752e-09 Reference value :  1.90252e-09 Reference value :  1.91034e-09 Reference value :  1.95012e-09 Reference value :  1.96201e-09 Reference value :  1.97619e-09 Reference value :  1.98091e-09 Reference value :  1.98438e-09 Reference value :  1.98464e-09 Reference value :  1.98751e-09 Reference value :  1.99589e-09 Reference value :  2.00000e-09 Reference value :  2.00533e-09 Reference value :  2.01274e-09 Reference value :  2.01791e-09 Reference value :  2.02007e-09 Reference value :  2.02612e-09 Reference value :  2.03161e-09 Reference value :  2.03837e-09 Reference value :  2.04297e-09 Reference value :  2.04460e-09 Reference value :  2.05420e-09 Reference value :  2.05660e-09 Reference value :  2.06565e-09 Reference value :  2.08346e-09 Reference value :  2.09803e-09 Reference value :  2.16004e-09 Reference value :  2.26254e-09 Reference value :  2.37754e-09 Reference value :  2.47754e-09 Reference value :  2.56504e-09 Reference value :  2.67254e-09 Reference value :  2.78254e-09 Reference value :  2.85535e-09 Reference value :  2.95000e-09 Reference value :  2.95457e-09 Reference value :  2.97428e-09 Reference value :  2.98562e-09 Reference value :  2.98832e-09 Reference value :  2.99219e-09 Reference value :  2.99518e-09 Reference value :  3.00029e-09 Reference value :  3.01017e-09 Reference value :  3.01984e-09 Reference value :  3.03168e-09 Reference value :  3.03601e-09 Reference value :  3.03637e-09 Reference value :  3.03639e-09 Reference value :  3.03875e-09 Reference value :  3.04456e-09 Reference value :  3.05021e-09 Reference value :  3.05448e-09 Reference value :  3.06297e-09 Reference value :  3.06546e-09 Reference value :  3.06733e-09 Reference value :  3.07355e-09 Reference value :  3.07938e-09 Reference value :  3.08633e-09 Reference value :  3.10512e-09 Reference value :  3.19271e-09 Reference value :  3.28771e-09 Reference value :  3.38021e-09 Reference value :  3.49271e-09 Reference value :  3.59552e-09 Reference value :  3.68021e-09 Reference value :  3.68490e-09 Reference value :  3.69208e-09 Reference value :  3.71177e-09 Reference value :  3.72896e-09 Reference value :  3.74365e-09 Reference value :  3.76333e-09 Reference value :  3.77302e-09 Reference value :  3.78771e-09 Reference value :  3.79990e-09 Reference value :  3.81458e-09 Reference value :  3.82177e-09 Reference value :  3.83646e-09 Reference value :  3.88615e-09 Reference value :  3.93583e-09 Reference value :  3.93591e-09 Reference value :  3.95296e-09 Reference value :  3.97255e-09 Reference value :  3.98813e-09 Reference value :  3.99080e-09 Reference value :  4.00001e-09 Reference value :  4.00538e-09 Reference value :  4.00895e-09 Reference value :  4.01616e-09 Reference value :  4.02585e-09 Reference value :  4.04731e-09 Reference value :  4.13535e-09 Reference value :  4.30535e-09 Reference value :  4.46785e-09 Reference value :  4.51816e-09 Reference value :  4.67003e-09 Reference value :  4.75285e-09 Reference value :  4.77253e-09 Reference value :  4.77722e-09 Reference value :  4.77800e-09 Reference value :  4.78550e-09 Reference value :  4.79019e-09 Reference value :  4.80488e-09 Reference value :  4.82957e-09 Reference value :  4.84175e-09 Reference value :  4.84894e-09 Reference value :  4.85863e-09 Reference value :  4.87582e-09 Reference value :  4.88550e-09 Reference value :  4.89269e-09 Reference value :  4.90488e-09 Reference value :  4.91207e-09 Reference value :  4.92425e-09 Reference value :  4.93144e-09 Reference value :  4.95263e-09 Reference value :  4.97072e-09 Reference value :  4.97953e-09 Reference value :  4.98412e-09 Reference value :  4.98536e-09 Reference value :  4.99515e-09 Reference value :  5.00002e-09 Reference value :  5.00804e-09 Reference value :  5.01682e-09 Reference value :  5.01818e-09 Reference value :  5.02389e-09 Reference value :  5.03420e-09 Reference value :  5.03974e-09 Reference value :  5.04597e-09 Reference value :  5.05396e-09 Reference value :  5.07238e-09 Reference value :  5.13612e-09 Reference value :  5.29612e-09 Reference value :  5.42362e-09 Reference value :  5.55112e-09 Reference value :  5.65143e-09 Reference value :  5.67862e-09 Reference value :  5.68081e-09 Reference value :  5.83018e-09 Reference value :  5.98768e-09 Reference value :  6.15268e-09 Reference value :  6.32268e-09 Reference value :  6.47018e-09 Reference value :  6.62268e-09 Reference value :  6.77018e-09 Reference value :  6.92018e-09 Reference value :  7.07018e-09 Reference value :  7.23018e-09 Reference value :  7.39768e-09 Reference value :  7.57018e-09 Reference value :  7.74268e-09 Reference value :  7.89018e-09 Reference value :  8.05018e-09 Reference value :  8.20268e-09 Reference value :  8.21550e-09 Reference value :  8.30487e-09 Reference value :  8.45237e-09 Reference value :  8.51518e-09 Reference value :  8.52487e-09 Reference value :  8.57456e-09 Reference value :  8.61175e-09 Reference value :  8.68643e-09 Reference value :  8.71112e-09 Reference value :  8.74831e-09 Reference value :  8.76800e-09 Reference value :  8.80268e-09 Reference value :  8.84960e-09 Reference value :  8.93952e-09 Reference value :  8.96983e-09 Reference value :  9.04452e-09 Reference value :  9.04530e-09 Reference value :  9.08780e-09 Reference value :  9.10249e-09 Reference value :  9.10311e-09 Reference value :  9.26186e-09 Reference value :  9.36718e-09 Reference value :  9.48405e-09 Reference value :  9.51936e-09 Reference value :  9.54905e-09 Reference value :  9.63374e-09 Reference value :  9.63436e-09 Reference value :  9.63561e-09 Reference value :  9.64343e-09 Reference value :  9.69811e-09 Reference value :  9.74280e-09 Reference value :  9.80249e-09 Reference value :  9.88718e-09 Reference value :  9.90436e-09 Reference value :  9.92655e-09 Reference value :  1.00212e-08 Reference value :  1.00584e-08 Reference value :  1.00731e-08 Reference value :  1.00878e-08 Reference value :  1.01025e-08 Reference value :  1.01272e-08 Reference value :  1.01594e-08 Reference value :  1.01741e-08 Reference value :  1.01741e-08 Reference value :  1.01993e-08 Reference value :  1.02140e-08 Reference value :  1.02287e-08 Reference value :  1.02483e-08 Reference value :  1.03677e-08 Reference value :  1.04205e-08 Reference value :  1.04352e-08 Reference value :  1.04358e-08 Reference value :  1.04360e-08 Reference value :  1.04535e-08 Reference value :  1.04541e-08 Reference value :  1.04707e-08 Reference value :  1.04904e-08

@@ -1,0 +1,18 @@
+{
+  "reviewed_helper_identities": {
+    "archive_clone.py": "b556d94e37e2469102c06fb88f6072274033b7c9f27c4eba2feb773eb00a6b57",
+    "archive_check.py": "3af0bf8aa01ec926178f5b5a6967fe21d5045c047576000a7ce411e7e6a548ae",
+    "archive-attempt.py": "3d1aea6575c9392d16a8581f9eec7581ca5884238b398aac1c48f483b7956852",
+    "seal-archive.py": "c2d98154806d07fae24a4896895b76ef4afec7f3468d9bbb2c66b66ee0f7ac36",
+    "preflight.py": "095cbe937b30c0ed3949c6af3d1f1089f4dd5883a947453790502c4c1614b63f",
+    "run-attempt.py": "80437890a86638e2539c0a8d3bb798fd99cae8a71b956acfb4932a81740e2cbf",
+    "prepare-build.py": "995c5c3daf5169de79c0266d1a5dd9358ced4349299d064e36bd9d9d89b912c8",
+    "resume-build.py": "136ac08f38af099e3ca84d9867ad9ac1fb3bca5cd211605ed3aea131e075e035"
+  },
+  "fresh_same_filesystem_clone_passed": true,
+  "source_identity": {
+    "sha256": "c358e4ed7cc306ca6f94d1dff5617c07a025e5b95fc4a1bbc71f87e0fe50afdd",
+    "byte_len": 4151305
+  },
+  "probe_removed": true
+}

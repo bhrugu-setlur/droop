@@ -1,0 +1,339 @@
+{
+ "format": "droop-cell-char-held-out-check-v1",
+ "contract_sha256": "534432ec81095f5c6c9ddf0be0aeea8dc7e9493af52a6e8b19f664e8fa484332",
+ "checked_by": {
+  "commit": "f9acec45118959d9dd1a81f5e5b9278f4a0e2d5b",
+  "tracked_files_clean": true
+ },
+ "outcome": "PASS",
+ "passed": 8,
+ "failed": 0,
+ "invalid": 0,
+ "worst_ratio": 0.18697407258145324,
+ "points": [
+  {
+   "point": 0,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.8497952426965603e-10,
+   "load_f": 4.69049814592691e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.11831315491683819,
+   "rails": {
+    "vss": {
+     "precision_worst_ratio": 8.618765240622023e-05,
+     "ratios": {
+      "total_energy": 0.0007631315374699963,
+      "excess_energy": 0.0007631317582276585,
+      "integrated_current": 0.0914954980476184,
+      "averaged_current": 0.11831315491683819,
+      "initial_quiescent": 8.13525564761086e-09,
+      "final_quiescent": 1.0328398059877662e-07,
+      "timing": 0.04104327840040186
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.11831315491683819,
+     "reference_charge_c": 4.752381835656617e-14
+    }
+   },
+   "precision_worst_ratio": 8.618765240622023e-05,
+   "ratios": {
+    "total_energy": 0.0007631315374699963,
+    "excess_energy": 0.0007631317582276585,
+    "integrated_current": 0.0914954980476184,
+    "averaged_current": 0.11831315491683819,
+    "initial_quiescent": 8.13525564761086e-09,
+    "final_quiescent": 1.0328398059877662e-07,
+    "timing": 0.04104327840040186
+   },
+   "worst": "averaged_current",
+   "reference_charge_c": 4.752381835656617e-14
+  },
+  {
+   "point": 1,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.3692761353904344e-10,
+   "load_f": 3.1190003308795446e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.15191969626716978,
+   "rails": {
+    "vss": {
+     "precision_worst_ratio": 9.334054677210296e-05,
+     "ratios": {
+      "total_energy": 0.0003109397800955573,
+      "excess_energy": 0.0003109397407111353,
+      "integrated_current": 0.12045934280020204,
+      "averaged_current": 0.15191969626716978,
+      "initial_quiescent": 7.958289163736194e-11,
+      "final_quiescent": 1.8490899618380517e-08,
+      "timing": 0.07094323965901128
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.15191969626716978,
+     "reference_charge_c": 4.690853159965267e-14
+    }
+   },
+   "precision_worst_ratio": 9.334054677210296e-05,
+   "ratios": {
+    "total_energy": 0.0003109397800955573,
+    "excess_energy": 0.0003109397407111353,
+    "integrated_current": 0.12045934280020204,
+    "averaged_current": 0.15191969626716978,
+    "initial_quiescent": 7.958289163736194e-11,
+    "final_quiescent": 1.8490899618380517e-08,
+    "timing": 0.07094323965901128
+   },
+   "worst": "averaged_current",
+   "reference_charge_c": 4.690853159965267e-14
+  },
+  {
+   "point": 2,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.211251201984116e-10,
+   "load_f": 3.7713876854699526e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.17816342611659716,
+   "rails": {
+    "vss": {
+     "precision_worst_ratio": 9.937193935789046e-05,
+     "ratios": {
+      "total_energy": 0.0010089326367014977,
+      "excess_energy": 0.0010089325868004304,
+      "integrated_current": 0.12680249965966342,
+      "averaged_current": 0.17816342611659716,
+      "initial_quiescent": 3.557183441083328e-08,
+      "final_quiescent": 1.6471415701014726e-08,
+      "timing": 0.05477375700671939
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.17816342611659716,
+     "reference_charge_c": 4.7266556597651963e-14
+    }
+   },
+   "precision_worst_ratio": 9.937193935789046e-05,
+   "ratios": {
+    "total_energy": 0.0010089326367014977,
+    "excess_energy": 0.0010089325868004304,
+    "integrated_current": 0.12680249965966342,
+    "averaged_current": 0.17816342611659716,
+    "initial_quiescent": 3.557183441083328e-08,
+    "final_quiescent": 1.6471415701014726e-08,
+    "timing": 0.05477375700671939
+   },
+   "worst": "averaged_current",
+   "reference_charge_c": 4.7266556597651963e-14
+  },
+  {
+   "point": 3,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.7931096838392456e-10,
+   "load_f": 3.928394587346306e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.12684260033797412,
+   "rails": {
+    "vss": {
+     "precision_worst_ratio": 8.57411568004172e-05,
+     "ratios": {
+      "total_energy": 0.0001323567114421815,
+      "excess_energy": 0.00013235656910372967,
+      "integrated_current": 0.0918569607079781,
+      "averaged_current": 0.12684260033797412,
+      "initial_quiescent": 9.706267549869613e-09,
+      "final_quiescent": 6.91736350537889e-08,
+      "timing": 0.06268466652057637
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.12684260033797412,
+     "reference_charge_c": 4.723459706663305e-14
+    }
+   },
+   "precision_worst_ratio": 8.57411568004172e-05,
+   "ratios": {
+    "total_energy": 0.0001323567114421815,
+    "excess_energy": 0.00013235656910372967,
+    "integrated_current": 0.0918569607079781,
+    "averaged_current": 0.12684260033797412,
+    "initial_quiescent": 9.706267549869613e-09,
+    "final_quiescent": 6.91736350537889e-08,
+    "timing": 0.06268466652057637
+   },
+   "worst": "averaged_current",
+   "reference_charge_c": 4.723459706663305e-14
+  },
+  {
+   "point": 4,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 2.0143050357092888e-10,
+   "load_f": 1.7330064567085272e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.1416475413750901,
+   "rails": {
+    "vdd": {
+     "precision_worst_ratio": 6.778444661736095e-05,
+     "ratios": {
+      "total_energy": 5.4725045325877995e-05,
+      "excess_energy": 5.4725169803279715e-05,
+      "integrated_current": 0.05227612255247484,
+      "averaged_current": 0.057120938257916316,
+      "initial_quiescent": 4.976842081589468e-09,
+      "final_quiescent": 4.0389678347315804e-07,
+      "timing": 0.1416475413750901
+     },
+     "worst": "timing",
+     "worst_ratio": 0.1416475413750901,
+     "reference_charge_c": 3.2319555090462664e-13
+    },
+    "vss": {
+     "precision_worst_ratio": 0.00010690929143179851,
+     "ratios": {
+      "total_energy": 0.0011730411886469428,
+      "excess_energy": 0.0011730413120507482,
+      "integrated_current": 0.08407178233537296,
+      "averaged_current": 0.11036270709899802,
+      "initial_quiescent": 1.6108652751478627e-09,
+      "final_quiescent": 1.8405702640616647e-08,
+      "timing": 0.09659659775856215
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.11036270709899802,
+     "reference_charge_c": 1.5176218349537506e-14
+    }
+   }
+  },
+  {
+   "point": 5,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 2.211516803189603e-10,
+   "load_f": 2.3430205398948537e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.07092779822995192,
+   "rails": {
+    "vdd": {
+     "precision_worst_ratio": 6.310571959408012e-05,
+     "ratios": {
+      "total_energy": 1.627541487492447e-05,
+      "excess_energy": 1.627518320570606e-05,
+      "integrated_current": 0.026332761727209896,
+      "averaged_current": 0.02812980318284856,
+      "initial_quiescent": 7.701953422157641e-09,
+      "final_quiescent": 1.0097419586828951e-06,
+      "timing": 0.07092779822995192
+     },
+     "worst": "timing",
+     "worst_ratio": 0.07092779822995192,
+     "reference_charge_c": 4.3310512797374174e-13
+    },
+    "vss": {
+     "precision_worst_ratio": 0.00010191790586647845,
+     "ratios": {
+      "total_energy": 0.0004632548835101259,
+      "excess_energy": 0.00046325488013647544,
+      "integrated_current": 0.04963401974996351,
+      "averaged_current": 0.06662005771224506,
+      "initial_quiescent": 2.5769707520257234e-09,
+      "final_quiescent": 0.0,
+      "timing": 0.04714019838451729
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.06662005771224506,
+     "reference_charge_c": 1.5283260681949258e-14
+    }
+   }
+  },
+  {
+   "point": 6,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.3793962133469764e-10,
+   "load_f": 2.1257159170807364e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.18697407258145324,
+   "rails": {
+    "vdd": {
+     "precision_worst_ratio": 8.441927710314866e-05,
+     "ratios": {
+      "total_energy": 1.6202758734514885e-06,
+      "excess_energy": 1.620224650782412e-06,
+      "integrated_current": 0.03372203602651558,
+      "averaged_current": 0.06480646425327935,
+      "initial_quiescent": 4.968305096222955e-09,
+      "final_quiescent": 2.0194839173657902e-07,
+      "timing": 0.08314483346037614
+     },
+     "worst": "timing",
+     "worst_ratio": 0.08314483346037614,
+     "reference_charge_c": 3.9412640678148303e-13
+    },
+    "vss": {
+     "precision_worst_ratio": 0.0001362784795390621,
+     "ratios": {
+      "total_energy": 4.2354424690441114e-05,
+      "excess_energy": 4.235443471589124e-05,
+      "integrated_current": 0.10409915512402852,
+      "averaged_current": 0.18697407258145324,
+      "initial_quiescent": 7.729351060915314e-09,
+      "final_quiescent": 0.0,
+      "timing": 0.06811960335044519
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.18697407258145324,
+     "reference_charge_c": 1.5419403708613357e-14
+    }
+   }
+  },
+  {
+   "point": 7,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.651463275656293e-10,
+   "load_f": 2.011554155188748e-13,
+   "status": "pass",
+   "problems": [],
+   "worst_ratio": 0.12441566977100724,
+   "rails": {
+    "vdd": {
+     "precision_worst_ratio": 7.480213816277368e-05,
+     "ratios": {
+      "total_energy": 1.542370493072101e-05,
+      "excess_energy": 1.542370481376557e-05,
+      "integrated_current": 0.035626119176188346,
+      "averaged_current": 0.041208615940640285,
+      "initial_quiescent": 2.1897815338171476e-09,
+      "final_quiescent": 0.0,
+      "timing": 0.09240410238061372
+     },
+     "worst": "timing",
+     "worst_ratio": 0.09240410238061372,
+     "reference_charge_c": 3.734831551835704e-13
+    },
+    "vss": {
+     "precision_worst_ratio": 0.00011939820544218396,
+     "ratios": {
+      "total_energy": 0.00037728711257834294,
+      "excess_energy": 0.00037728715346186097,
+      "integrated_current": 0.07771124100098707,
+      "averaged_current": 0.12441566977100724,
+      "initial_quiescent": 5.164609570016599e-09,
+      "final_quiescent": 7.2985410951048e-09,
+      "timing": 0.06019252384939189
+     },
+     "worst": "averaged_current",
+     "worst_ratio": 0.12441566977100724,
+     "reference_charge_c": 1.5325249260867182e-14
+    }
+   }
+  }
+ ]
+}

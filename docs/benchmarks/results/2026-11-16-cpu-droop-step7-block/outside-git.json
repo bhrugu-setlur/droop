@@ -1,0 +1,81 @@
+{
+ "note": "Files kept in target/cpu-droop-step7-20261116 of the cell-current-inputs checkout (block-2 is the frozen run, block-1 the calibration).",
+ "files": {
+  "block-2/grid-cut.sp": {
+   "bytes": 765469,
+   "sha256": "b38d7238226c036a15223a0d30d7c78311680a09fef64ed20187640b87a84322"
+  },
+  "block-2/grid-vss-cut.sp": {
+   "bytes": 796374,
+   "sha256": "36063f5f7bbdfc7df5b1dfc01cb8175006b299b06136afea67e456a03336cfae"
+  },
+  "block-2/edge-0230-fall/L0/trace.raw": {
+   "bytes": 9693842,
+   "sha256": "a8bd77661403fd4e0cdbdac935535b6ade2238fd456fafb6d75a343537bfd403"
+  },
+  "block-2/edge-0230-fall/L1/trace.raw": {
+   "bytes": 21556339,
+   "sha256": "03fdf51812b368df3d23a4b1d242bd99e458ca30e9f84b40413840a969875439"
+  },
+  "block-2/edge-0230-fall/droop.json": {
+   "bytes": 11474341,
+   "sha256": "7516060ab69728ff43824f7954857c488e69807a8395cb9982f63867da4d33cd"
+  },
+  "block-2/edge-0230-fall/droop-vss.json": {
+   "bytes": 14052589,
+   "sha256": "6f0fcfb7855a1bb8178b033454406efc71d4f7cad225ca1390e090e33115cf2b"
+  },
+  "block-2/edge-0159-rise/L0/trace.raw": {
+   "bytes": 10991410,
+   "sha256": "36d31d3ddc8d0f9db66af9fe9f6b0876fea97dc55e2dd8e5459b85a3a2127ca4"
+  },
+  "block-2/edge-0159-rise/L1/trace.raw": {
+   "bytes": 24884883,
+   "sha256": "a08ceec7d240358fa02e47a02e82a35e52d56e3fff31968b6ed57d9a7bbb3d89"
+  },
+  "block-2/edge-0159-rise/droop.json": {
+   "bytes": 11461652,
+   "sha256": "bc9913740c46c2e0014a86e8e51faf69dfe1b2f56b375afd3fbf1f707a6465f4"
+  },
+  "block-2/edge-0159-rise/droop-vss.json": {
+   "bytes": 14075716,
+   "sha256": "1ecd79ab08b89c89055e665382f0cfaf004f3380e1d0b01e1893a5768aab6140"
+  },
+  "block-1/edge-0355-rise/L0/trace.raw": {
+   "bytes": 9304434,
+   "sha256": "0b45fea9f96f5059473f79e36e4dba9674ec9f2bd58b1729c57866afaa3e3590"
+  },
+  "block-1/edge-0355-rise/L1/trace.raw": {
+   "bytes": 20499571,
+   "sha256": "de377cb6a6d80d2e5d0d6f1d37389e57336f614106b58e4ee45a003c8023dd47"
+  },
+  "block-1/edge-0355-rise/droop.json": {
+   "bytes": 11459588,
+   "sha256": "0f88dcb33f8f8911138b6fae7187fe07f6a11829c8a358aeb97268ddc76e7ba2"
+  },
+  "block-1/edge-0355-rise/droop-vss.json": {
+   "bytes": 14106889,
+   "sha256": "2f85171c64b984c7c301695b5e09b953c515d51e95e8576b46fbb676a571a09c"
+  },
+  "estimate-5/events.json": {
+   "bytes": 244860700,
+   "sha256": "05f05dbea0b7f5b3b4df6e16b14fcc7693531025dca40a1a19453aaf6d167d2a"
+  },
+  "estimate-5/events-vss.json": {
+   "bytes": 245011020,
+   "sha256": "d4647145f108598e2575720f6d52db57011ee58e8ed523e574e410cc5f0e02d3"
+  },
+  "estimate-5/tables-vdd/tables.bin": {
+   "bytes": 552192000,
+   "sha256": "ea439081bc3f1855ddbf647ca08e9884af659d53bf6dbdaca9fe6ff69ffb12e2"
+  },
+  "estimate-5/tables-vss/tables.bin": {
+   "bytes": 908544000,
+   "sha256": "f629b002db702ed04b3c0ff7c3e0a8c2e98ba019cb5312a5b2d58667ad50961a"
+  },
+  "solver binary (target/cpu-droop-step6-20261112/cpu_droop-step6)": {
+   "bytes": 6808224,
+   "sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+  }
+ }
+}

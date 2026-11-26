@@ -1,0 +1,11 @@
+{
+ "windows": 444,
+ "events": 2255284,
+ "counts": {
+  "ground curve": 2061613,
+  "curve on VDD, class left rough on ground": 20315,
+  "rough": 193429
+ },
+ "nodes_with_capacitance": 13980,
+ "total_capacitance_f": 1.01495707e-10
+}

@@ -1,0 +1,34 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "attempt_label": "calibration-20260909-r2-14",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "53fc943aeb22f9ea58834677ecbc23a1c89276a0ed0145877f03d4c47d226962",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "numerical_fix": "Restore original approved R2 RELTOL 1e-5 and ABSTOL 1e-12 at all three levels; retain charge/timestep refinement and every comparison/pass limit. New independent review and exact version-2 run binding precede execution.",
+  "classification_fix": "Revision2 distinguishes jump candidates from steep local smooth continuation; every current/timing/charge/error bound and native setting remains unchanged. Earlier profiles retain revision1. Independent affected-contract review and exact version2runbinding remain required.",
+  "settling_fix": "Move only shared final-state observation from +4\u20135ns to +7\u20138ns within existing native window; unchanged stability/error limits, native decks, representation and resource bounds. Standing fix authority; requires actual independent review and new exact run binding.",
+  "comparison_route_fix": "Explicit revision3 uses original full-window raw maximum when <=1microamp, otherwise requires complete existing one-sided comparison. Retains all other gates and every signature reconstruction check. Actual affected-contract approval and exact version2 build binding required before native execution.",
+  "preparation_window_fix": "Move only all84 preparation and shared initial-control observation windows from [-5,-4]ns to [-3,-2]ns. Native stimulus/duration/options, error bounds and all comparison/model rules remain unchanged. Actual independent review and fresh exact run binding required.",
+  "terminal_diagnostic_fix": "Preserve a bounded JSON-quoted local terminal failure explanation while keeping portable evidence fields, process cleanup, native settings, scientific limits and exact prepared profile unchanged.",
+  "library_encoding_fix": "Derive candidate chunk encoding label from the validated model format version; preserve serialized bytes, chunk order and hashes.",
+  "temporary_output_monitor_fix": "Tolerate only NotFound for private descendants that vanish between enumeration, metadata and read_dir; preserve missing-root/other-error/unsafe-file/byte/entry/depth checks, ownership, cleanup and native/scientific settings.",
+  "unlinked_file_fix": "A regular file may report zero links during unlink. Count its observed bytes; reject link counts greater than one and include the actual count in that diagnostic. Preserve root/unsafe-file/byte/depth/entry limits, process ownership/cleanup, native settings and scientific profile.",
+  "preparation_guard_fix": "Uniform provisional 1ns quiet interval after preparation; translate preparation earlier0.9ns, preserve100ps move spacing and10ps ramps, all measured transitions/windows/options/duration/resources/numerical limits. Requires actual finalized independent review and new exact binding; no guarantee of full calibration success.",
+  "implementation_commit": "f89c207090169feaf27fbc0580d58450806c37e5",
+  "recorded_at_utc": "2026-09-09T15:00:14.702008+00:00"
+}

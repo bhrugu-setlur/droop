@@ -1,0 +1,145 @@
+{
+ "note": "Files kept in target/cpu-droop-step6-20261112 of the cell-current-inputs checkout. The accepted model (target/uneven-refined-acceptance-preparation-20261109-r1/candidate) is fingerprinted by the SHA-256 of its sorted \"path sha256\" lines.",
+ "accepted_model": {
+  "files": 2519,
+  "manifest_sha256": "a880e5027245577d66f4789fef21ffcd89bea74fe80c46ccca8d1f8bc0c9fdc1"
+ },
+ "files": {
+  "block-6/edge-0355-rise/L0/trace.raw": {
+   "bytes": 6035607,
+   "sha256": "30efd89863aa18b051c85d96622289646877a9da3c92c34ec25873011ea2576a"
+  },
+  "block-6/edge-0355-rise/L1/trace.raw": {
+   "bytes": 12963208,
+   "sha256": "d7e2e27196327daad8a02d5438b9020b0df915548df710aeaf21b7c07bdcc230"
+  },
+  "block-7/edge-0230-fall/L0/trace.raw": {
+   "bytes": 6219607,
+   "sha256": "52d5f5594c04f317e2d810dacd3419a3a77f93db7cf3993ff0e3cc986cd5c646"
+  },
+  "block-8/droop-all.json": {
+   "bytes": 21770237,
+   "sha256": "debb58c218c7ffea9053a39e0f2b8a362381c88fd6d0948694b65323c68221e8"
+  },
+  "block-8/droop-events-all.json": {
+   "bytes": 11828,
+   "sha256": "3b3a33d9f0c80ca3e934b7544aebc9e6fce7784000ef9e8ef5f2aec85f40f5dc"
+  },
+  "block-8/edge-0230-fall/L0/trace.raw": {
+   "bytes": 6198447,
+   "sha256": "37f0afc7d842af5d0aa5626a0aac6b28e50af5626d58a0dd88acb88071659ddb"
+  },
+  "block-8/edge-0230-fall/L1/trace.raw": {
+   "bytes": 13592488,
+   "sha256": "734353c77b5cb1bac7b8fb8d322e24aecf7c506a239e21e6acf3213d8ce541d5"
+  },
+  "block-8/edge-0230-fall/droop-rerun-20261114.json": {
+   "bytes": 11474302,
+   "sha256": "a451f32a74260a81b3779c5138808521ae74ff05ba87b2a92ce0017a31b5f5a2"
+  },
+  "block-8/edge-0230-fall/droop.json": {
+   "bytes": 11474301,
+   "sha256": "cb9550f443a0ee07995d6b1ed248ac9bef0b3c4f1d08eb68f46924034edfb86d"
+  },
+  "block-8/edge-0355-rise/L0/deck.cir": {
+   "bytes": 195234,
+   "sha256": "b9f30d3ef647a99ac43c5e5c0643bd0d8a67e838c7f5c127cb60ddff22ef1b2d"
+  },
+  "block-8/edge-0355-rise/L0/trace.raw": {
+   "bytes": 6035607,
+   "sha256": "0dcc3f3c4d0cc84347ba9932ca1fce5139166eec923f45ad29d8889e3671d73f"
+  },
+  "block-8/edge-0355-rise/L1/deck.cir": {
+   "bytes": 195234,
+   "sha256": "839ead12224060f7e1c23985f2a098f6d65e4c223cdebd4ec89183c569810d3c"
+  },
+  "block-8/edge-0355-rise/L1/trace.raw": {
+   "bytes": 12959528,
+   "sha256": "c1093c8b4e6699de6852df54d277caaf4e2cd2025964b4d0929d0b8bc7941d67"
+  },
+  "block-8/edge-0355-rise/droop-events.json": {
+   "bytes": 9124,
+   "sha256": "0ab7bf20064c24882887b288796a11528b4e30c488b92f3af794c79241947403"
+  },
+  "block-8/edge-0355-rise/droop-rerun-20261114.json": {
+   "bytes": 11459565,
+   "sha256": "ccccbf21982d24399b0fa74ed328d623d9e059a22da3dcde6ea3a280199a284c"
+  },
+  "block-8/edge-0355-rise/droop.json": {
+   "bytes": 11459564,
+   "sha256": "e45b48e58643a96ff48674c267e80e68a8cc0a6d1587fba6c1947133563bd9fa"
+  },
+  "block-8/edge-0355-rise/expected-outputs.json": {
+   "bytes": 2605,
+   "sha256": "3df42cd56660c639c8fa0555f565d2d9dcfc992783121ebf14750b83b8954e87"
+  },
+  "block-8/grid-cut.sp": {
+   "bytes": 765469,
+   "sha256": "b38d7238226c036a15223a0d30d7c78311680a09fef64ed20187640b87a84322"
+  },
+  "block-8/sources/hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": {
+   "bytes": 1375,
+   "sha256": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682"
+  },
+  "block-8/sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice": {
+   "bytes": 973,
+   "sha256": "80812164ffa70bdba0d1723455607dd4eb4db31df8d3230580dfc3aab2dde87c"
+  },
+  "block-8/sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": {
+   "bytes": 3504,
+   "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb"
+  },
+  "block-8/sources/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": {
+   "bytes": 3421,
+   "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f"
+  },
+  "block-8/sources/hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice": {
+   "bytes": 2837,
+   "sha256": "50e6740d3fec5a66844946f12be71a5c4b2f2c737cc050774f4da855e488092b"
+  },
+  "block-8/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": {
+   "bytes": 962,
+   "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818"
+  },
+  "block-8/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": {
+   "bytes": 66384,
+   "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130"
+  },
+  "block-8/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": {
+   "bytes": 1109307,
+   "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b"
+  },
+  "block-8/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": {
+   "bytes": 1039,
+   "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631"
+  },
+  "block-8/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": {
+   "bytes": 88134,
+   "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03"
+  },
+  "block-8/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": {
+   "bytes": 1314282,
+   "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2"
+  },
+  "cpu_droop-step6": {
+   "bytes": 6808224,
+   "sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+  },
+  "events-2/events.json": {
+   "bytes": 245015547,
+   "sha256": "8869a8c7d3d77960019098492d34daefbfca1581762d8d4a50e04191b211bc77"
+  },
+  "events-2/tables/merge-record.json": {
+   "bytes": 691,
+   "sha256": "8454829681f5733a5059da58202f193953200c8281b9b640768578653729cfe5"
+  },
+  "events-2/tables/tables.bin": {
+   "bytes": 532992000,
+   "sha256": "dbdd6ce95a5ec9491a38bd1ce05ce290a72a349d482e2f0272f73c1a749fc2a3"
+  },
+  "events-2/tables/tables.json": {
+   "bytes": 30466,
+   "sha256": "a7cbceae153dbfb57d1d8f12c5922cd4a80e9e7510f91005303892d5c6cc01c9"
+  }
+ }
+}

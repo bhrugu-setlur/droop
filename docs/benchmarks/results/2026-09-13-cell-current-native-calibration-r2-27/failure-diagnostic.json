@@ -1,0 +1,85 @@
+{
+  "method": "Unchanged offline production replay; no native invocation or altered limit.",
+  "check_log": "target/check-logs/focused-6fe8_6gh",
+  "condition_index": 247,
+  "event": 27,
+  "slew_index": 1,
+  "load_index": 1,
+  "all_nine_reference_measurement_checks_passed": true,
+  "all_three_controls_passed": true,
+  "refinement_failure": "case error: smooth current difference exceeds its inclusive budget",
+  "raw_pair_errors": [
+    [
+      1.1273623313760888e-06,
+      3.338243595329807e-19
+    ],
+    [
+      8.232029022657072e-07,
+      8.347568894359562e-20
+    ]
+  ],
+  "reconstructions": [
+    {
+      "report": {
+        "absolute_residual_charge_c": 4.434898298431288e-24,
+        "jumps": [
+          {
+            "left_a": 7.207968008619748e-10,
+            "right_a": -1.2105554019340478e-06,
+            "time_s": -6.291666666666682e-10
+          }
+        ],
+        "maximum_residual_current_a": 1.2112761989462989e-06,
+        "raw_excursions": [],
+        "signed_residual_charge_c": 4.4348876567311436e-24
+      }
+    },
+    {
+      "report": {
+        "absolute_residual_charge_c": 4.4349069949004985e-24,
+        "jumps": [
+          {
+            "left_a": 7.207993347538596e-10,
+            "right_a": -1.210555419577276e-06,
+            "time_s": -6.291666666666665e-10
+          }
+        ],
+        "maximum_residual_current_a": 1.211276219123419e-06,
+        "raw_excursions": [
+          {
+            "end_s": 3.115654542429479e-11,
+            "estimated_amplitude_a": -7.352909526599468e-07,
+            "estimation_time_s": 3.11565168625779e-11,
+            "start_s": 3.115648830086101e-11
+          }
+        ],
+        "signed_residual_charge_c": 4.4348876567311436e-24
+      }
+    },
+    {
+      "report": {
+        "absolute_residual_charge_c": 3.734226762421067e-24,
+        "jumps": [
+          {
+            "left_a": 7.208005970334084e-10,
+            "right_a": -1.210755562067494e-06,
+            "time_s": -6.291666666666665e-10
+          }
+        ],
+        "maximum_residual_current_a": 1.2114763628755409e-06,
+        "raw_excursions": [
+          {
+            "end_s": 3.11562526933048e-11,
+            "estimated_amplitude_a": -7.354896411852927e-07,
+            "estimation_time_s": 3.1156236136460965e-11,
+            "start_s": 3.115621957961713e-11
+          }
+        ],
+        "signed_residual_charge_c": 3.734227711601083e-24
+      }
+    }
+  ],
+  "coarse_dip_initial_interval_width_s": 1.469513857e-15,
+  "coarse_dip_initial_interval_change_a": -5.53452539136e-07,
+  "interpretation": "The coarse small dip starts with an interval wider than the unchanged 1 fs supplemental support, so it has no timing landmark. The middle raw excursion remains unmatched; all samples remain in the 1 microamp maximum check."
+}

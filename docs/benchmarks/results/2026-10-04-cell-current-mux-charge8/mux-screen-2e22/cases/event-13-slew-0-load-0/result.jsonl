@@ -1,0 +1,1 @@
+{"breakpoint_guard_override_s":8e-14,"charge_override_c":2e-22,"event":13,"failures":["event levels 0/1: case error: jump one-sided current difference exceeds its inclusive budget"],"load":0,"slew":0,"smooth_failure_peaks":[],"state":"invalid"}

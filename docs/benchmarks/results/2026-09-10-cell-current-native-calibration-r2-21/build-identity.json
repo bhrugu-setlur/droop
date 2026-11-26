@@ -1,0 +1,10 @@
+{
+  "implementation_commit": "3392ec9c7ad930873904e2094488ec74193e359f",
+  "runner_sha256": "00a912a6fa04ec5922f613e21d00693d63a01317a10d9be22cc6503473fbee49",
+  "runner_byte_len": 2605152,
+  "input_manifest_sha256": "079305df3531e00ff2daae499ad42e24826a5f117af325f5e591624b997a25a3",
+  "profile_sha256": "70b624bf189b2eba8ac2d2feaddaa579363c07cd7d2ae69523d29c0832c7650c",
+  "build_command": "cargo build --release --bin cell_current --offline",
+  "build_passed": true,
+  "build_duration_s": 39.27146000001812
+}

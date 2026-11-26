@@ -1,0 +1,2660 @@
+{
+  "format_version": 2,
+  "design_sha256": "7a076f803336e6d83fc5b029a0f49badce047ba5c65aba5c5b27d2790703749a",
+  "calibration_grid": "uneven_refined_v1",
+  "sources": [
+    {
+      "relative_path": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "sha256": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "sha256": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "sha256": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": [
+        "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice"
+      ]
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": [
+        "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice"
+      ]
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+      "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_pr/bb8c710ff202ac6324861b4c1c1e978bbca38d2d/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+      "upstream_commit": "bb8c710ff202ac6324861b4c1c1e978bbca38d2d",
+      "license": "Apache-2.0",
+      "include_dependencies": []
+    },
+    {
+      "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+      "upstream_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "upstream_commit": "b5dceb3c08fd30c9a1c5c0587bc6a57e0392080a",
+      "license": "unresolved",
+      "include_dependencies": [],
+      "license_assumption": {
+        "spdx_assumed": "Apache-2.0",
+        "basis": "user_assumed_with_upstream_general_statement_exact_blob_unconfirmed",
+        "display": "Apache-2.0 \u2014 user-assumed; upstream unconfirmed",
+        "authorized_on": "2026-08-29",
+        "scope": "five_cell_current_validation_only",
+        "upstream_redirect_comment_url": "https://github.com/google/skywater-pdk/issues/449#issuecomment-5465685522",
+        "upstream_issue_url": "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5",
+        "upstream_issue_status_at_review": "open_no_reply",
+        "current_upstream_lib_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+        "exact_blob_matches_current_upstream": false,
+        "contradictory_upstream_response_action": "block_future_native_work"
+      }
+    }
+  ],
+  "include_recipe": [
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+      "directive": "include",
+      "section": null
+    },
+    {
+      "relative_path": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+      "directive": "include",
+      "section": null
+    }
+  ],
+  "tt_section": "tt_025C_1v80",
+  "cells": [
+    {
+      "cell": "sky130_fd_sc_hd__inv_1",
+      "subcircuit": "sky130_fd_sc_hd__inv_1",
+      "port_order": [
+        "A",
+        "VGND",
+        "VNB",
+        "VPB",
+        "VPWR",
+        "Y"
+      ],
+      "function": "inverter_not_a",
+      "metadata_coordinates": {
+        "subcircuit": {
+          "relative_path": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+          "line": 18,
+          "column": 1
+        },
+        "port_order": {
+          "relative_path": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+          "line": 18,
+          "column": 9
+        },
+        "function": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 76975,
+          "column": 13
+        },
+        "supply_v": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 32,
+          "column": 9
+        },
+        "temperature_c": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 34,
+          "column": 9
+        },
+        "process": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 33,
+          "column": 9
+        },
+        "time_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 15,
+          "column": 5
+        },
+        "current_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 18,
+          "column": 5
+        },
+        "voltage_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 16,
+          "column": 5
+        },
+        "capacitance_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 20,
+          "column": 5
+        },
+        "rise_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 160,
+          "column": 5
+        },
+        "rise_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 162,
+          "column": 5
+        },
+        "fall_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 159,
+          "column": 5
+        },
+        "fall_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 161,
+          "column": 5
+        },
+        "legal_slew_minimum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 77008,
+          "column": 21
+        },
+        "legal_slew_maximum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 77008,
+          "column": 21
+        },
+        "legal_load_minimum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 77009,
+          "column": 21
+        },
+        "legal_load_maximum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 77009,
+          "column": 21
+        }
+      },
+      "supply_v": 1.8,
+      "temperature_c": 25.0,
+      "process": "tt",
+      "units": {
+        "time": {
+          "original_unit": "ns",
+          "si_scale": 1e-09
+        },
+        "current": {
+          "original_unit": "ma",
+          "si_scale": 0.001
+        },
+        "voltage": {
+          "original_unit": "v",
+          "si_scale": 1.0
+        },
+        "capacitance": {
+          "original_unit": "pf",
+          "si_scale": 1e-12
+        }
+      },
+      "rise_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "fall_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "legal_slew": {
+        "minimum_s": 1e-11,
+        "maximum_s": 1.5e-09
+      },
+      "legal_load": {
+        "minimum_f": 5e-16,
+        "maximum_f": 1.81284e-13
+      }
+    },
+    {
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "subcircuit": "sky130_fd_sc_hd__nand2_1",
+      "port_order": [
+        "A",
+        "B",
+        "VGND",
+        "VNB",
+        "VPB",
+        "VPWR",
+        "Y"
+      ],
+      "function": "nand2_not_a_and_b",
+      "metadata_coordinates": {
+        "subcircuit": {
+          "relative_path": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+          "line": 18,
+          "column": 1
+        },
+        "port_order": {
+          "relative_path": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+          "line": 18,
+          "column": 9
+        },
+        "function": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 89904,
+          "column": 13
+        },
+        "supply_v": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 32,
+          "column": 9
+        },
+        "temperature_c": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 34,
+          "column": 9
+        },
+        "process": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 33,
+          "column": 9
+        },
+        "time_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 15,
+          "column": 5
+        },
+        "current_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 18,
+          "column": 5
+        },
+        "voltage_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 16,
+          "column": 5
+        },
+        "capacitance_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 20,
+          "column": 5
+        },
+        "rise_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 160,
+          "column": 5
+        },
+        "rise_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 162,
+          "column": 5
+        },
+        "fall_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 159,
+          "column": 5
+        },
+        "fall_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 161,
+          "column": 5
+        },
+        "legal_slew_minimum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 89962,
+          "column": 21
+        },
+        "legal_slew_maximum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 89962,
+          "column": 21
+        },
+        "legal_load_minimum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 89963,
+          "column": 21
+        },
+        "legal_load_maximum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 89963,
+          "column": 21
+        }
+      },
+      "supply_v": 1.8,
+      "temperature_c": 25.0,
+      "process": "tt",
+      "units": {
+        "time": {
+          "original_unit": "ns",
+          "si_scale": 1e-09
+        },
+        "current": {
+          "original_unit": "ma",
+          "si_scale": 0.001
+        },
+        "voltage": {
+          "original_unit": "v",
+          "si_scale": 1.0
+        },
+        "capacitance": {
+          "original_unit": "pf",
+          "si_scale": 1e-12
+        }
+      },
+      "rise_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "fall_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "legal_slew": {
+        "minimum_s": 1e-11,
+        "maximum_s": 1.5e-09
+      },
+      "legal_load": {
+        "minimum_f": 5e-16,
+        "maximum_f": 1.66636e-13
+      }
+    },
+    {
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "subcircuit": "sky130_fd_sc_hd__mux2_2",
+      "port_order": [
+        "A0",
+        "A1",
+        "S",
+        "VGND",
+        "VNB",
+        "VPB",
+        "VPWR",
+        "X"
+      ],
+      "function": "mux2_select_a1_when_s",
+      "metadata_coordinates": {
+        "subcircuit": {
+          "relative_path": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+          "line": 18,
+          "column": 1
+        },
+        "port_order": {
+          "relative_path": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+          "line": 18,
+          "column": 9
+        },
+        "function": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 84675,
+          "column": 13
+        },
+        "supply_v": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 32,
+          "column": 9
+        },
+        "temperature_c": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 34,
+          "column": 9
+        },
+        "process": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 33,
+          "column": 9
+        },
+        "time_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 15,
+          "column": 5
+        },
+        "current_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 18,
+          "column": 5
+        },
+        "voltage_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 16,
+          "column": 5
+        },
+        "capacitance_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 20,
+          "column": 5
+        },
+        "rise_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 160,
+          "column": 5
+        },
+        "rise_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 162,
+          "column": 5
+        },
+        "fall_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 159,
+          "column": 5
+        },
+        "fall_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 161,
+          "column": 5
+        },
+        "legal_slew_minimum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 84758,
+          "column": 21
+        },
+        "legal_slew_maximum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 84758,
+          "column": 21
+        },
+        "legal_load_minimum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 84759,
+          "column": 21
+        },
+        "legal_load_maximum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 84759,
+          "column": 21
+        }
+      },
+      "supply_v": 1.8,
+      "temperature_c": 25.0,
+      "process": "tt",
+      "units": {
+        "time": {
+          "original_unit": "ns",
+          "si_scale": 1e-09
+        },
+        "current": {
+          "original_unit": "ma",
+          "si_scale": 0.001
+        },
+        "voltage": {
+          "original_unit": "v",
+          "si_scale": 1.0
+        },
+        "capacitance": {
+          "original_unit": "pf",
+          "si_scale": 1e-12
+        }
+      },
+      "rise_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "fall_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "legal_slew": {
+        "minimum_s": 1e-11,
+        "maximum_s": 1.5e-09
+      },
+      "legal_load": {
+        "minimum_f": 5e-16,
+        "maximum_f": 2.97556e-13
+      }
+    },
+    {
+      "cell": "sky130_fd_sc_hd__clkbuf_16",
+      "subcircuit": "sky130_fd_sc_hd__clkbuf_16",
+      "port_order": [
+        "A",
+        "VGND",
+        "VNB",
+        "VPB",
+        "VPWR",
+        "X"
+      ],
+      "function": "clock_buffer_a",
+      "metadata_coordinates": {
+        "subcircuit": {
+          "relative_path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+          "line": 18,
+          "column": 1
+        },
+        "port_order": {
+          "relative_path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+          "line": 18,
+          "column": 9
+        },
+        "function": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 46398,
+          "column": 13
+        },
+        "supply_v": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 32,
+          "column": 9
+        },
+        "temperature_c": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 34,
+          "column": 9
+        },
+        "process": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 33,
+          "column": 9
+        },
+        "time_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 15,
+          "column": 5
+        },
+        "current_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 18,
+          "column": 5
+        },
+        "voltage_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 16,
+          "column": 5
+        },
+        "capacitance_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 20,
+          "column": 5
+        },
+        "rise_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 160,
+          "column": 5
+        },
+        "rise_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 162,
+          "column": 5
+        },
+        "fall_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 159,
+          "column": 5
+        },
+        "fall_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 161,
+          "column": 5
+        },
+        "legal_slew_minimum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 46431,
+          "column": 21
+        },
+        "legal_slew_maximum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 46431,
+          "column": 21
+        },
+        "legal_load_minimum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 46432,
+          "column": 21
+        },
+        "legal_load_maximum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 46432,
+          "column": 21
+        }
+      },
+      "supply_v": 1.8,
+      "temperature_c": 25.0,
+      "process": "tt",
+      "units": {
+        "time": {
+          "original_unit": "ns",
+          "si_scale": 1e-09
+        },
+        "current": {
+          "original_unit": "ma",
+          "si_scale": 0.001
+        },
+        "voltage": {
+          "original_unit": "v",
+          "si_scale": 1.0
+        },
+        "capacitance": {
+          "original_unit": "pf",
+          "si_scale": 1e-12
+        }
+      },
+      "rise_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "fall_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "legal_slew": {
+        "minimum_s": 1e-11,
+        "maximum_s": 1.5e-09
+      },
+      "legal_load": {
+        "minimum_f": 5e-16,
+        "maximum_f": 1.53169e-12
+      }
+    },
+    {
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "subcircuit": "sky130_fd_sc_hd__edfxtp_1",
+      "port_order": [
+        "CLK",
+        "D",
+        "DE",
+        "VGND",
+        "VNB",
+        "VPB",
+        "VPWR",
+        "Q"
+      ],
+      "function": "enabled_dff_posedge_clk_when_de",
+      "metadata_coordinates": {
+        "subcircuit": {
+          "relative_path": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+          "line": 18,
+          "column": 1
+        },
+        "port_order": {
+          "relative_path": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+          "line": 18,
+          "column": 9
+        },
+        "function": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 68587,
+          "column": 13
+        },
+        "supply_v": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 32,
+          "column": 9
+        },
+        "temperature_c": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 34,
+          "column": 9
+        },
+        "process": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 33,
+          "column": 9
+        },
+        "time_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 15,
+          "column": 5
+        },
+        "current_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 18,
+          "column": 5
+        },
+        "voltage_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 16,
+          "column": 5
+        },
+        "capacitance_unit": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 20,
+          "column": 5
+        },
+        "rise_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 160,
+          "column": 5
+        },
+        "rise_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 162,
+          "column": 5
+        },
+        "fall_slew_low_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 159,
+          "column": 5
+        },
+        "fall_slew_high_fraction": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 161,
+          "column": 5
+        },
+        "legal_slew_minimum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 68620,
+          "column": 21
+        },
+        "legal_slew_maximum_s": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 68620,
+          "column": 21
+        },
+        "legal_load_minimum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 68621,
+          "column": 21
+        },
+        "legal_load_maximum_f": {
+          "relative_path": "orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+          "line": 68621,
+          "column": 21
+        }
+      },
+      "supply_v": 1.8,
+      "temperature_c": 25.0,
+      "process": "tt",
+      "units": {
+        "time": {
+          "original_unit": "ns",
+          "si_scale": 1e-09
+        },
+        "current": {
+          "original_unit": "ma",
+          "si_scale": 0.001
+        },
+        "voltage": {
+          "original_unit": "v",
+          "si_scale": 1.0
+        },
+        "capacitance": {
+          "original_unit": "pf",
+          "si_scale": 1e-12
+        }
+      },
+      "rise_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "fall_slew_thresholds": {
+        "low_fraction": 0.2,
+        "high_fraction": 0.8
+      },
+      "legal_slew": {
+        "minimum_s": 1e-11,
+        "maximum_s": 1.5e-09
+      },
+      "legal_load": {
+        "minimum_f": 5e-16,
+        "maximum_f": 1.71214e-13
+      }
+    }
+  ],
+  "ngspice": {
+    "executable_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+    "version": "47",
+    "build": "KLU CIDER-1.b1 XSPICE",
+    "compatibility_settings": [
+      {
+        "key": "ngbehavior",
+        "value": "hsa"
+      }
+    ]
+  },
+  "adapter_required": false,
+  "approved_adapter_sha256": {
+    "availability": "unavailable"
+  },
+  "phase_limits": {
+    "readiness": {
+      "per_child_wall_timeout_s": 30,
+      "total_attempt_wall_timeout_s": 22680,
+      "term_grace_s": 2,
+      "post_kill_reap_s": 10,
+      "per_stream_byte_cap": 1048576,
+      "raw_byte_cap": 16777216,
+      "maximum_samples": 1000000,
+      "artifact_byte_cap": 1048576,
+      "attempt_byte_cap": 17179869184,
+      "maximum_child_invocations": 756
+    },
+    "calibration": {
+      "per_child_wall_timeout_s": 600,
+      "total_attempt_wall_timeout_s": 864000,
+      "term_grace_s": 2,
+      "post_kill_reap_s": 10,
+      "per_stream_byte_cap": 262144,
+      "raw_byte_cap": 50331648,
+      "maximum_samples": 1000000,
+      "artifact_byte_cap": 262144,
+      "attempt_byte_cap": 549755813888,
+      "maximum_child_invocations": 286848
+    },
+    "acceptance": {
+      "per_child_wall_timeout_s": 30,
+      "total_attempt_wall_timeout_s": 90720,
+      "term_grace_s": 2,
+      "post_kill_reap_s": 10,
+      "per_stream_byte_cap": 1048576,
+      "raw_byte_cap": 1048576,
+      "maximum_samples": 1000000,
+      "artifact_byte_cap": 1048576,
+      "attempt_byte_cap": 1073741824,
+      "maximum_child_invocations": 3024
+    }
+  },
+  "events": [
+    {
+      "id": 0,
+      "cell": "sky130_fd_sc_hd__inv_1",
+      "changed": "a",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 1,
+      "cell": "sky130_fd_sc_hd__inv_1",
+      "changed": "a",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 2,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "a",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        },
+        {
+          "pin": "b",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 3,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "a",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        },
+        {
+          "pin": "b",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 4,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "a",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        },
+        {
+          "pin": "b",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 5,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "a",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        },
+        {
+          "pin": "b",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 6,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "b",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        },
+        {
+          "pin": "b",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 7,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "b",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        },
+        {
+          "pin": "b",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 8,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "b",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        },
+        {
+          "pin": "b",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 9,
+      "cell": "sky130_fd_sc_hd__nand2_1",
+      "changed": "b",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        },
+        {
+          "pin": "b",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 10,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 11,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 12,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 13,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 14,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 15,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 16,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 17,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a0",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 18,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 19,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 20,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 21,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 22,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 23,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 24,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 25,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "a1",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 26,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 27,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 28,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 29,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 30,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 31,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "low"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 32,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "low"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 33,
+      "cell": "sky130_fd_sc_hd__mux2_2",
+      "changed": "s",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a0",
+          "bit": "high"
+        },
+        {
+          "pin": "a1",
+          "bit": "high"
+        },
+        {
+          "pin": "s",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 34,
+      "cell": "sky130_fd_sc_hd__clkbuf_16",
+      "changed": "a",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "low"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 35,
+      "cell": "sky130_fd_sc_hd__clkbuf_16",
+      "changed": "a",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "a",
+          "bit": "high"
+        }
+      ],
+      "q_before": null
+    },
+    {
+      "id": 36,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 37,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 38,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 39,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 40,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 41,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 42,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 43,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 44,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 45,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 46,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 47,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 48,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 49,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 50,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 51,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "clk",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 52,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 53,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 54,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 55,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 56,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 57,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 58,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 59,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 60,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 61,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 62,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 63,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 64,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 65,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 66,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 67,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "d",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 68,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 69,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 70,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 71,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 72,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 73,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 74,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 75,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "rise",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "low"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 76,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 77,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 78,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 79,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "low"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 80,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 81,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "low"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    },
+    {
+      "id": 82,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "low"
+    },
+    {
+      "id": 83,
+      "cell": "sky130_fd_sc_hd__edfxtp_1",
+      "changed": "de",
+      "edge": "fall",
+      "before": [
+        {
+          "pin": "clk",
+          "bit": "high"
+        },
+        {
+          "pin": "d",
+          "bit": "high"
+        },
+        {
+          "pin": "de",
+          "bit": "high"
+        }
+      ],
+      "q_before": "high"
+    }
+  ],
+  "preparation_policy": {
+    "one_input_change": true,
+    "stable_known_binary_inputs": true,
+    "storage_preparation": "r2_section_4"
+  },
+  "native_input_recipe": {
+    "staged_source_root": "sources",
+    "scale_option": "scale=1.0u",
+    "compatibility": {
+      "command_line_key": "ngbehavior",
+      "command_line_value": "hsa"
+    },
+    "model_selection": {
+      "kind": "direct_tt_corner_sources",
+      "process": "tt",
+      "id": "direct_tt_nfet_01v8_pfet_01v8_hvt"
+    },
+    "liberty_corner": "tt_025C_1v80",
+    "adapter_required": false
+  }
+}

@@ -1,0 +1,209 @@
+#!/bin/sh
+# Narrow day-5 Docker guard. It deliberately forwards only the reviewed
+# fixture-C calls below; it is not a general Docker proxy.
+umask 077
+set -eu
+
+reject() {
+    printf '%s\n' "powerscope-day5-docker: $1" >&2
+    exit 64
+}
+
+canonical_executable() {
+    candidate=$1
+    case "$candidate" in
+        /*) ;;
+        *) return 1 ;;
+    esac
+    while [ -L "$candidate" ]; do
+        target=$(readlink "$candidate") || return 1
+        case "$target" in
+            /*) candidate=$target ;;
+            *) candidate=${candidate%/*}/$target ;;
+        esac
+    done
+    directory=${candidate%/*}
+    basename=${candidate##*/}
+    [ -n "$directory" ] || directory=/
+    canonical_directory=$(CDPATH= cd -P -- "$directory" 2>/dev/null && pwd -P) || return 1
+    candidate=$canonical_directory/$basename
+    [ -f "$candidate" ] && [ -x "$candidate" ] || return 1
+    printf '%s\n' "$candidate"
+}
+
+receipt_mode() {
+    if mode=$(stat -f '%Lp' "$1" 2>/dev/null); then
+        printf '%s\n' "$mode"
+        return 0
+    fi
+    stat -c '%a' "$1" 2>/dev/null
+}
+
+directory_identity() {
+    if identity=$(stat -f '%d:%i' "$1" 2>/dev/null); then
+        printf '%s\n' "$identity"
+        return 0
+    fi
+    stat -c '%d:%i' "$1" 2>/dev/null
+}
+
+verify_claimed_slot() {
+    [ -n "${claimed_slot_directory-}" ] || reject "internal receipt slot is missing"
+    [ -n "${claimed_slot_identity-}" ] || reject "internal receipt slot identity is missing"
+    [ -d "$claimed_slot_directory" ] && [ ! -L "$claimed_slot_directory" ] || reject "claimed receipt slot is not a real directory"
+    [ "$(receipt_mode "$claimed_slot_directory")" = 700 ] || reject "claimed receipt slot is not private"
+    current_slot_identity=$(directory_identity "$claimed_slot_directory") || reject "claimed receipt slot cannot be identified"
+    [ "$current_slot_identity" = "$claimed_slot_identity" ] || reject "claimed receipt slot was replaced"
+}
+
+write_receipt() {
+    receipt_type=$1
+    slot=$2
+    kind=$3
+    signature=$4
+    cidfile_path=$5
+    final=$receipt_directory/$receipt_type-$slot-$kind.receipt
+    temporary=$receipt_directory/.receipt-$receipt_type-$slot-$kind-$$.tmp
+    case "$receipt_type" in
+        attempt) status=FORWARDED ;;
+        completion) status=SUCCESS ;;
+        *) reject "invalid internal receipt type" ;;
+    esac
+    if (set -C; : > "$temporary") 2>/dev/null; then :; else reject "could not create private receipt temporary"; fi
+    if ! printf '%s\n' powerscope-day5-docker-receipt-v1 "type=$receipt_type" "kind=$kind" "slot=$slot" "signature=$signature" "cidfile=$cidfile_path" "status=$status" > "$temporary"; then
+        rm -f -- "$temporary"
+        reject "could not write private receipt"
+    fi
+    if ln "$temporary" "$final" 2>/dev/null; then
+        if rm -f -- "$temporary"; then :; else reject "could not remove published receipt temporary"; fi
+    else
+        rm -f -- "$temporary"
+        reject "receipt name is already occupied"
+    fi
+}
+
+require_preceding_completion() {
+    previous_slot=$1
+    previous_kind=$2
+    [ "$previous_slot" = 0 ] && return 0
+    if [ -d "$receipt_directory/slot-$previous_slot-$previous_kind" ] && [ ! -L "$receipt_directory/slot-$previous_slot-$previous_kind" ] && [ -f "$receipt_directory/completion-$previous_slot-$previous_kind.receipt" ] && [ ! -L "$receipt_directory/completion-$previous_slot-$previous_kind.receipt" ]; then
+        return 0
+    fi
+    reject "reviewed Docker call order is not a strict prefix"
+}
+
+claim_slot() {
+    slot=$1
+    kind=$2
+    claimed_slot_directory=$receipt_directory/slot-$slot-$kind
+    if ! mkdir "$claimed_slot_directory" 2>/dev/null; then
+        reject "reviewed Docker receipt slot is already claimed"
+    fi
+    [ -d "$claimed_slot_directory" ] && [ ! -L "$claimed_slot_directory" ] || reject "claimed receipt slot is not a real directory"
+    [ "$(receipt_mode "$claimed_slot_directory")" = 700 ] || reject "claimed receipt slot is not private"
+    claimed_slot_identity=$(directory_identity "$claimed_slot_directory") || reject "claimed receipt slot cannot be identified"
+    [ -n "$claimed_slot_identity" ] || reject "claimed receipt slot identity is empty"
+}
+
+real_docker=${POWERSCOPE_REAL_DOCKER-}
+ownership_value=${POWERSCOPE_DAY5_DOCKER_LABEL-}
+receipt_directory=${POWERSCOPE_DAY5_DOCKER_RECEIPTS-}
+[ -n "$real_docker" ] || reject "POWERSCOPE_REAL_DOCKER is required"
+[ -n "$ownership_value" ] || reject "POWERSCOPE_DAY5_DOCKER_LABEL is required"
+[ -n "$receipt_directory" ] || reject "POWERSCOPE_DAY5_DOCKER_RECEIPTS is required"
+
+case "$ownership_value" in
+    '' | *[!A-Za-z0-9._-]*) reject "Docker ownership label is unsafe" ;;
+esac
+attempt_token=${ownership_value##*.}
+run_label=${ownership_value%.*}
+[ "$run_label" != "$ownership_value" ] && [ -n "$run_label" ] || reject "Docker ownership label has no run label"
+[ ${#attempt_token} -eq 32 ] || reject "Docker ownership label has an invalid attempt token"
+case "$attempt_token" in
+    *[!0123456789abcdef]*) reject "Docker ownership label has an invalid attempt token" ;;
+esac
+
+canonical_real_docker=$(canonical_executable "$real_docker") || reject "POWERSCOPE_REAL_DOCKER is not an absolute executable"
+case "$0" in
+    /*) shim_path=$0 ;;
+    *) shim_path=$(pwd -P)/$0 ;;
+esac
+canonical_shim=$(canonical_executable "$shim_path") || reject "day-5 Docker shim is not an executable file"
+[ "$canonical_real_docker" != "$canonical_shim" ] || reject "POWERSCOPE_REAL_DOCKER resolves to the day-5 Docker shim"
+
+[ -d "$receipt_directory" ] && [ ! -L "$receipt_directory" ] || reject "Docker receipt directory is not a real directory"
+receipt_directory=$(CDPATH= cd -P -- "$receipt_directory" 2>/dev/null && pwd -P) || reject "Docker receipt directory cannot be canonicalized"
+[ "$(receipt_mode "$receipt_directory")" = 700 ] || reject "Docker receipt directory is not private"
+
+home=${HOME-}
+cwd=${PWD-}
+[ -n "$home" ] || reject "HOME is required for the reviewed OpenROAD call"
+[ -n "$cwd" ] || reject "PWD is required for the reviewed OpenROAD call"
+[ "$#" -gt 0 ] || reject "Docker command is required"
+
+kind=
+slot=
+signature=
+cidfile_path=-
+is_run=false
+case "$1" in
+    image)
+        if [ "$#" -eq 5 ] && [ "$2" = inspect ] && [ "$3" = --format ] && [ "$4" = '{{index .RepoDigests 0}}' ] && [ "$5" = openroad/orfs:latest ]; then :; else reject "unreviewed Docker image-inspect arguments"; fi
+        kind=image-inspect
+        slot=1
+        signature=image-inspect-v1
+        require_preceding_completion 0 ignored
+        ;;
+    run)
+        if [ "$#" -eq 9 ] && [ "$2" = --rm ] && [ "$3" = --platform ] && [ "$4" = linux/amd64 ] && [ "$5" = --entrypoint ] && [ "$6" = /bin/sh ] && [ "$7" = openroad/orfs:latest ] && [ "$8" = -c ] && [ "$9" = 'set -eu; sha256sum /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl' ]; then
+            kind=input-hash-run
+            slot=2
+            signature=input-hash-run-v1
+            require_preceding_completion 1 image-inspect
+        elif [ "$#" -ge 13 ] && [ "$2" = --rm ] && [ "$3" = -i ] && [ "$4" = --platform ] && [ "$5" = linux/amd64 ] && [ "$6" = -v ] && [ "$7" = "$home/dev:$home/dev" ] && [ "$8" = -e ] && [ "$9" = "HOME=$home" ] && [ "${10}" = -w ] && [ "${11}" = "$cwd" ] && [ "${12}" = openroad/orfs:latest ] && [ "${13}" = /OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad ]; then
+            if [ ! -e "$receipt_directory/slot-3-openroad-version-run" ] && [ ! -L "$receipt_directory/slot-3-openroad-version-run" ]; then
+                kind=openroad-version-run
+                slot=3
+                signature=openroad-version-run-v1
+                require_preceding_completion 2 input-hash-run
+            elif [ ! -e "$receipt_directory/slot-4-openroad-export-run" ] && [ ! -L "$receipt_directory/slot-4-openroad-export-run" ]; then
+                kind=openroad-export-run
+                slot=4
+                signature=openroad-export-run-v1
+                require_preceding_completion 3 openroad-version-run
+            else
+                reject "reviewed OpenROAD Docker calls are already exhausted"
+            fi
+        else
+            reject "unreviewed Docker run arguments"
+        fi
+        is_run=true
+        ;;
+    *) reject "unreviewed Docker subcommand" ;;
+esac
+
+claim_slot "$slot" "$kind"
+if [ "$is_run" = true ]; then
+    cidfile_path=slot-$slot-$kind/container-id
+    docker_cidfile_path=$claimed_slot_directory/container-id
+    # The leaf is deliberately never precreated or checked.  The newly claimed
+    # private slot directory is the no-replace namespace Docker receives.
+    verify_claimed_slot
+fi
+write_receipt attempt "$slot" "$kind" "$signature" "$cidfile_path"
+
+if [ "$is_run" = true ]; then
+    shift
+    set -- run --label "org.powerscope.day5.run=$ownership_value" --cidfile "$docker_cidfile_path" "$@"
+fi
+if "$canonical_real_docker" "$@"; then
+    docker_status=0
+else
+    docker_status=$?
+fi
+verify_claimed_slot
+if [ "$docker_status" -eq 0 ]; then
+    write_receipt completion "$slot" "$kind" "$signature" "$cidfile_path"
+else
+    exit "$docker_status"
+fi

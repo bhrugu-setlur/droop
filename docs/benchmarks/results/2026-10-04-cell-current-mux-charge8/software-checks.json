@@ -1,0 +1,16 @@
+{
+  "command": "tools/check full",
+  "outcome": "PASS",
+  "rust_passed": 1104,
+  "rust_ignored": 13,
+  "python_passed": 30,
+  "python_skipped": 3,
+  "formatting": "PASS",
+  "whitespace": "PASS",
+  "logs": {
+    "04-git.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "01-cargo.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "02-cargo.log": "194a9e70b03a6611d91414fcd45b40c784f57867a50fcdfecc8cf05da55eb827",
+    "03-python3.14.log": "fb0cfe89aa0b03382bd6e396f16147884eba1736060aa41c82b6a05663139050"
+  }
+}

@@ -1,0 +1,124 @@
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * powerscope controlled cell-current experiment
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+clk                                          0
+d                                            0
+de                                           0
+out                                2.67658e-09
+v_in_de#branch                               0
+v_in_d#branch                                0
+v_in_clk#branch                              0
+v_vnb#branch                       1.91703e-11
+v_vgnd#branch                      2.94142e-11
+v_vpb#branch                      -9.96535e-12
+v_vpwr#branch                     -2.94147e-11
+
+ Reference value :  0.00000e+00 Reference value :  2.64205e-10 Reference value :  5.29330e-10 Reference value :  6.99686e-10 Reference value :  7.90158e-10 Reference value :  8.29712e-10 Reference value :  8.95687e-10 Reference value :  9.57508e-10 Reference value :  1.00011e-09 Reference value :  1.11068e-09 Reference value :  1.37445e-09 Reference value :  1.65357e-09 Reference value :  1.92195e-09 Reference value :  2.18963e-09 Reference value :  2.45620e-09 Reference value :  2.72438e-09 Reference value :  2.99207e-09 Reference value :  3.25926e-09 Reference value :  3.53245e-09 Reference value :  3.81226e-09 Reference value :  4.08620e-09 Reference value :  4.36576e-09 Reference value :  4.63857e-09 Reference value :  4.90632e-09 Reference value :  5.17501e-09 Reference value :  5.44307e-09 Reference value :  5.71170e-09 Reference value :  5.98113e-09 Reference value :  6.25020e-09 Reference value :  6.52551e-09 Reference value :  6.79807e-09 Reference value :  7.06676e-09 Reference value :  7.33845e-09 Reference value :  7.60695e-09 Reference value :  7.87482e-09 Reference value :  8.14313e-09 Reference value :  8.41132e-09 Reference value :  8.68763e-09 Reference value :  8.96195e-09 Reference value :  9.23426e-09 Reference value :  9.50238e-09 Reference value :  9.76976e-09 Reference value :  1.00364e-08 Reference value :  1.03054e-08 Reference value :  1.05730e-08 Reference value :  1.08414e-08 Reference value :  1.11078e-08 Reference value :  1.13767e-08 Reference value :  1.16431e-08 Reference value :  1.19108e-08 Reference value :  1.21774e-08 Reference value :  1.24458e-08 Reference value :  1.27123e-08 Reference value :  1.29801e-08 Reference value :  1.32481e-08 Reference value :  1.35173e-08 Reference value :  1.37862e-08 Reference value :  1.40550e-08 Reference value :  1.43234e-08 Reference value :  1.45913e-08 Reference value :  1.48599e-08 Reference value :  1.51264e-08 Reference value :  1.53945e-08 Reference value :  1.56637e-08 Reference value :  1.59318e-08 Reference value :  1.61989e-08 Reference value :  1.64674e-08 Reference value :  1.67346e-08 Reference value :  1.70027e-08 Reference value :  1.72718e-08 Reference value :  1.75413e-08 Reference value :  1.78101e-08 Reference value :  1.80785e-08 Reference value :  1.83509e-08 Reference value :  1.86267e-08 Reference value :  1.89021e-08 Reference value :  1.91781e-08 Reference value :  1.94540e-08 Reference value :  1.97284e-08 Reference value :  2.00020e-08 Reference value :  2.02763e-08 Reference value :  2.05486e-08 Reference value :  2.08244e-08 Reference value :  2.11004e-08 Reference value :  2.13760e-08 Reference value :  2.16509e-08 Reference value :  2.19269e-08 Reference value :  2.22018e-08 Reference value :  2.24781e-08 Reference value :  2.27529e-08 Reference value :  2.30284e-08 Reference value :  2.33026e-08 Reference value :  2.35784e-08 Reference value :  2.38520e-08 Reference value :  2.41279e-08 Reference value :  2.44008e-08 Reference value :  2.46712e-08 Reference value :  2.49424e-08 Reference value :  2.52171e-08 Reference value :  2.54923e-08 Reference value :  2.57683e-08 Reference value :  2.60443e-08 Reference value :  2.63196e-08 Reference value :  2.65930e-08 Reference value :  2.68690e-08 Reference value :  2.71428e-08 Reference value :  2.74179e-08 Reference value :  2.76927e-08 Reference value :  2.79676e-08 Reference value :  2.82428e-08 Reference value :  2.85185e-08 Reference value :  2.87923e-08 Reference value :  2.90671e-08 Reference value :  2.93425e-08 Reference value :  2.96174e-08 Reference value :  2.98899e-08 Reference value :  3.01641e-08 Reference value :  3.04378e-08 Reference value :  3.07119e-08 Reference value :  3.09853e-08 Reference value :  3.12608e-08 Reference value :  3.15324e-08 Reference value :  3.18066e-08 Reference value :  3.20826e-08 Reference value :  3.23576e-08 Reference value :  3.26328e-08 Reference value :  3.29080e-08 Reference value :  3.31811e-08 Reference value :  3.34558e-08 Reference value :  3.37311e-08 Reference value :  3.40051e-08 Reference value :  3.42801e-08 Reference value :  3.45561e-08 Reference value :  3.48320e-08
+No. of Data Rows : 575762
+POWERSCOPE_NATIVE_DIAGNOSTIC_BEGIN
+POWERSCOPE_NATIVE_VERSION
+ngspice-47
+POWERSCOPE_NATIVE_OPTIONS
+******************************
+* Current simulation options *
+******************************
+
+Temperatures:
+temp = 298.150000
+tnom = 300.150000
+
+Integration method summary:
+Integration Method = GEAR
+MaxOrder = 2
+xmu = 0.5
+indverbosity = 2
+epsmin = 1e-28
+
+Matrix solver:
+Sparse 1.3
+
+Tolerances (absolute):
+abstol      (current) = 1e-12
+chgtol      (charge)  = 2e-20
+vntol       (voltage) = 2.5e-07
+pivtol      (pivot)   = 1e-13
+
+Tolerances (relative):
+reltol      (current) = 7.5e-07
+pivrel      (pivot)   = 0.001
+
+Iteration limits:
+itl1 (DC iterations) = 100
+itl2 (DC transfer curve iterations) = 50
+itl4 (transient iterations) = 1000000
+gminsteps = 1
+srcsteps = 1
+
+Truncation error correction, charge based, is selected:
+trtol = 0.500000
+
+Conductances:
+gmin     (devices)  = 1e-12
+diaggmin (stepping) = 0
+gshunt = 0
+cshunt = -1
+delmin = 6.25e-25
+
+Default parameters for MOS devices
+Default M: 1.000000
+Default L: 0.000100
+Default W: 0.000100
+Default AD: 0.000000
+Default AS: 0.000000
+POWERSCOPE_NATIVE_COMPATIBILITY
+hsa
+POWERSCOPE_NATIVE_SCALE
+1E-06
+POWERSCOPE_NATIVE_N_SHOW
+m.xpowerscope_n_scale.msky130_fd_pr__nfet_01v8:
+    model              = xpowerscope_n_scale:sky130_fd_pr__nfet_01v8__model.58
+          l                 1e-06
+          w                 1e-06
+         nf                     1
+POWERSCOPE_NATIVE_P_SHOW
+m.xpowerscope_p_scale.msky130_fd_pr__pfet_01v8_hvt:
+    model              = xpowerscope_p_scale:sky130_fd_pr__pfet_01v8_hvt__model.76
+          l                 1e-06
+          w                 1e-06
+         nf                     1
+POWERSCOPE_NATIVE_N_SHOWMOD
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xpowerscope_n_scale:s
+
+    version                   4.5
+       tnom                303.15
+         u0              0.028598
+
+POWERSCOPE_NATIVE_P_SHOWMOD
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xpowerscope_p_scale:s
+
+    version                   4.5
+       tnom                303.15
+         u0             0.0125034
+
+POWERSCOPE_NATIVE_DIAGNOSTIC_END
+binary raw file "trace.raw"
+Note: Simulation executed from .control section 

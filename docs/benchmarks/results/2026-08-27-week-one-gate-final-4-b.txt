@@ -1,0 +1,126 @@
+# PowerScope week-one synthetic gate report
+# fixture=B
+# measured_commit_sha=8b881caa3d355b3d488a1a8b0834b8f91ede51df
+# package_manager=homebrew
+# version=47
+# architecture=arm64
+# direct_solver=KLU
+# frozen_hash_gate_contract_sha256=f68bfd551e7a5aad8268f5162a011efe3e3f4b2dd6b0b27866432f7b38d79a7a
+# frozen_hash_fixture_a_sha256=6d4ca1eb85fd2002e9b0062379a64eb00800b258d01877effd24974e7e6a2e6a
+# frozen_hash_fixture_b_sha256=a62ffb6e47adb00b5dc86440793440d0463322e4bc5601920a19aaef02aab3c7
+# frozen_hash_fixture_c_analysis_sha256=558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae
+# frozen_hash_reference_sha256=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# timestep_ps=1
+# window_ps=1500
+# completeness=COMPLETE
+# fresh_frozen_reproduction=PASS
+# fresh_frozen_mismatch_count=0
+# expected_node_count=100
+# expected_gated_count=49
+# node_count=100
+# gated_count=49
+# fixture B
+n0_0 ref_drop=4.000000e-5 got_drop=4.081553e-5 abs_err=8.155250e-7 pct=2.039% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_1 ref_drop=4.000000e-5 got_drop=4.363485e-5 abs_err=3.634853e-6 pct=9.087% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_2 ref_drop=5.000000e-5 got_drop=4.782314e-5 abs_err=2.176861e-6 pct=4.354% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_3 ref_drop=5.000000e-5 got_drop=5.113429e-5 abs_err=1.134293e-6 pct=2.269% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_4 ref_drop=5.000000e-5 got_drop=5.155899e-5 abs_err=1.558991e-6 pct=3.118% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_5 ref_drop=5.000000e-5 got_drop=4.824926e-5 abs_err=1.750741e-6 pct=3.501% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_6 ref_drop=4.000000e-5 got_drop=4.187138e-5 abs_err=1.871381e-6 pct=4.678% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_7 ref_drop=3.000000e-5 got_drop=3.425285e-5 abs_err=4.252849e-6 pct=14.176% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_8 ref_drop=3.000000e-5 got_drop=2.760653e-5 abs_err=2.393468e-6 pct=7.978% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n0_9 ref_drop=2.000000e-5 got_drop=2.377713e-5 abs_err=3.777128e-6 pct=18.886% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_0 ref_drop=2.600000e-4 got_drop=2.554701e-4 abs_err=4.529921e-6 pct=1.742% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_1 ref_drop=2.700000e-4 got_drop=2.732848e-4 abs_err=3.284775e-6 pct=1.217% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_2 ref_drop=3.000000e-4 got_drop=2.997838e-4 abs_err=2.161675e-7 pct=0.072% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_3 ref_drop=3.200000e-4 got_drop=3.208166e-4 abs_err=8.165989e-7 pct=0.255% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_4 ref_drop=3.200000e-4 got_drop=3.237049e-4 abs_err=3.704879e-6 pct=1.158% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_5 ref_drop=3.000000e-4 got_drop=3.030721e-4 abs_err=3.072074e-6 pct=1.024% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_6 ref_drop=2.600000e-4 got_drop=2.630828e-4 abs_err=3.082845e-6 pct=1.186% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_7 ref_drop=2.200000e-4 got_drop=2.152315e-4 abs_err=4.768538e-6 pct=2.168% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_8 ref_drop=1.700000e-4 got_drop=1.734543e-4 abs_err=3.454306e-6 pct=2.032% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n1_9 ref_drop=1.500000e-4 got_drop=1.493752e-4 abs_err=6.248499e-7 pct=0.417% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_0 ref_drop=5.300000e-4 got_drop=5.316751e-4 abs_err=1.675072e-6 pct=0.316% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_1 ref_drop=5.700000e-4 got_drop=5.697769e-4 abs_err=2.231378e-7 pct=0.039% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_2 ref_drop=6.300000e-4 got_drop=6.266635e-4 abs_err=3.336543e-6 pct=0.530% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_3 ref_drop=6.700000e-4 got_drop=6.723271e-4 abs_err=2.327092e-6 pct=0.347% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_4 ref_drop=6.800000e-4 got_drop=6.797623e-4 abs_err=2.377354e-7 pct=0.035% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_5 ref_drop=6.400000e-4 got_drop=6.373531e-4 abs_err=2.646894e-6 pct=0.414% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_6 ref_drop=5.500000e-4 got_drop=5.537253e-4 abs_err=3.725278e-6 pct=0.677% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_7 ref_drop=4.500000e-4 got_drop=4.531365e-4 abs_err=3.136480e-6 pct=0.697% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_8 ref_drop=3.600000e-4 got_drop=3.651147e-4 abs_err=5.114742e-6 pct=1.421% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n2_9 ref_drop=3.100000e-4 got_drop=3.143283e-4 abs_err=4.328328e-6 pct=1.396% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_0 ref_drop=9.100000e-4 got_drop=9.084496e-4 abs_err=1.550427e-6 pct=0.170% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_1 ref_drop=9.800000e-4 got_drop=9.758404e-4 abs_err=4.159634e-6 pct=0.424% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_2 ref_drop=1.080000e-3 got_drop=1.076936e-3 abs_err=3.064396e-6 pct=0.284% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_3 ref_drop=1.160000e-3 got_drop=1.159242e-3 abs_err=7.576625e-7 pct=0.065% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_4 ref_drop=1.180000e-3 got_drop=1.175236e-3 abs_err=4.764492e-6 pct=0.404% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_5 ref_drop=1.100000e-3 got_drop=1.104088e-3 abs_err=4.088386e-6 pct=0.372% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_6 ref_drop=9.600000e-4 got_drop=9.604067e-4 abs_err=4.067174e-7 pct=0.042% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_7 ref_drop=7.900000e-4 got_drop=7.863643e-4 abs_err=3.635706e-6 pct=0.460% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_8 ref_drop=6.300000e-4 got_drop=6.335868e-4 abs_err=3.586758e-6 pct=0.569% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n3_9 ref_drop=5.400000e-4 got_drop=5.453096e-4 abs_err=5.309595e-6 pct=0.983% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_0 ref_drop=1.400000e-3 got_drop=1.400795e-3 abs_err=7.945540e-7 pct=0.057% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_1 ref_drop=1.510000e-3 got_drop=1.508531e-3 abs_err=1.468705e-6 pct=0.097% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_2 ref_drop=1.670000e-3 got_drop=1.670975e-3 abs_err=9.749605e-7 pct=0.058% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_3 ref_drop=1.810000e-3 got_drop=1.805198e-3 abs_err=4.802349e-6 pct=0.265% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n4_4 ref_drop=1.840000e-3 got_drop=1.835609e-3 abs_err=4.390605e-6 pct=0.239% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n4_5 ref_drop=1.730000e-3 got_drop=1.728396e-3 abs_err=1.604277e-6 pct=0.093% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_6 ref_drop=1.510000e-3 got_drop=1.505768e-3 abs_err=4.231688e-6 pct=0.280% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_7 ref_drop=1.230000e-3 got_drop=1.233917e-3 abs_err=3.916808e-6 pct=0.318% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_8 ref_drop=9.900000e-4 got_drop=9.944136e-4 abs_err=4.413561e-6 pct=0.446% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n4_9 ref_drop=8.600000e-4 got_drop=8.557893e-4 abs_err=4.210715e-6 pct=0.490% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n5_0 ref_drop=1.990000e-3 got_drop=1.988730e-3 abs_err=1.269762e-6 pct=0.064% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n5_1 ref_drop=2.150000e-3 got_drop=2.147048e-3 abs_err=2.952132e-6 pct=0.137% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n5_2 ref_drop=2.390000e-3 got_drop=2.386950e-3 abs_err=3.050226e-6 pct=0.128% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n5_3 ref_drop=2.810000e-3 got_drop=2.811590e-3 abs_err=1.590339e-6 pct=0.057% tol=5.620000e-5 ref_peak_ps=961.830 got_peak_ps=962.000 time_err_ps=0.170 gated PASS
+n5_4 ref_drop=3.040000e-3 got_drop=3.040384e-3 abs_err=3.844337e-7 pct=0.013% tol=6.080000e-5 ref_peak_ps=915.330 got_peak_ps=916.000 time_err_ps=0.670 gated PASS
+n5_5 ref_drop=2.690000e-3 got_drop=2.683998e-3 abs_err=6.001716e-6 pct=0.223% tol=5.380000e-5 ref_peak_ps=1044.050 got_peak_ps=1045.000 time_err_ps=0.950 gated PASS
+n5_6 ref_drop=2.180000e-3 got_drop=2.176876e-3 abs_err=3.123833e-6 pct=0.143% tol=5.000000e-5 ref_peak_ps=1414.010 got_peak_ps=1415.000 time_err_ps=0.990 gated PASS
+n5_7 ref_drop=1.780000e-3 got_drop=1.783594e-3 abs_err=3.594034e-6 pct=0.202% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n5_8 ref_drop=1.440000e-3 got_drop=1.438139e-3 abs_err=1.860696e-6 pct=0.129% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n5_9 ref_drop=1.240000e-3 got_drop=1.237826e-3 abs_err=2.174017e-6 pct=0.175% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n6_0 ref_drop=2.620000e-3 got_drop=2.614653e-3 abs_err=5.347078e-6 pct=0.204% tol=5.240000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n6_1 ref_drop=2.830000e-3 got_drop=2.829286e-3 abs_err=7.144289e-7 pct=0.025% tol=5.660000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n6_2 ref_drop=3.460000e-3 got_drop=3.456223e-3 abs_err=3.777451e-6 pct=0.109% tol=6.920000e-5 ref_peak_ps=891.330 got_peak_ps=892.000 time_err_ps=0.670 gated PASS
+n6_3 ref_drop=5.540000e-3 got_drop=5.538628e-3 abs_err=1.371878e-6 pct=0.025% tol=1.108000e-4 ref_peak_ps=703.470 got_peak_ps=703.000 time_err_ps=0.470 gated PASS
+n6_4 ref_drop=6.300000e-3 got_drop=6.296138e-3 abs_err=3.861623e-6 pct=0.061% tol=1.260000e-4 ref_peak_ps=702.810 got_peak_ps=702.000 time_err_ps=0.810 gated PASS
+n6_5 ref_drop=4.750000e-3 got_drop=4.743357e-3 abs_err=6.643217e-6 pct=0.140% tol=9.500000e-5 ref_peak_ps=791.210 got_peak_ps=791.000 time_err_ps=0.210 gated PASS
+n6_6 ref_drop=3.210000e-3 got_drop=3.209201e-3 abs_err=7.989303e-7 pct=0.025% tol=6.420000e-5 ref_peak_ps=1001.890 got_peak_ps=1002.000 time_err_ps=0.110 gated PASS
+n6_7 ref_drop=2.390000e-3 got_drop=2.385583e-3 abs_err=4.417109e-6 pct=0.185% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n6_8 ref_drop=1.930000e-3 got_drop=1.924934e-3 abs_err=5.065868e-6 pct=0.262% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n6_9 ref_drop=1.660000e-3 got_drop=1.657344e-3 abs_err=2.656202e-6 pct=0.160% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 informational PASS
+n7_0 ref_drop=3.200000e-3 got_drop=3.194517e-3 abs_err=5.483122e-6 pct=0.171% tol=6.400000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n7_1 ref_drop=3.460000e-3 got_drop=3.463535e-3 abs_err=3.535362e-6 pct=0.102% tol=6.920000e-5 ref_peak_ps=1489.010 got_peak_ps=1489.000 time_err_ps=0.010 gated PASS
+n7_2 ref_drop=5.150000e-3 got_drop=5.149063e-3 abs_err=9.374048e-7 pct=0.018% tol=1.030000e-4 ref_peak_ps=716.930 got_peak_ps=717.000 time_err_ps=0.070 gated PASS
+n7_3 ref_drop=1.246000e-2 got_drop=1.245228e-2 abs_err=7.723939e-6 pct=0.062% tol=2.492000e-4 ref_peak_ps=621.310 got_peak_ps=621.000 time_err_ps=0.310 gated PASS
+n7_4 ref_drop=1.482000e-2 got_drop=1.481336e-2 abs_err=6.641486e-6 pct=0.045% tol=2.964000e-4 ref_peak_ps=623.350 got_peak_ps=623.000 time_err_ps=0.350 gated PASS
+n7_5 ref_drop=8.760000e-3 got_drop=8.752311e-3 abs_err=7.689216e-6 pct=0.088% tol=1.752000e-4 ref_peak_ps=684.770 got_peak_ps=684.000 time_err_ps=0.770 gated PASS
+n7_6 ref_drop=4.740000e-3 got_drop=4.740849e-3 abs_err=8.493583e-7 pct=0.018% tol=9.480000e-5 ref_peak_ps=822.830 got_peak_ps=823.000 time_err_ps=0.170 gated PASS
+n7_7 ref_drop=3.000000e-3 got_drop=2.994874e-3 abs_err=5.126063e-6 pct=0.171% tol=6.000000e-5 ref_peak_ps=1270.930 got_peak_ps=1271.000 time_err_ps=0.070 gated PASS
+n7_8 ref_drop=2.390000e-3 got_drop=2.389136e-3 abs_err=8.640048e-7 pct=0.036% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n7_9 ref_drop=2.060000e-3 got_drop=2.057854e-3 abs_err=2.145937e-6 pct=0.104% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n8_0 ref_drop=3.640000e-3 got_drop=3.640055e-3 abs_err=5.512961e-8 pct=0.002% tol=7.280000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n8_1 ref_drop=3.970000e-3 got_drop=3.971916e-3 abs_err=1.915902e-6 pct=0.048% tol=7.940000e-5 ref_peak_ps=1371.310 got_peak_ps=1371.000 time_err_ps=0.310 gated PASS
+n8_2 ref_drop=5.680000e-3 got_drop=5.675026e-3 abs_err=4.973836e-6 pct=0.088% tol=1.136000e-4 ref_peak_ps=836.090 got_peak_ps=836.000 time_err_ps=0.090 gated PASS
+n8_3 ref_drop=1.041000e-2 got_drop=1.039987e-2 abs_err=1.012967e-5 pct=0.097% tol=2.082000e-4 ref_peak_ps=690.170 got_peak_ps=690.000 time_err_ps=0.170 gated PASS
+n8_4 ref_drop=1.752000e-2 got_drop=1.750965e-2 abs_err=1.035370e-5 pct=0.059% tol=3.504000e-4 ref_peak_ps=627.350 got_peak_ps=627.000 time_err_ps=0.350 gated PASS
+n8_5 ref_drop=1.408000e-2 got_drop=1.407483e-2 abs_err=5.165138e-6 pct=0.037% tol=2.816000e-4 ref_peak_ps=626.850 got_peak_ps=626.000 time_err_ps=0.850 gated PASS
+n8_6 ref_drop=6.150000e-3 got_drop=6.148196e-3 abs_err=1.803671e-6 pct=0.029% tol=1.230000e-4 ref_peak_ps=744.870 got_peak_ps=745.000 time_err_ps=0.130 gated PASS
+n8_7 ref_drop=3.570000e-3 got_drop=3.571310e-3 abs_err=1.310064e-6 pct=0.037% tol=7.140000e-5 ref_peak_ps=1130.570 got_peak_ps=1131.000 time_err_ps=0.430 gated PASS
+n8_8 ref_drop=2.760000e-3 got_drop=2.754764e-3 abs_err=5.235597e-6 pct=0.190% tol=5.520000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n8_9 ref_drop=2.370000e-3 got_drop=2.373672e-3 abs_err=3.672008e-6 pct=0.155% tol=5.000000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n9_0 ref_drop=3.880000e-3 got_drop=3.881482e-3 abs_err=1.482159e-6 pct=0.038% tol=7.760000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n9_1 ref_drop=4.260000e-3 got_drop=4.255205e-3 abs_err=4.794511e-6 pct=0.113% tol=8.520000e-5 ref_peak_ps=1340.650 got_peak_ps=1341.000 time_err_ps=0.350 gated PASS
+n9_2 ref_drop=5.910000e-3 got_drop=5.905138e-3 abs_err=4.861595e-6 pct=0.082% tol=1.182000e-4 ref_peak_ps=906.390 got_peak_ps=907.000 time_err_ps=0.610 gated PASS
+n9_3 ref_drop=9.820000e-3 got_drop=9.814391e-3 abs_err=5.608691e-6 pct=0.057% tol=1.964000e-4 ref_peak_ps=725.990 got_peak_ps=726.000 time_err_ps=0.010 gated PASS
+n9_4 ref_drop=1.688000e-2 got_drop=1.686978e-2 abs_err=1.021840e-5 pct=0.061% tol=3.376000e-4 ref_peak_ps=631.210 got_peak_ps=631.000 time_err_ps=0.210 gated PASS
+n9_5 ref_drop=1.127000e-2 got_drop=1.126149e-2 abs_err=8.508125e-6 pct=0.075% tol=2.254000e-4 ref_peak_ps=695.770 got_peak_ps=695.000 time_err_ps=0.770 gated PASS
+n9_6 ref_drop=6.460000e-3 got_drop=6.457311e-3 abs_err=2.688643e-6 pct=0.042% tol=1.292000e-4 ref_peak_ps=824.210 got_peak_ps=824.000 time_err_ps=0.210 gated PASS
+n9_7 ref_drop=3.900000e-3 got_drop=3.902155e-3 abs_err=2.154881e-6 pct=0.055% tol=7.800000e-5 ref_peak_ps=1102.590 got_peak_ps=1103.000 time_err_ps=0.410 gated PASS
+n9_8 ref_drop=2.960000e-3 got_drop=2.956295e-3 abs_err=3.705239e-6 pct=0.125% tol=5.920000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+n9_9 ref_drop=2.550000e-3 got_drop=2.547892e-3 abs_err=2.107949e-6 pct=0.083% tol=5.100000e-5 ref_peak_ps=1500.000 got_peak_ps=1500.000 time_err_ps=0.000 gated PASS
+# gated=49 informational=51 overall=PASS
+# worst_gated_droop node=n8_4 abs_err=1.035370e-5
+# worst_gated_time node=n5_6 time_err_ps=0.990
+# verdict=PASS

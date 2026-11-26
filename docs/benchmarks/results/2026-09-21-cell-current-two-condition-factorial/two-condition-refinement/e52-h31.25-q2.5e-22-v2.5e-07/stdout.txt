@@ -1,0 +1,33 @@
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * powerscope controlled cell-current experiment
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+clk                                          0
+d                                            0
+de                                           0
+out                                2.67658e-09
+v_in_de#branch                               0
+v_in_d#branch                                0
+v_in_clk#branch                              0
+v_vnb#branch                       1.91703e-11
+v_vgnd#branch                      2.94142e-11
+v_vpb#branch                      -9.96535e-12
+v_vpwr#branch                     -2.94147e-11
+
+ Reference value :  0.00000e+00 Reference value :  1.32196e-10 Reference value :  2.66290e-10 Reference value :  4.00102e-10 Reference value :  5.33040e-10 Reference value :  6.65259e-10 Reference value :  7.31507e-10 Reference value :  8.00335e-10 Reference value :  8.55002e-10 Reference value :  9.02996e-10 Reference value :  9.80741e-10 Reference value :  1.04805e-09 Reference value :  1.17960e-09 Reference value :  1.31121e-09 Reference value :  1.44478e-09 Reference value :  1.57937e-09 Reference value :  1.71565e-09 Reference value :  1.84987e-09 Reference value :  1.98649e-09 Reference value :  2.12318e-09 Reference value :  2.25953e-09 Reference value :  2.39371e-09 Reference value :  2.52990e-09 Reference value :  2.66540e-09 Reference value :  2.80084e-09 Reference value :  2.93596e-09 Reference value :  3.07137e-09 Reference value :  3.20681e-09 Reference value :  3.34284e-09 Reference value :  3.47753e-09 Reference value :  3.61443e-09 Reference value :  3.74965e-09 Reference value :  3.88534e-09 Reference value :  4.02068e-09 Reference value :  4.15659e-09 Reference value :  4.29356e-09 Reference value :  4.43015e-09 Reference value :  4.56337e-09 Reference value :  4.69934e-09 Reference value :  4.83437e-09 Reference value :  4.96828e-09 Reference value :  5.10271e-09 Reference value :  5.23831e-09 Reference value :  5.37409e-09 Reference value :  5.50853e-09 Reference value :  5.64296e-09 Reference value :  5.77681e-09 Reference value :  5.91124e-09 Reference value :  6.04656e-09 Reference value :  6.18093e-09 Reference value :  6.31656e-09 Reference value :  6.45184e-09 Reference value :  6.58653e-09 Reference value :  6.72043e-09 Reference value :  6.85496e-09 Reference value :  6.99071e-09 Reference value :  7.12687e-09 Reference value :  7.26190e-09 Reference value :  7.39753e-09 Reference value :  7.53359e-09 Reference value :  7.66809e-09 Reference value :  7.80303e-09 Reference value :  7.93887e-09 Reference value :  8.07440e-09 Reference value :  8.20974e-09 Reference value :  8.34487e-09 Reference value :  8.47962e-09 Reference value :  8.61581e-09 Reference value :  8.75062e-09 Reference value :  8.88537e-09 Reference value :  9.02062e-09 Reference value :  9.15446e-09 Reference value :  9.29028e-09 Reference value :  9.42574e-09 Reference value :  9.56106e-09 Reference value :  9.69724e-09 Reference value :  9.83318e-09 Reference value :  9.96865e-09 Reference value :  1.00447e-08 Reference value :  1.01793e-08 Reference value :  1.03132e-08 Reference value :  1.04486e-08 Reference value :  1.05848e-08 Reference value :  1.07211e-08 Reference value :  1.08559e-08 Reference value :  1.09901e-08 Reference value :  1.11231e-08 Reference value :  1.12569e-08 Reference value :  1.13912e-08 Reference value :  1.15258e-08 Reference value :  1.16606e-08 Reference value :  1.17968e-08 Reference value :  1.19319e-08 Reference value :  1.20672e-08 Reference value :  1.22017e-08 Reference value :  1.23363e-08 Reference value :  1.24717e-08 Reference value :  1.26069e-08 Reference value :  1.27418e-08 Reference value :  1.28774e-08 Reference value :  1.30128e-08 Reference value :  1.31483e-08 Reference value :  1.32842e-08 Reference value :  1.34183e-08 Reference value :  1.35506e-08 Reference value :  1.36857e-08 Reference value :  1.38198e-08 Reference value :  1.39560e-08 Reference value :  1.40900e-08 Reference value :  1.42253e-08 Reference value :  1.43601e-08 Reference value :  1.44933e-08 Reference value :  1.46265e-08 Reference value :  1.47617e-08 Reference value :  1.48963e-08 Reference value :  1.50308e-08 Reference value :  1.51665e-08 Reference value :  1.53015e-08 Reference value :  1.54368e-08 Reference value :  1.55717e-08 Reference value :  1.57069e-08 Reference value :  1.58421e-08 Reference value :  1.59780e-08 Reference value :  1.61139e-08 Reference value :  1.62477e-08 Reference value :  1.63811e-08 Reference value :  1.65152e-08 Reference value :  1.66485e-08 Reference value :  1.67828e-08 Reference value :  1.69182e-08 Reference value :  1.70534e-08 Reference value :  1.71892e-08 Reference value :  1.73231e-08 Reference value :  1.74575e-08 Reference value :  1.75922e-08 Reference value :  1.77269e-08 Reference value :  1.78618e-08 Reference value :  1.79970e-08

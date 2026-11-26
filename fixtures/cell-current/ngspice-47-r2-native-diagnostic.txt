@@ -1,0 +1,84 @@
+POWERSCOPE_NATIVE_DIAGNOSTIC_BEGIN
+POWERSCOPE_NATIVE_VERSION
+ngspice-47
+POWERSCOPE_NATIVE_OPTIONS
+******************************
+* Current simulation options *
+******************************
+
+Temperatures:
+temp = 298.150000
+tnom = 303.150000
+
+Integration method summary:
+Integration Method = GEAR
+MaxOrder = 2
+xmu = 0.5
+indverbosity = 0
+epsmin = 1e-09
+
+Matrix solver:
+KLU
+
+Tolerances (absolute):
+abstol      (current) = 1e-12
+chgtol      (charge)  = 1e-14
+vntol       (voltage) = 1e-06
+pivtol      (pivot)   = 1e-13
+
+Tolerances (relative):
+reltol      (current) = 1e-05
+pivrel      (pivot)   = 0.001
+
+Iteration limits:
+itl1 (DC iterations) = 100
+itl2 (DC transfer curve iterations) = 50
+itl4 (transient iterations) = 10
+gminsteps = 0
+srcsteps = 0
+
+Truncation error correction, charge based, is selected:
+trtol = 7.000000
+
+Conductances:
+gmin     (devices)  = 1e-12
+diaggmin (stepping) = 1e-12
+gshunt = 0
+cshunt = 0
+delmin = 1e-15
+
+Default parameters for MOS devices
+Default M: 1.000000
+Default L: 0.000000
+Default W: 0.000000
+Default AD: 0.000000
+Default AS: 0.000000
+POWERSCOPE_NATIVE_COMPATIBILITY
+hsa
+POWERSCOPE_NATIVE_SCALE
+1e-06
+POWERSCOPE_NATIVE_N_SHOW
+m.xpowerscope_n_scale.msky130_fd_pr__nfet_01v8:
+    model              = sky130_fd_pr__nfet_01v8__model.58
+                   l 1e-06
+                   w 1e-06
+                  nf 1
+POWERSCOPE_NATIVE_P_SHOW
+m.xpowerscope_p_scale.msky130_fd_pr__pfet_01v8_hvt:
+    model              = sky130_fd_pr__pfet_01v8_hvt__model.76
+                   l 1e-06
+                   w 1e-06
+                  nf 1
+POWERSCOPE_NATIVE_N_SHOWMOD
+ BSIM4 models (Berkeley Short Channel IGFET Model-4)
+               model sky130_fd_pr__nfet_01v8__model.58
+             version 4.5
+                tnom 30
+                  u0 0.028598
+POWERSCOPE_NATIVE_P_SHOWMOD
+ BSIM4 models (Berkeley Short Channel IGFET Model-4)
+               model sky130_fd_pr__pfet_01v8_hvt__model.76
+             version 4.5
+                tnom 30
+                  u0 0.0125034
+POWERSCOPE_NATIVE_DIAGNOSTIC_END

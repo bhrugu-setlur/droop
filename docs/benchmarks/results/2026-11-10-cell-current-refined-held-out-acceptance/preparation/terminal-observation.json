@@ -1,0 +1,62 @@
+{
+  "format": "droop-held-out-terminal-observation-v1",
+  "label": "acceptance-20261109-r2-refined-drawn-1",
+  "contract_sha256": "cc5d6dea0c830b1886bbbfc4d1a425fd685213e6e2b3fc77abfdfbf275b900b1",
+  "launched_utc": "2026-11-09T23:16:06Z",
+  "runner_completion": {
+    "at": "2026-11-10T05:26:20.082767+00:00",
+    "automatic_retry": false,
+    "exit_code": 0,
+    "failure": null,
+    "independent_evidence_review_pending": true,
+    "owned_child_reaped": true,
+    "promotion_performed": false
+  },
+  "runner_completion_sha256": "36bede9b2a4e86ea0b2548e376c1dfebfa3dd1826f20cc060109cf6a02484ea4",
+  "runner_stdout": "acceptance PASS\n",
+  "runner_stderr_bytes": 0,
+  "summary_sha256": "caed7a7524f2cd6d71c035fcbced2da88def47ac180b1d84d1d2424383f063fc",
+  "automatic_outcome": "pass",
+  "main_conditions": 336,
+  "main_graded_pass": 336,
+  "main_graded_fail": 0,
+  "main_invalid": 0,
+  "fill_adjacent": [],
+  "fail_conditions": [],
+  "invalid_conditions": [],
+  "retries": {
+    "maximum_conditions": 16,
+    "needed": 0,
+    "peak_retained_conditions": 0,
+    "ran": false
+  },
+  "retry_rungs_run": [],
+  "returned_requests": 3024,
+  "retry_requests_returned": 0,
+  "spawned_native_children": 3024,
+  "recorded_request_failures": 0,
+  "terminal_failure": null,
+  "accepted_library_updated": false,
+  "artifact_hashes_rechecked": {
+    "files": 9774,
+    "mismatched": 0
+  },
+  "per_call_code_identity": {
+    "records": 3024,
+    "distinct": [
+      [
+        "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+        "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+        "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+        3024
+      ]
+    ],
+    "allowlist_entries": 0
+  },
+  "longest_native_call_s": 50.4,
+  "native_output_gib": 44.2,
+  "free_space_after_gib": 87.0,
+  "launchd_job": "exited with code 0 at 05:26:20 UTC November 10 (launchctl print: not running); not yet booted out",
+  "model_errors_of_invalid_points": "not computed",
+  "label_status": "consumed by its start; no rerun, regrade or promotion performed; the authority store was not read for this record"
+}

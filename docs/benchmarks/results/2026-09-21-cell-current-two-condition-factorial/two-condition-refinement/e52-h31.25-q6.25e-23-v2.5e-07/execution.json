@@ -1,0 +1,18 @@
+{
+  "name": "e52-h31.25-q6.25e-23-v2.5e-07",
+  "event": 52,
+  "slew": 0,
+  "load": 0,
+  "maximum_step_fs": 31.25,
+  "charge_tolerance_c": 6.25e-23,
+  "voltage_tolerance_v": 2.5e-07,
+  "deck_sha256": "38b1c195d8227dad7608140f811a891aa17e3d6821fc6912326ddcafeba2b580",
+  "baseline_level": null,
+  "exit_code": -15,
+  "seconds": 35.204,
+  "resource_failure": "trace.raw byte cap",
+  "deck.cir_sha256": "38b1c195d8227dad7608140f811a891aa17e3d6821fc6912326ddcafeba2b580",
+  "stdout.txt_sha256": "a144629ae3e2e1288b59b9cdc9b963511eb1f1cae0ecbd0e6d7c8f679d34f6aa",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "trace.raw_sha256": "04dd553146b24ad34a9cbb1ac4c549ab91a22fa9d7fa6275460a8723d498f36b"
+}

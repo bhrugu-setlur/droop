@@ -1,0 +1,16 @@
+{
+ "windows": 444,
+ "events": 2255284,
+ "counts": {
+  "model": 1233818,
+  "characterized": 763309,
+  "untimed pin (zero-delay time used)": 1702,
+  "after the window (dropped)": 1703,
+  "rough": 257915,
+  "model cell, outside its range (rough)": 4884,
+  "rough events with several outputs": 242
+ },
+ "nodes_with_capacitance": 13999,
+ "total_capacitance_f": 1.01495707e-10,
+ "max_start_ps": 8343.216
+}

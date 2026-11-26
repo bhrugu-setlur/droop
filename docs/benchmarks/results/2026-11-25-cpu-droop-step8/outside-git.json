@@ -1,0 +1,169 @@
+{
+ "note": "Files kept in target/cpu-droop-step8-20261125 of the cell-current-inputs checkout (block-3 is the frozen block, block-1 the calibration traces, held-out-1 the frozen held-out check).",
+ "files": {
+  "block-3/grid-cut.sp": {
+   "bytes": 684523,
+   "sha256": "f6b3c2ef3cdb6aba7f8329ef1e1967511a224051a4a881f342cdeaa48e944d1f"
+  },
+  "block-3/grid-vss-cut.sp": {
+   "bytes": 714317,
+   "sha256": "240114701857bbbbf325e6fdada59c3888ed274859be27c1d34a726dda80fd34"
+  },
+  "events-8/events.json": {
+   "bytes": 244857860,
+   "sha256": "d289da0929d4ccd9462b8a4c614bac5b0e6deaf4e4afddc7595185465fe7f70a"
+  },
+  "events-8/events-vss.json": {
+   "bytes": 244998884,
+   "sha256": "44e820677a9fe2ddbd4b4c6db8b205dfb18d82bd82ff767b3e4e0c44415df4a9"
+  },
+  "events-8/events-summary.json": {
+   "bytes": 456,
+   "sha256": "e22be40f1bf1621f1c299fa4ead20088ee2d7078a09a898f9bbd2a7ad0d5352b"
+  },
+  "events-8/events-vss-summary.json": {
+   "bytes": 316,
+   "sha256": "60df21e4ccb7a36270afc213563fa6755d5f4ac4e54ad8625e035c31a9dc73fe"
+  },
+  "tables-vdd/tables.bin": {
+   "bytes": 561792000,
+   "sha256": "ebf203e716c3661dcba3e473b953506a2ac1abaaf9639939c98c86ff394b93d6"
+  },
+  "tables-vss/tables.bin": {
+   "bytes": 927744000,
+   "sha256": "e9c6d1f53fc2079b36003a210b26f2169b6fac3305eceeb318c6a084e675dcbc"
+  },
+  "build-1-vdd/tables/tables.bin": {
+   "bytes": 9600000,
+   "sha256": "fade868ec955d519d37041941568f91d2e00216d0329d71262a6e8b81a1f2c5b"
+  },
+  "build-1-vss/tables/tables.bin": {
+   "bytes": 19200000,
+   "sha256": "201c13517fc02c30ea5d0a96e5695dc3166ad111384ce9a3be6572b73d5ceda1"
+  },
+  "block-3/edge-0253-rise/L0/trace.raw": {
+   "bytes": 3820294,
+   "sha256": "c1dd434929320efac007d8274e8f00e938f52434e22a78b197a75ee1d209235c"
+  },
+  "block-3/edge-0253-rise/L1/trace.raw": {
+   "bytes": 8026775,
+   "sha256": "8abcf38ffa018595be023f9d3b3de18e0f4c36473f493a4ba301bf3467909cd6"
+  },
+  "block-3/edge-0253-rise/droop.json": {
+   "bytes": 5729680,
+   "sha256": "5d13d065233002493309d85376f1c65d717491cbe378d7861e016d87697801d0"
+  },
+  "block-3/edge-0253-rise/droop-vss.json": {
+   "bytes": 7068079,
+   "sha256": "4df3e7ba2aadc44397b5cf6532f8bc927a831a54370c644bdbade33715378300"
+  },
+  "block-3/edge-0245-rise/L0/trace.raw": {
+   "bytes": 3696534,
+   "sha256": "e922727e231e3e5a68824ce358213cb4811bbea6c2f599b2a02140ebecc06b6d"
+  },
+  "block-3/edge-0245-rise/L1/trace.raw": {
+   "bytes": 7725535,
+   "sha256": "5f2c2648aff902e5c5b525aa29c4294513ac93526118ea04fcb43b91c6ee8b36"
+  },
+  "block-3/edge-0245-rise/droop.json": {
+   "bytes": 5732402,
+   "sha256": "f02db6beefb5919ddb5d6d997f1309621a1f3db4989c323d0751840ce91dca8a"
+  },
+  "block-3/edge-0245-rise/droop-vss.json": {
+   "bytes": 7069898,
+   "sha256": "e344da8bf6e67891dc9cca3ca85a284b569bc67bac4392822a189e550bbce404"
+  },
+  "block-3/edge-0230-fall/L0/trace.raw": {
+   "bytes": 3714894,
+   "sha256": "fefeb77840865d707dd63c394e2654157eb8e2ce96dd481cad919badc5b180e6"
+  },
+  "block-3/edge-0230-fall/L1/trace.raw": {
+   "bytes": 7752055,
+   "sha256": "98cedcf9d4bbc2a79664b83e67c3ea479053a1dfac0e130ee2a8d3821812623f"
+  },
+  "block-3/edge-0230-fall/droop.json": {
+   "bytes": 5722387,
+   "sha256": "3f2327f7fe78ca47ce4bebe42390e986fbd55f67fe4d4f06068c60a438b2d8c1"
+  },
+  "block-3/edge-0230-fall/droop-vss.json": {
+   "bytes": 7098307,
+   "sha256": "be21c3d48c1f242e1f3c0b4311fa52e100876316cace3a4344cf06f15d448416"
+  },
+  "block-1/edge-0261-rise/L0/trace.raw": {
+   "bytes": 3769974,
+   "sha256": "f5312c7dc86f4afb3d723f212bac0fac55b1b219d211d8edb8cd01e5e3a30547"
+  },
+  "block-1/edge-0261-rise/L1/trace.raw": {
+   "bytes": 7909815,
+   "sha256": "9f4d7c409306109792b5967780ffd901107ef23fc7ab52eea5fd17c5daaa5455"
+  },
+  "held-out-1/jobs/h00-L0/trace.raw": {
+   "bytes": 4831795,
+   "sha256": "578f180a0f3fb3572ac164578b4d33f7978576e32755b01bb9b76efce4a7faeb"
+  },
+  "held-out-1/jobs/h00-L1/trace.raw": {
+   "bytes": 9631795,
+   "sha256": "5543f1c887da448f0e5fda66b91424039020111ac14edd34a8bb429a40b5f477"
+  },
+  "held-out-1/jobs/h01-L0/trace.raw": {
+   "bytes": 4833075,
+   "sha256": "a9e0586a0e9cab779aacc02db7705d8d24cd15fb53e85063a37b2f8651228a63"
+  },
+  "held-out-1/jobs/h01-L1/trace.raw": {
+   "bytes": 9633435,
+   "sha256": "57eebc310a90b675984ede9026a18bdb60c6870d98d5587afc7e1cc4d94cec7d"
+  },
+  "held-out-1/jobs/h02-L0/trace.raw": {
+   "bytes": 4833035,
+   "sha256": "df8f7c16875b903429941f87a0bdd2e9c4dfdcbbec873268794f440ac5eae199"
+  },
+  "held-out-1/jobs/h02-L1/trace.raw": {
+   "bytes": 9633115,
+   "sha256": "5dd19afc70ec273f6c488997b58b92477ed75fcac303b97f9cd280bf9918885e"
+  },
+  "held-out-1/jobs/h03-L0/trace.raw": {
+   "bytes": 4832555,
+   "sha256": "3399df3e99d170dece9343c8b2a042fe0f1fa75d20ecb678db4ca8f38e9f1cef"
+  },
+  "held-out-1/jobs/h03-L1/trace.raw": {
+   "bytes": 9631835,
+   "sha256": "15d76f8784af74c35cc3fc65efee69e9e2cd7907202284ba0bad3be5f4de5167"
+  },
+  "held-out-1/jobs/h04-L0/trace.raw": {
+   "bytes": 4836234,
+   "sha256": "6cc52d2088a3efc8a866257f2517c416ab65955e255d0e9a3933b4703a37f185"
+  },
+  "held-out-1/jobs/h04-L1/trace.raw": {
+   "bytes": 9636274,
+   "sha256": "6e920c4813e95f51850a3ff7de9ff5299df56727df753495b1b0f92dd85e96d9"
+  },
+  "held-out-1/jobs/h05-L0/trace.raw": {
+   "bytes": 4835554,
+   "sha256": "f741023a1c13f979306d44316dd1272089c9b3caa1268f091d4bdf6dbf5cef35"
+  },
+  "held-out-1/jobs/h05-L1/trace.raw": {
+   "bytes": 9634274,
+   "sha256": "8c0f7c2305b5c62fc5384a17d2c2eb79657c3c1072ac29be10e47c5b06964ac4"
+  },
+  "held-out-1/jobs/h06-L0/trace.raw": {
+   "bytes": 4838794,
+   "sha256": "2b0c9498682d3199c14ef6805a9aad686d3dbf1eddda7486f4656724b0296a0c"
+  },
+  "held-out-1/jobs/h06-L1/trace.raw": {
+   "bytes": 9638274,
+   "sha256": "975267b8739504a3809873c03e34d522e148998afd79333c430ecd8aa5609ef0"
+  },
+  "held-out-1/jobs/h07-L0/trace.raw": {
+   "bytes": 4838674,
+   "sha256": "efbe0549afdc09e998727b4929baf571067a1f075cc43e4641f9a861ea6e4668"
+  },
+  "held-out-1/jobs/h07-L1/trace.raw": {
+   "bytes": 9636794,
+   "sha256": "a084519c1a5017950a0b37bdf4fadf71098e52a551901ea9c91b3261d227cfdb"
+  },
+  "solver binary (target/cpu-droop-step6-20261112/cpu_droop-step6)": {
+   "bytes": 6808224,
+   "sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+  }
+ }
+}

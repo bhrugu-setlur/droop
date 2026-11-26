@@ -1,0 +1,18 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue the calibration work, implement fixes and use newly reviewed builds and fresh unique labels for subsequent calibration attempts until calibration completes. Preserve consumed attempts and evidence. No held-out acceptance, Task 10, Docker or final-4. Existing numerical pass limits are unchanged by the current fixes.",
+  "recorded_at_utc": "2026-09-08T14:46:31.542263+00:00",
+  "attempt_label": "calibration-20260908-r2-4",
+  "implementation_commit": "8d2d68861b696d020c39a01438d5d7a4e42a7b9f",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "e764c2d3388b1b18aeeba87e079a504c4759e283fcff1f29ce52c66c8ff88b03",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission."
+}

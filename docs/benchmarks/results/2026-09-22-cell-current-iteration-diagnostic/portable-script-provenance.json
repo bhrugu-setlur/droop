@@ -1,0 +1,26 @@
+[
+  {
+    "path": "diagnosis/prepare.py",
+    "executed_original_sha256": "1e922cbe279a2899b4ca1437acd8fe58e09247d2e39db29c10c6317b4f24246e",
+    "portable_copy_sha256": "053704f28e781fbec1d5a89259133a78ace7a46d61415ae3ac13f02d0ce6a7e5",
+    "change": "Executable location supplied by PINNED_NGSPICE; original remains in private diagnostic folder."
+  },
+  {
+    "path": "diagnosis/run.py",
+    "executed_original_sha256": "302a99be1a598085dd0b012b288f80e13a2c94e8013fd9bd91be1632b26a8773",
+    "portable_copy_sha256": "77be682dce3a693803f7816b7d4b4b59bb6bed2d19c07ccedffdd529cc4101f2",
+    "change": "Executable location supplied by PINNED_NGSPICE; original remains in private diagnostic folder."
+  },
+  {
+    "path": "confirmation/prepare.py",
+    "executed_original_sha256": "071b49c85e8a54585c3d58982ea64c741defb717b314d0e153f22729bcc685b8",
+    "portable_copy_sha256": "5ed8df1f4eb5bf22121fd30885e6e74def0b844e244c7848f81de12e5debe527",
+    "change": "Executable location supplied by PINNED_NGSPICE; original remains in private diagnostic folder."
+  },
+  {
+    "path": "confirmation/run.py",
+    "executed_original_sha256": "302a99be1a598085dd0b012b288f80e13a2c94e8013fd9bd91be1632b26a8773",
+    "portable_copy_sha256": "77be682dce3a693803f7816b7d4b4b59bb6bed2d19c07ccedffdd529cc4101f2",
+    "change": "Executable location supplied by PINNED_NGSPICE; original remains in private diagnostic folder."
+  }
+]

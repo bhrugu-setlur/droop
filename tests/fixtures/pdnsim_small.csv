@@ -1,0 +1,3 @@
+Instance,Terminal,Layer,X location,Y location,Voltage
+CELL_A,VPWR,met4,0.1000,0.2000,1.799001
+CELL_B,VPWR,met4,0.3000,0.4000,1.798499

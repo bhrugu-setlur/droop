@@ -1,0 +1,11 @@
+[
+  {
+    "call": "call-0000",
+    "raw_byte_len": 1069600,
+    "raw_sha256": "4a5fb4625aaae218e7ab1010911b1eecee4c4583202574bf7d36e13ceb8fe240",
+    "gzip_byte_len": 94042,
+    "gzip_sha256": "d9270ff70f7a16b4369683ee1932118e705118e9d9ce6f473accf5e81a608a95",
+    "deck_sha256": "b526ef67e02b801a2f9f7ea0b246cedbacb637fa184d5744355a224d08fdcd49",
+    "parsed_native_proof": false
+  }
+]

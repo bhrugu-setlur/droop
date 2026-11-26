@@ -1,0 +1,1 @@
+{"classes": [{"key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]", "variant": null, "reason": "its VDD side is already tabled (step 5 follow-up 1, the whole CPU range); step 8 adds its ground side only"}]}

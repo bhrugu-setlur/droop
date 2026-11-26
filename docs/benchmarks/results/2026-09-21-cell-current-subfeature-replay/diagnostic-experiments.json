@@ -1,0 +1,463 @@
+[
+  {
+    "name": "extrema-mixed",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.2610334332478216e-05,
+            "maximum_smooth_difference_a": 1.1238148211020577e-06,
+            "peak_knot_difference_a": 1.1238148211020577e-06,
+            "peak_time_s": -8.333195744147348e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: jump one-sided current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  },
+  {
+    "name": "hysteresis-side",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.2544806702819681e-05,
+            "maximum_smooth_difference_a": 1.7339149425819555e-06,
+            "peak_knot_difference_a": 1.7339149425819555e-06,
+            "peak_time_s": -8.333191373263389e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.726614428230291e-05,
+            "maximum_smooth_difference_a": 1.4894773677011972e-06,
+            "peak_knot_difference_a": 1.4894773677011972e-06,
+            "peak_time_s": 6.626722274968826e-12
+          }
+        ]
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  },
+  {
+    "name": "hysteresis-half-side-v3",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.2544806702819681e-05,
+            "maximum_smooth_difference_a": 1.2201893605969932e-06,
+            "peak_knot_difference_a": 1.2201893605969932e-06,
+            "peak_time_s": -8.333191373263389e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.726614428230291e-05,
+            "maximum_smooth_difference_a": 1.4894773677011972e-06,
+            "peak_knot_difference_a": 1.4894773677011972e-06,
+            "peak_time_s": 6.626722274968826e-12
+          }
+        ]
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  },
+  {
+    "name": "phase-half-side-complete",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -7.927412145945916e-06,
+            "maximum_smooth_difference_a": 1.8663732382969741e-06,
+            "peak_knot_difference_a": 1.8663732382969741e-06,
+            "peak_time_s": -8.333332104638719e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -1.726614428230291e-05,
+            "maximum_smooth_difference_a": 1.4894773677011972e-06,
+            "peak_knot_difference_a": 1.4894773677011972e-06,
+            "peak_time_s": 6.626722274968826e-12
+          }
+        ]
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  },
+  {
+    "name": "production-focused",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 50,
+        "slew": 0,
+        "load": 1,
+        "state": "invalid",
+        "failures": [
+          "event levels 0/1: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": 5.6506593240765035e-05,
+            "maximum_smooth_difference_a": 1.018994017514834e-06,
+            "peak_knot_difference_a": 1.018994017514834e-06,
+            "peak_time_s": 1.0610708227340965e-10
+          }
+        ]
+      },
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -9.848610704293621e-06,
+            "maximum_smooth_difference_a": 2.099916029728209e-06,
+            "peak_knot_difference_a": 2.099916029728209e-06,
+            "peak_time_s": -8.333189586735246e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: jump one-sided current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 65,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 0/1: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": 4.6143577343781976e-05,
+            "maximum_smooth_difference_a": 1.2217066464443902e-06,
+            "peak_knot_difference_a": 1.2217066464443902e-06,
+            "peak_time_s": 1.0643789457642989e-10
+          }
+        ]
+      },
+      {
+        "event": 78,
+        "slew": 0,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 82,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  },
+  {
+    "name": "bounded-production-focused",
+    "scope": "development diagnostic; not a native result",
+    "cases": [
+      {
+        "event": 50,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 52,
+        "slew": 0,
+        "load": 0,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": [
+          {
+            "fine_current_at_peak_a": -9.848610704293621e-06,
+            "maximum_smooth_difference_a": 2.099916029728209e-06,
+            "peak_knot_difference_a": 2.099916029728209e-06,
+            "peak_time_s": -8.333189586735246e-12
+          }
+        ]
+      },
+      {
+        "event": 55,
+        "slew": 0,
+        "load": 2,
+        "state": "invalid",
+        "failures": [
+          "event levels 1/2: case error: jump one-sided current difference exceeds its inclusive budget"
+        ],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 65,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 1,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 70,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 0,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 78,
+        "slew": 1,
+        "load": 0,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      },
+      {
+        "event": 82,
+        "slew": 0,
+        "load": 2,
+        "state": "validated",
+        "failures": [],
+        "smooth_failure_peaks": []
+      }
+    ]
+  }
+]

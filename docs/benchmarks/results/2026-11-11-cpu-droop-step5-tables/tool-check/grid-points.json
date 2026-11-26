@@ -1,0 +1,5 @@
+[
+ {"event": 34, "slew_s": 1e-11, "load_f": 5e-16, "why": "clkbuf_16 rising at the accepted grid's corner (a stored reference, no blending)"},
+ {"event": 35, "slew_s": 1e-11, "load_f": 5e-16, "why": "clkbuf_16 falling at the same corner"},
+ {"event": 36, "slew_s": 1e-11, "load_f": 5e-16, "why": "edfxtp_1 clock rise (D=DE=Q=0) at the same corner"}
+]

@@ -1,0 +1,260 @@
+# PowerScope fixture-C static cross-check
+# status=PASS
+# run_suffix=final-1
+# measured_commit_sha=03645e52a7a0fe91194df4e7dda515890ecb378b
+# exact_command=POWERSCOPE_FIXTURE_C_RAW_DIR=scratch/fixture-c/final-1 POWERSCOPE_FIXTURE_C_EVIDENCE=docs/benchmarks/results/2026-08-24-fixture-c-static-cross-check.txt cargo test --release --test fixture_c_openroad fixture_c_static_gate -- --ignored --exact --nocapture
+# input_hashes_cpu_def=8f0f09f18ce0190de066d46c0bbfd465db1f6a2efba17aaed2e5c055d7717da2
+# input_hashes_exporter_tcl=615c6c53e03ea724b6c0c99684b06258602ea084802682604d3a7e79d9ca6dfc
+# input_hashes_frozen_analysis=558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae
+# input_hashes_gate_reference=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# input_hashes_liberty=ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9
+# input_hashes_merged_cell_lef=44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5
+# input_hashes_set_rc=6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a
+# input_hashes_technology_lef=8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e
+# output_hashes_pdn_spice=f43c3c5bfdbb90b3caa4160419acef90be2c8c0f3f63beea6252d4abc7f1e1a1
+# output_hashes_pdnsim_baseline_csv=4902ec5381bd07319b2c65496d9562a2cdd38ee3bac6c0c829ae40b6df1c8738
+# output_hashes_pdnsim_export_csv=4902ec5381bd07319b2c65496d9562a2cdd38ee3bac6c0c829ae40b6df1c8738
+# tool_identity_benchmark_binary=fixture_c_bench_release
+# tool_identity_openroad_commit=OpenROAD 26Q3-528-g20d2d5c16e
+# container_identity=sha256:1671deadac534ca2caf402d2b50d2ac8451f2cd2ed210c691e3b004dcc91ce75
+# manifest_absolute_current_sum_amps=2.97504272868256869e-1
+# manifest_analysis_corner=default
+# manifest_binding_current_balance_amps=2.79482270659769938e-9
+# manifest_binding_power_balance_watts=5.03047042171541389e-9
+# manifest_binding_resistor_loss_watts=8.60437026279433113e-5
+# manifest_binding_signed_sink_power_watts=5.35421602821478437e-1
+# manifest_binding_source_current_amps=2.97504250863653785e-1
+# manifest_binding_source_power_watts=5.35507651554576802e-1
+# manifest_conductance_max_siemens=1.00000000000000000e3
+# manifest_conductance_min_siemens=3.63651306399135621e-1
+# manifest_container_digest=sha256:1671deadac534ca2caf402d2b50d2ac8451f2cd2ed210c691e3b004dcc91ce75
+# manifest_current_rounding_interval_amps=[29743894006213405e-17,29756955607552815e-17]
+# manifest_dbu_per_micron=1000
+# manifest_device_count_fixed_sources=4360
+# manifest_device_count_resistors=270281
+# manifest_device_count_sinks=14276
+# manifest_input_sha256_cpu_def=8f0f09f18ce0190de066d46c0bbfd465db1f6a2efba17aaed2e5c055d7717da2
+# manifest_input_sha256_exporter_tcl=615c6c53e03ea724b6c0c99684b06258602ea084802682604d3a7e79d9ca6dfc
+# manifest_input_sha256_frozen_analysis=558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae
+# manifest_input_sha256_gate_reference=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# manifest_input_sha256_liberty=ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9
+# manifest_input_sha256_merged_cell_lef=44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5
+# manifest_input_sha256_set_rc=6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a
+# manifest_input_sha256_technology_lef=8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e
+# manifest_manifest_complete=PASS
+# manifest_manifest_schema=fixture-c-export-v1
+# manifest_matched_master_names=sky130_fd_sc_hd__fill_1,sky130_fd_sc_hd__fill_2,sky130_fd_sc_hd__fill_4,sky130_fd_sc_hd__fill_8,sky130_fd_sc_hd__tapvpwrvgnd_1
+# manifest_matched_physical_cell_count=143760
+# manifest_max_assembled_row_width=9
+# manifest_node_class_boundary_pin=40
+# manifest_node_class_grid=102885
+# manifest_node_class_instance_terminal=152120
+# manifest_openroad_version=OpenROAD 26Q3-528-g20d2d5c16e
+# manifest_operating_point_activity=0.5
+# manifest_operating_point_clock_ghz=1
+# manifest_operating_point_rail_volts=1.8
+# manifest_output_sha256_pdn_spice=f43c3c5bfdbb90b3caa4160419acef90be2c8c0f3f63beea6252d4abc7f1e1a1
+# manifest_output_sha256_pdnsim_baseline_csv=4902ec5381bd07319b2c65496d9562a2cdd38ee3bac6c0c829ae40b6df1c8738
+# manifest_output_sha256_pdnsim_export_csv=4902ec5381bd07319b2c65496d9562a2cdd38ee3bac6c0c829ae40b6df1c8738
+# manifest_pdnsim_baseline_average_drop_volts=882e-7
+# manifest_pdnsim_baseline_percentage_drop=7e-2
+# manifest_pdnsim_baseline_total_power_watts=536e-3
+# manifest_pdnsim_baseline_worstcase_drop_volts=12e-4
+# manifest_pdnsim_export_average_drop_volts=882e-7
+# manifest_pdnsim_export_percentage_drop=7e-2
+# manifest_pdnsim_export_total_power_watts=536e-3
+# manifest_pdnsim_export_worstcase_drop_volts=12e-4
+# manifest_resistance_max_ohms=2.74988700000000019e0
+# manifest_resistance_min_ohms=1.00000000000000002e-3
+# manifest_signed_current_sum_amps=2.97504248068835075e-1
+# manifest_spice_complete_footer=PASS
+# phase_output_preflight=PASS
+# phase_host_identity=PASS
+# phase_container_identity=PASS
+# phase_openroad_identity=PASS
+# phase_export=PASS
+# phase_export_validation=PASS
+# phase_parse=PASS
+# phase_benchmark=PASS
+# phase_manifest=PASS
+# phase_comparison=PASS
+# phase_gate=PASS
+# winner=faer-cholesky
+# binding_gate=PASS
+# benchmark_limits poll_interval_ms=50 timeout_seconds=120 memory_limit_bytes=25769803776 cross_method_limit_V=1.000000000e-6
+# benchmark_run method=faer-cholesky threads=1 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=401883136 time_l_peak_resident_bytes=410845184 conservative_peak_bytes=410845184 sampling_miss_bytes=8962048 failure_code=NONE failure=NONE
+# benchmark_run method=faer-cholesky threads=1 repetition=1 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=399867904 time_l_peak_resident_bytes=407732224 conservative_peak_bytes=407732224 sampling_miss_bytes=7864320 failure_code=NONE failure=NONE
+# benchmark_run method=faer-cholesky threads=1 repetition=2 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=408682496 time_l_peak_resident_bytes=411746304 conservative_peak_bytes=411746304 sampling_miss_bytes=3063808 failure_code=NONE failure=NONE
+# benchmark_run method=faer-cholesky threads=8 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=393461760 time_l_peak_resident_bytes=404963328 conservative_peak_bytes=404963328 sampling_miss_bytes=11501568 failure_code=NONE failure=NONE
+# benchmark_run method=faer-lu threads=1 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=481198080 time_l_peak_resident_bytes=482983936 conservative_peak_bytes=482983936 sampling_miss_bytes=1785856 failure_code=NONE failure=NONE
+# benchmark_run method=faer-lu threads=1 repetition=1 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=473382912 time_l_peak_resident_bytes=479232000 conservative_peak_bytes=479232000 sampling_miss_bytes=5849088 failure_code=NONE failure=NONE
+# benchmark_run method=faer-lu threads=1 repetition=2 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=476938240 time_l_peak_resident_bytes=482803712 conservative_peak_bytes=482803712 sampling_miss_bytes=5865472 failure_code=NONE failure=NONE
+# benchmark_run method=faer-lu threads=8 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=477904896 time_l_peak_resident_bytes=479068160 conservative_peak_bytes=479068160 sampling_miss_bytes=1163264 failure_code=NONE failure=NONE
+# benchmark_run method=sprs-ldl threads=1 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=633831424 time_l_peak_resident_bytes=632651776 conservative_peak_bytes=633831424 sampling_miss_bytes=1179648 failure_code=NONE failure=NONE
+# benchmark_run method=sprs-ldl threads=1 repetition=1 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=640303104 time_l_peak_resident_bytes=639123456 conservative_peak_bytes=640303104 sampling_miss_bytes=1179648 failure_code=NONE failure=NONE
+# benchmark_run method=sprs-ldl threads=1 repetition=2 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=634388480 time_l_peak_resident_bytes=633208832 conservative_peak_bytes=634388480 sampling_miss_bytes=1179648 failure_code=NONE failure=NONE
+# benchmark_run method=sprs-ldl threads=8 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=635273216 time_l_peak_resident_bytes=634093568 conservative_peak_bytes=635273216 sampling_miss_bytes=1179648 failure_code=NONE failure=NONE
+# benchmark_run method=full-mna threads=1 repetition=0 verdict=COMPLETE timed_out=false memory_limit_exceeded=false termination_signal=NONE nonzero_exit=false timing_malformed=false sampled_group_peak_bytes=358252544 time_l_peak_resident_bytes=365019136 conservative_peak_bytes=365019136 sampling_miss_bytes=6766592 failure_code=NONE failure=NONE
+# reduced_candidate method=faer-cholesky numerical_survivor=true reusable_factors=true deterministic=true thread_stable=true one_vs_eight_maximum_difference_V=0.000000000e0 selection_eligible=true median_peak_memory_bytes=410845184 median_factor_plus_solve_seconds=8.364916600e-2
+# reduced_candidate method=faer-lu numerical_survivor=true reusable_factors=true deterministic=true thread_stable=true one_vs_eight_maximum_difference_V=0.000000000e0 selection_eligible=true median_peak_memory_bytes=482803712 median_factor_plus_solve_seconds=2.020147490e-1
+# reduced_candidate method=sprs-ldl numerical_survivor=true reusable_factors=true deterministic=true thread_stable=true one_vs_eight_maximum_difference_V=0.000000000e0 selection_eligible=true median_peak_memory_bytes=634388480 median_factor_plus_solve_seconds=1.384027084e0
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-cholesky right_threads=1 right_repetition=1 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-cholesky right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-cholesky right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-cholesky right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-cholesky right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-lu right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-lu right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=faer-cholesky right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=faer-lu right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=faer-lu right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.723021891e-12 maximum_grid_vector_difference_V=1.920241743e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-cholesky left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=3.848699137e-12 maximum_grid_vector_difference_V=2.341860039e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=1 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=faer-lu right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=2 right_method=faer-lu right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=faer-lu left_threads=8 left_repetition=0 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=1.256772464e-13 maximum_grid_vector_difference_V=1.781330639e-11 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=1 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=0 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=1 right_repetition=2 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=1 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# reduced_cross_method left_method=sprs-ldl left_threads=1 left_repetition=2 right_method=sprs-ldl right_threads=8 right_repetition=0 worst_grid_drop_difference_V=0.000000000e0 maximum_grid_vector_difference_V=0.000000000e0 limit_V=1.000000000e-6 verdict=PASS
+# full_mna_non_gating worst_grid_drop_difference_V=2.595923476e-12 maximum_grid_vector_difference_V=3.415467908e-11 reduced_limit_V=1.000000000e-6 verdict=DIAGNOSTIC_ONLY
+# benchmark_selection selected_backend=faer-cholesky binding_method=faer-cholesky failure_codes=NONE failure_reasons=NONE
+# PowerScope fixture-C static cross-check
+# measured_commit_sha=03645e52a7a0fe91194df4e7dda515890ecb378b
+# frozen_reference_sha256=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# input_hashes.cpu_def=8f0f09f18ce0190de066d46c0bbfd465db1f6a2efba17aaed2e5c055d7717da2
+# input_hashes.exporter_tcl=615c6c53e03ea724b6c0c99684b06258602ea084802682604d3a7e79d9ca6dfc
+# input_hashes.frozen_analysis=558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae
+# input_hashes.gate_reference=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# input_hashes.liberty=ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9
+# input_hashes.merged_cell_lef=44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5
+# input_hashes.set_rc=6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a
+# input_hashes.technology_lef=8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e
+# tool_identities.benchmark_binary=fixture_c_bench_release
+# tool_identities.openroad_commit=OpenROAD 26Q3-528-g20d2d5c16e
+# container_identity=sha256:1671deadac534ca2caf402d2b50d2ac8451f2cd2ed210c691e3b004dcc91ce75
+# operating_point=rail_V:1.8 clock_GHz:1 activity:0.5
+# matched_physical_cells=143760 masters=sky130_fd_sc_hd__fill_1,sky130_fd_sc_hd__fill_2,sky130_fd_sc_hd__fill_4,sky130_fd_sc_hd__fill_8,sky130_fd_sc_hd__tapvpwrvgnd_1
+# pdnsim_baseline total_power_W=536e-3 average_drop_V=882e-7 worstcase_drop_V=12e-4 percentage_drop=7e-2
+# pdnsim_export total_power_W=536e-3 average_drop_V=882e-7 worstcase_drop_V=12e-4 percentage_drop=7e-2
+# export_workaround_csvs_identical=PASS
+# node_counts grid=102885 instance_terminal=152120 boundary_pin=40 device_counts resistors=270281 sinks=14276 fixed_sources=4360 matrix unknowns=250685 nonzeros=767495
+# currents signed_A=2.975042481e-1 absolute_A=2.975042729e-1 negative_count=90 current_interval_A=[2.974389401e-1,2.975695561e-1] power_interval_W=[5.353900921e-1,5.356252009e-1] power_interval_overlap=PASS
+# resistance_ohms=[1.000000000e-3,2.749887000e0] conductance_siemens=[3.636513064e-1,1.000000000e3]
+# solve assemble_seconds=1.479109170e-1 factor_seconds=6.481054200e-2 solve_seconds=1.790958300e-2 symbolic_analysis_seconds=4.081933400e-2 numeric_factorization_seconds=2.399120800e-2 max_matrix_row_width=9
+# numerical residual_A=3.587130593e-12 absolute_residual_limit_A=3.378139049e-9 componentwise_backward_error=2.507399580e-16 componentwise_backward_error_limit=1.563194019e-13 remaining_error_V=2.144818036e-11 remaining_error_limit_V=1.000000000e-6 verdict=PASS source_current_A=2.975042509e-1 current_balance_A=2.794822707e-9 source_power_W=5.355076516e-1 signed_sink_power_W=5.354216028e-1 resistor_loss_W=8.604370263e-5 power_balance_W=5.030470422e-9
+# voltage_extrema rail_V=1.800000000e0 grid_min_V=1.798804377e0 instance_min_V=1.798804106e0 boundary_min_V=1.800000000e0 above_rail_count=187 maximum_above_rail_V=5.207168030e-12
+# per_instance_diagnostics matched_rows=158036 join_misses=0 max_abs_V=6.252845774e-7 mean_abs_V=2.368116598e-7 rms_abs_V=2.805472428e-7 p50_abs_V=2.348267851e-7 p90_abs_V=4.467381824e-7 p99_abs_V=4.969379848e-7 p99.9_abs_V=5.289278642e-7
+# top_50 rank instance terminal layer x_dbu y_dbu pdnsim_V powerscope_V signed_difference_V absolute_difference_V
+1 clkbuf_leaf_57_clk VPWR li1 232760 380800 1.799546000e0 1.799546625e0 6.252845774e-7 6.252845774e-7
+2 clkbuf_leaf_480_clk VPWR li1 120520 27200 1.799483000e0 1.799482395e0 -6.045793577e-7 6.045793577e-7
+3 FILLER_68_871 VPWR li1 403880 190400 1.799578000e0 1.799577399e0 -6.010005968e-7 6.010005968e-7
+4 clkbuf_leaf_42_clk VPWR li1 116840 484160 1.799605000e0 1.799604400e0 -6.000228165e-7 6.000228165e-7
+5 clkbuf_leaf_55_clk VPWR li1 193200 418880 1.799624000e0 1.799624596e0 5.962814829e-7 5.962814829e-7
+6 FILLER_132_371 VPWR li1 173880 364480 1.799494000e0 1.799493407e0 -5.930982545e-7 5.930982545e-7
+7 FILLER_149_1437 VPWR li1 662860 408000 1.799636000e0 1.799636592e0 5.922652129e-7 5.922652129e-7
+8 FILLER_149_1439 VPWR li1 663550 408000 1.799636000e0 1.799636592e0 5.922652129e-7 5.922652129e-7
+9 TAP_TAPCELL_ROW_149_5948 VPWR li1 664010 408306 1.799636000e0 1.799636592e0 5.922652129e-7 5.922652129e-7
+10 FILLER_148_1444 VPWR li1 667460 408000 1.799688000e0 1.799688592e0 5.916179153e-7 5.916179153e-7
+11 FILLER_149_1441 VPWR li1 666080 408000 1.799688000e0 1.799688592e0 5.916179153e-7 5.916179153e-7
+12 _16264_ VPWR li1 314180 391680 1.799314000e0 1.799313412e0 -5.881196601e-7 5.881196601e-7
+13 FILLER_256_151 VPWR li1 72680 701760 1.799502000e0 1.799502586e0 5.860982997e-7 5.860982997e-7
+14 FILLER_131_2145 VPWR li1 989920 359040 1.799543000e0 1.799543586e0 5.857820542e-7 5.857820542e-7
+15 clkbuf_leaf_92_clk VPWR li1 338100 647360 1.799574000e0 1.799574585e0 5.854211185e-7 5.854211185e-7
+16 FILLER_218_684 VPWR li1 316940 598400 1.799432000e0 1.799431419e0 -5.814251696e-7 5.814251696e-7
+17 FILLER_70_731 VPWR li1 339480 195840 1.799568000e0 1.799567421e0 -5.794160032e-7 5.794160032e-7
+18 FILLER_393_837 VPWR li1 386860 1071680 1.799655000e0 1.799654422e0 -5.776611112e-7 5.776611112e-7
+19 output72 VPWR li1 386860 1071680 1.799655000e0 1.799654422e0 -5.776611112e-7 5.776611112e-7
+20 FILLER_68_1464 VPWR li1 675740 190400 1.799684000e0 1.799683425e0 -5.753176127e-7 5.753176127e-7
+21 FILLER_68_1468 VPWR li1 677120 190400 1.799684000e0 1.799683425e0 -5.753176127e-7 5.753176127e-7
+22 FILLER_114_1631 VPWR li1 753480 315520 1.799576000e0 1.799575425e0 -5.750868046e-7 5.750868046e-7
+23 FILLER_256_679 VPWR li1 315560 701760 1.799535000e0 1.799534426e0 -5.740367344e-7 5.740367344e-7
+24 FILLER_393_839 VPWR li1 387550 1071680 1.799655000e0 1.799654427e0 -5.733051112e-7 5.733051112e-7
+25 TAP_TAPCELL_ROW_393_15576 VPWR li1 388010 1071986 1.799655000e0 1.799654427e0 -5.733051112e-7 5.733051112e-7
+26 FILLER_224_864 VPWR li1 399740 614720 1.799317000e0 1.799317573e0 5.731482795e-7 5.731482795e-7
+27 FILLER_224_868 VPWR li1 401120 614720 1.799317000e0 1.799317573e0 5.731482795e-7 5.731482795e-7
+28 FILLER_194_782 VPWR li1 362940 533120 1.799654000e0 1.799653429e0 -5.706644410e-7 5.706644410e-7
+29 FILLER_195_781 VPWR li1 362480 533120 1.799654000e0 1.799653429e0 -5.706644410e-7 5.706644410e-7
+30 dmem_inst.mem\[131\]\[5\]$_DFFE_PP_ VPWR li1 561660 190400 1.799507000e0 1.799507569e0 5.686940543e-7 5.686940543e-7
+31 FILLER_140_431 VPWR li1 200560 386240 1.799552000e0 1.799551431e0 -5.685250561e-7 5.685250561e-7
+32 FILLER_140_435 VPWR li1 201940 386240 1.799552000e0 1.799551431e0 -5.685250561e-7 5.685250561e-7
+33 FILLER_141_429 VPWR li1 200560 386240 1.799552000e0 1.799551431e0 -5.685250561e-7 5.685250561e-7
+34 FILLER_129_1261 VPWR li1 583280 353600 1.799689000e0 1.799688432e0 -5.682750981e-7 5.682750981e-7
+35 FILLER_112_1015 VPWR li1 468510 310080 1.799563000e0 1.799563566e0 5.655833162e-7 5.655833162e-7
+36 FILLER_113_1015 VPWR li1 468510 310080 1.799563000e0 1.799563566e0 5.655833162e-7 5.655833162e-7
+37 clkbuf_leaf_402_clk VPWR li1 529460 397120 1.799524000e0 1.799524564e0 5.643895062e-7 5.643895062e-7
+38 FILLER_175_421 VPWR li1 196880 478720 1.799728000e0 1.799727436e0 -5.640874625e-7 5.640874625e-7
+39 FILLER_132_363 VPWR li1 170200 364480 1.799568000e0 1.799567437e0 -5.632086766e-7 5.632086766e-7
+40 FILLER_246_387 VPWR li1 179860 674560 1.799420000e0 1.799420563e0 5.631313236e-7 5.631313236e-7
+41 FILLER_246_389 VPWR li1 180550 674560 1.799420000e0 1.799420563e0 5.631313236e-7 5.631313236e-7
+42 FILLER_247_385 VPWR li1 180320 674560 1.799420000e0 1.799420563e0 5.631313236e-7 5.631313236e-7
+43 TAP_TAPCELL_ROW_246_9762 VPWR li1 181010 674253 1.799420000e0 1.799420563e0 5.631313236e-7 5.631313236e-7
+44 clkbuf_6_11_0_clk VPWR li1 153640 511360 1.799008000e0 1.799008563e0 5.631022781e-7 5.631022781e-7
+45 clkbuf_leaf_378_clk VPWR li1 772800 299200 1.799497000e0 1.799497562e0 5.620130517e-7 5.620130517e-7
+46 clkbuf_leaf_365_clk VPWR li1 584660 206720 1.799458000e0 1.799457438e0 -5.618871475e-7 5.618871475e-7
+47 clkload200 VPWR li1 469430 310080 1.799563000e0 1.799563562e0 5.618203160e-7 5.618203160e-7
+48 FILLER_40_1023 VPWR li1 472420 114240 1.799435000e0 1.799435562e0 5.615680272e-7 5.615680272e-7
+49 FILLER_40_1025 VPWR li1 473110 114240 1.799435000e0 1.799435562e0 5.615680272e-7 5.615680272e-7
+50 FILLER_41_1021 VPWR li1 471960 114240 1.799435000e0 1.799435562e0 5.615680272e-7 5.615680272e-7
+# benchmark_table method verdict median_peak_memory_bytes median_factor_plus_solve_seconds
+faer-cholesky SELECTED 410845184 8.364916600e-2
+faer-lu SELECTION_ELIGIBLE_NOT_SELECTED 482803712 2.020147490e-1
+full-mna BASELINE_COMPLETE_NON_GATING 365019136 2.262289160e-1
+sprs-ldl SELECTION_ELIGIBLE_NOT_SELECTED 634388480 1.384027084e0
+# binding_gate=PASS reference_drop_V=1.200000000e-3 powerscope_drop_V=1.195623234e-3 absolute_error_V=4.376765867e-6 percentage_error=3.647304889e-1 tolerance_V=2.400000000e-5
+# shared_extraction_caveat=PDNSim and PowerScope share OpenROAD write_pg_spice extraction; this comparison does not independently validate physical extraction.
+# single_scalar_claim=Only the Node_* worst-drop scalar is gated; per-instance values are diagnostic because the PDNSim CSV is limited to 1 µV resolution and no per-row gate was frozen.
+# day_5_decision=still-required
+# prior_attempt count=3
+# prior_attempt suffix=preliminary-1 result=ZERO_TEST_MATCH compact_report=NOT_WRITTEN raw_artifacts=NOT_CREATED
+# prior_attempt suffix=preliminary-2 result=OPENROAD_LAUNCHER_FAILURE compact_report=NOT_WRITTEN raw_artifacts=NOT_CREATED
+# prior_attempt suffix=preliminary-3 result=DUPLICATE_TERMINAL_COORDINATE compact_report=NOT_WRITTEN selection_and_gate_row=NOT_WRITTEN raw_export_and_candidate_artifacts=RETAINED
+# shared_extraction_caveat=PDNSim and PowerScope share OpenROAD write_pg_spice extraction; this comparison does not independently validate physical extraction.
+# faer_continuing_role=faer remains the existing MNA and transient solver dependency regardless of the fixture-C backend decision.

@@ -1,0 +1,36 @@
+{
+  "format": "powerscope-uneven-grid-rerun-policy-v2",
+  "input_manifest_sha256": "4ab6dd85372e8321859511cda222461752743c54135714c696693f01b6635de8",
+  "base_policy_sha256": "0a69877f3210ff13a693337f1f7969a70e9931b7afc1211b30f28557268df33c",
+  "source_rerun_policy_sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+  "source_attempt_label": "uneven-rerun-20261028-r2-1-c",
+  "source_summary_sha256": "117a4bc21636f2f8006eb47d5df53df4ae9451c0b02ded7a1961ba348d9f0612",
+  "conditions": [
+    [
+      7,
+      0,
+      5
+    ],
+    [
+      7,
+      1,
+      4
+    ],
+    [
+      7,
+      2,
+      2
+    ]
+  ],
+  "recipe_scope": "every call of the listed conditions keeps the calibration recipe; only the event comparison changes",
+  "rungs": [
+    {
+      "id": "d",
+      "truncation_tolerance_scale": 1.0,
+      "voltage_tolerance_scale": 1.0,
+      "matrix_solver": "calibration",
+      "comparison": "corner_step_ends"
+    }
+  ],
+  "selection": "the listed conditions are invalid in the source rung, the last rung of the source rerun policy; comparison revision 15 adds the end of a current step at a prescribed input corner, resolved as a jump at one level only, as a paired landmark; every check and limit is unchanged"
+}

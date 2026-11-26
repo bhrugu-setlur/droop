@@ -1,0 +1,9 @@
+{
+  "status": "replied_non_contradictory",
+  "issue_identity": "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5",
+  "comment_identities": [
+    "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5#issuecomment-5465847439",
+    "https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_sc_hd/issues/5#issuecomment-5465895330"
+  ],
+  "judgment_basis": "Official issue and all two replies freshly fetched 2026-11-09T22:33:28.009852+00:00. Decision-relevant state, title, body and reply identities/bodies/update times match the retained full54 observation (projection 935bbecc3814a5f6c5039369a9bc93ede293fef7c5a8ad49fb626fec653ad935). Observation SHA-256 d86883adfb9a992965968f2a367af5ab79e4ad8f3b77ec8d5ac29dc831796a33. Replies offer provenance leads and neither contradict the existing user assumption nor confirm the exact pinned historical blob. No exact-blob license confirmation is claimed."
+}

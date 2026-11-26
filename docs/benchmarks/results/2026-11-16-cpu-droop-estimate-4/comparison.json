@@ -1,0 +1,178 @@
+{
+ "format": "droop-cpu-droop-comparison-v1",
+ "estimates": [
+  3,
+  4
+ ],
+ "worst_mv": [
+  6.869955050353482,
+  6.868037416065453
+ ],
+ "worst_node": [
+  "ITermNode_li1_96140_424320",
+  "ITermNode_li1_96140_424320"
+ ],
+ "rising_edges_max_mv": [
+  6.869955050353482,
+  6.868037416065453
+ ],
+ "falling_edges_max_mv": [
+  4.2387648444801584,
+  4.238767061311766
+ ],
+ "total_charge_pc": [
+  31833.79607512439,
+  31670.606772302122
+ ],
+ "average_current_ma": [
+  1.4339547781587565,
+  1.426603908662258
+ ],
+ "shares": {
+  "estimate_3": {
+   "accepted_model_share": 0.7743109873877057,
+   "step5_table_share": 0.16161789626748463,
+   "rough_share": 0.06407111634480973
+  },
+  "estimate_4": {
+   "accepted_model_share": 0.7783007837028787,
+   "step5_table_share": 0.1736906712912622,
+   "rough_share": 0.04800854500585924
+  }
+ },
+ "map_spots_over_12_windows": {
+  "clkbuf_6_8_0_clk": {
+   "cell": "clkbuf_16",
+   "current": "accepted model in both (worst dip)",
+   "node": "ITermNode_li1_96140_424320",
+   "estimate_3_mv": 6.869955050353482,
+   "estimate_4_mv": 6.868037415880268
+  },
+  "clkbuf_leaf_350_clk": {
+   "cell": "clkbuf_16",
+   "current": "accepted model in both (highest dip that moved by more than 0.1 mV)",
+   "node": "ITermNode_li1_671140_108800",
+   "estimate_3_mv": 5.50496589309879,
+   "estimate_4_mv": 5.757878824319107
+  },
+  "clkload17": {
+   "cell": "clkbuf_16, unloaded",
+   "current": "rough, now follow-up 2 table (6.9 um from clkbuf_leaf_350_clk)",
+   "node": "ITermNode_li1_678040_108800",
+   "estimate_3_mv": 3.601060913206666,
+   "estimate_4_mv": 3.993889855689714
+  },
+  "clkload7": {
+   "cell": "clkbuf_16, unloaded",
+   "current": "rough, now follow-up 2 table (step 6 block)",
+   "node": "ITermNode_li1_96140_418880",
+   "estimate_3_mv": 1.8847061335529602,
+   "estimate_4_mv": 2.2210645672260387
+  },
+  "clkload52": {
+   "cell": "clkbuf_16, unloaded",
+   "current": "rough, now follow-up 2 table (largest rise)",
+   "node": "ITermNode_li1_903440_995520",
+   "estimate_3_mv": 1.93735469979317,
+   "estimate_4_mv": 2.5896098063620254
+  },
+  "clkload131": {
+   "cell": "clkbuf_1",
+   "current": "rough, now follow-up 2 table (step 6 block)",
+   "node": "ITermNode_li1_119370_413440",
+   "estimate_3_mv": 0.590266215369617,
+   "estimate_4_mv": 0.6540123078866422
+  },
+  "clkload283": {
+   "cell": "clkbuf_1",
+   "current": "rough, now follow-up 2 table (largest drop)",
+   "node": "ITermNode_li1_944610_386240",
+   "estimate_3_mv": 1.9934472082574484,
+   "estimate_4_mv": 1.7756312244132655
+  },
+  "clkload371": {
+   "cell": "clkbuf_1",
+   "current": "rough, now follow-up 2 table",
+   "node": "ITermNode_li1_611570_582080",
+   "estimate_3_mv": 0.5778808229468524,
+   "estimate_4_mv": 0.3888246163639142
+  },
+  "place2563": {
+   "cell": "buf_12",
+   "current": "follow-up 1 table in both",
+   "node": "ITermNode_li1_991300_342720",
+   "estimate_3_mv": 5.63580683860776,
+   "estimate_4_mv": 5.635696745330154
+  },
+  "clkload8": {
+   "cell": "inv_6",
+   "current": "step 5 table in both",
+   "node": "ITermNode_li1_95910_511360",
+   "estimate_3_mv": 5.6881615071895375,
+   "estimate_4_mv": 5.688161495352784
+  },
+  "clkload62": {
+   "cell": "bufinv_16",
+   "current": "step 5 table in both",
+   "node": "ITermNode_li1_231380_179520",
+   "estimate_3_mv": 5.198984915986582,
+   "estimate_4_mv": 5.192628661482956
+  },
+  "clkload85": {
+   "cell": "bufinv_16",
+   "current": "step 5 table in both (falling-edge worst)",
+   "node": "ITermNode_li1_175720_293760",
+   "estimate_3_mv": 4.238764844479048,
+   "estimate_4_mv": 4.238767061309989
+  }
+ },
+ "largest_map_changes_mv": {
+  "drop": -0.21781598384418288,
+  "rise": 0.6522551065688553,
+  "nodes": 232378,
+  "nodes_changed_over_0.01_mv": 6131,
+  "nodes_changed_over_0.1_mv": 929
+ },
+ "follow_up_2_cells_charge_pc_and_events": {
+  "estimate_3": {
+   "clkbuf_1 rough": [
+    233.763,
+    55056
+   ],
+   "clkbuf_16 model": [
+    19761.599,
+    249528
+   ],
+   "clkbuf_16 rough": [
+    222.964,
+    4884
+   ],
+   "mux4_2 rough": [
+    68.986,
+    15344
+   ]
+  },
+  "estimate_4": {
+   "clkbuf_1 table": [
+    148.003,
+    55056
+   ],
+   "clkbuf_16 model": [
+    19761.599,
+    249528
+   ],
+   "clkbuf_16 table": [
+    182.331,
+    4884
+   ],
+   "mux4_2 rough": [
+    6.547,
+    755
+   ],
+   "mux4_2 table": [
+    25.644,
+    14589
+   ]
+  }
+ }
+}

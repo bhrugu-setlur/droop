@@ -1,0 +1,308 @@
+{
+ "format": "droop-cell-char-held-out-contract-v1",
+ "design": "docs/development/cpu-droop-step5-design.md",
+ "tool_commit": "7f04c72199a2c925cd4cd101c18826ae2ebbc623",
+ "seed": 20261112,
+ "extra_classes": [
+  0
+ ],
+ "plan_sha256": "6a982d749afd8a73ed76f25a34c93229246f4e4522872f04baea862406ffd28c",
+ "build_report_sha256": "048e9b765d86b3a74394f14638c11cccf443674f72af85f6255ec6c0a18072b8",
+ "tables_json_sha256": "f466ecc6ba277e5e9a5924546eaa10420d0c1bc8d7a0ac74eb729371990d08d1",
+ "tables_bin_sha256": "0a85a17513ad0a4d293610678a8223c7096eeb62a5e9679bc4f4cd1d17deb979",
+ "source_files_sha256": {
+  "liberty": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+  "hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice": "624808d817faf1b89a4299580acb8873fc0b6e9898cc3cfab8493bff836f1101",
+  "hd/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice": "177efc583f3a22372d2ba074cbf77d9042f99b379313c7df4f53c6131d676fdf",
+  "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice": "3ed30faa0667a26d546e91d24d5678439a1665a559ca208b993aaad2d0d6dbf2",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_6.spice": "ef7e92b919b4d952e41b8f995fc5e5e2d47c060dd4ff7e0b59033c935417230c",
+  "hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice": "1e11557f4f816c4e4e4e941cd5507c76ca15720106156b3d0095a48f9c3271d3",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+  "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+  "hd/cells/buf/sky130_fd_sc_hd__buf_12.spice": "4288d2f35a81e4b0137698998b276f8afd66d675b69b2979054345f4f35f1146",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_16.spice": "c016c54d03f4c3acdc2a482816434d59e4176fa42e99568f210c71f4dab442de"
+ },
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ },
+ "deck_rules": {
+  "origin_s": 1.9e-08,
+  "stop_s": 3e-08,
+  "levels_max_step_s": {
+   "0": 2.5e-13,
+   "1": 1.25e-13
+  },
+  "slew_fraction": 0.6,
+  "options": ".option method=gear reltol=7.5e-7 abstol=1e-12 chgtol=4e-22 vntol=1e-6 trtol=1\n.option itl4=1000000\n"
+ },
+ "curve_window_s": [
+  -2e-09,
+  1e-08
+ ],
+ "bin_s": 2.5e-13,
+ "limits": {
+  "energy_share": 0.1,
+  "integrated_share": 0.2,
+  "peak_share": 0.2,
+  "peak_floor_a": 1e-05,
+  "averaging_s": 1e-11,
+  "timing_share": 0.1,
+  "timing_floor_s": 2e-11,
+  "quiescent_share": 0.1,
+  "quiescent_floor_a": 1e-09,
+  "charge_floor_c": 1e-16,
+  "activity_floor_c": 2e-17,
+  "baseline_factor": 10.0
+ },
+ "rules": [
+  "Every deck runs once at levels 0 and 1; no retries, no resume, no replacement points.",
+  "A reference is invalid if ngspice fails, its output logic or quiet windows are wrong, or levels 0 and 1 differ by more than 0.1 of any allowance.",
+  "A valid point passes when every ratio of the saved prediction against the level-0 reference is at most 1.0; an active reference with unresolved timing is invalid.",
+  "Outcome: PASS if every point is valid and passes; FAIL if any valid point fails; otherwise INVALID. Every point is reported."
+ ],
+ "points": [
+  {
+   "point": 0,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 6.894975184765828e-10,
+   "load_f": 3.3307251642862227e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h00.bin",
+   "prediction_sha256": "4c872c6e567fbf5671cdaafd00fa08d21da46fbe548bd6f2ba6d4583d290e5d2"
+  },
+  {
+   "point": 1,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 4.429858092090134e-10,
+   "load_f": 4.637858748818167e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h01.bin",
+   "prediction_sha256": "796dcb2107190065887bc427e046ba9970e20bbc83dfe8cad87f974274d61f70"
+  },
+  {
+   "point": 2,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 3.3993836204807547e-10,
+   "load_f": 3.713056796840827e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h02.bin",
+   "prediction_sha256": "7ff3775a044e335bda1b81a3726ce66b9c8206ed9335b199ab0edc5ec63dd75e"
+  },
+  {
+   "point": 3,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 4.3217323840332457e-10,
+   "load_f": 4.2469069050279237e-13,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h03.bin",
+   "prediction_sha256": "3ff5166b51c70d816eaade1854e3a978d1677e27010c13985cae615cab85de55"
+  },
+  {
+   "point": 4,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 1.9998324575845387e-10,
+   "load_f": 3.2509097194875427e-13,
+   "expected": {
+    "X": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h04.bin",
+   "prediction_sha256": "54dc3f06e220f49d90abcb544629ae231aade4fd2c173a6b34276fa5b13dbf11"
+  },
+  {
+   "point": 5,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__buf_12\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 3.0193856458618823e-10,
+   "load_f": 3.452606856279995e-13,
+   "expected": {
+    "X": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h05.bin",
+   "prediction_sha256": "3bb1c8dac7bdf0322608b7095b6b5febc35a7639ae130ba2fc553bd651469836"
+  },
+  {
+   "point": 6,
+   "class": 2,
+   "key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 7.713733774511651e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h06.bin",
+   "prediction_sha256": "71c9f5f38cc2b3348100349ae6497b62f43cccaa3a3df797c631fa98f3459cfd"
+  },
+  {
+   "point": 7,
+   "class": 2,
+   "key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 8.920321475131633e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h07.bin",
+   "prediction_sha256": "278f1335af1951b957dd3bae57b65ae59f3b1f58716660085ac82ce997ac0a88"
+  },
+  {
+   "point": 8,
+   "class": 3,
+   "key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.4904274141989152e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h08.bin",
+   "prediction_sha256": "6e724164fa320a5a104ed782d554a10b606f3369ec5aeaa9f477b54671adbc9b"
+  },
+  {
+   "point": 9,
+   "class": 3,
+   "key": "[\"sky130_fd_sc_hd__inv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.316502550026951e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h09.bin",
+   "prediction_sha256": "f567b65a85f7193ab7b17c54e7e759f76f5e0d7604a573764cd59291cd3ae342"
+  }
+ ],
+ "jobs": [
+  {
+   "name": "h00-L0",
+   "deck_sha256": "80a9a5a9a2b9cbfe8aee169020cb92bbc7e19ba0f1f18b5fc9c0cbc72477e1b5"
+  },
+  {
+   "name": "h00-L1",
+   "deck_sha256": "7a8b0c44ff71cedbea1a271fc550fa78dc8d6f693a39c82d59a17d0b037802fe"
+  },
+  {
+   "name": "h01-L0",
+   "deck_sha256": "07b27c3156ff83c806bf4556a7349a311ab5371fea39dbd2259fb61edb36c568"
+  },
+  {
+   "name": "h01-L1",
+   "deck_sha256": "99bea80892c5a96262fe0bb7198f9cc633bbaa3aa0f301c78787b9fc96fa6805"
+  },
+  {
+   "name": "h02-L0",
+   "deck_sha256": "943c985ded7d83091ba9f94ea1d0c4d08367e2c3665c8c3347f0e7ae6ab0f05e"
+  },
+  {
+   "name": "h02-L1",
+   "deck_sha256": "6e4907049fc8ab701f04ad8bad8ce0810e63ecb94ee07e34eccbbd693cdada54"
+  },
+  {
+   "name": "h03-L0",
+   "deck_sha256": "7e551f8746236630f2fbdd2672fe2141ca1d6983ebed0ebd468603198a4d2529"
+  },
+  {
+   "name": "h03-L1",
+   "deck_sha256": "f4265d2b73ca67b5346438df50c7a3d1484ec220312e4b31a6a5de1e05a252d0"
+  },
+  {
+   "name": "h04-L0",
+   "deck_sha256": "7ef105e6ebb2baaf742d697ccc2d70b84765ab56de759ad9dc1f579862cc4bf0"
+  },
+  {
+   "name": "h04-L1",
+   "deck_sha256": "c1f65358f7d4cbfdbfdba4ab5f941fc602d3ff0405eec2e2e234275d6f941bdf"
+  },
+  {
+   "name": "h05-L0",
+   "deck_sha256": "f39e8d793f8f68ff8cbf5a483b6434946578490d6e6f37bdabca53b43199ac10"
+  },
+  {
+   "name": "h05-L1",
+   "deck_sha256": "0961468611a6387b977f6b9d3b792520809d23ca6c3be9529ccf92d22f722392"
+  },
+  {
+   "name": "h06-L0",
+   "deck_sha256": "72b44fde1694520ad4b270caaa5a6af261a5a0cedb6b5a1d22228d656393c972"
+  },
+  {
+   "name": "h06-L1",
+   "deck_sha256": "4a5d478ed146f7e0078d544492896f7216fcb9fd98fd3614dc024e81279cfd87"
+  },
+  {
+   "name": "h07-L0",
+   "deck_sha256": "1ccc68ed1dd4a0bcde95deb9116f366722a77cccac52a37f86cf912d85952ee6"
+  },
+  {
+   "name": "h07-L1",
+   "deck_sha256": "d06b4d8177cb044d999a183bb8953f0fd85bef72fb171a607a7b84229c2104b9"
+  },
+  {
+   "name": "h08-L0",
+   "deck_sha256": "b23a6ba71e8368146bc9bb9c4bb352a8d0a762cf5d8a435d506c4d4f1325e28e"
+  },
+  {
+   "name": "h08-L1",
+   "deck_sha256": "224e76d7219ccc6f48f3377170bc1579ade16e70b435775a8374e601db606105"
+  },
+  {
+   "name": "h09-L0",
+   "deck_sha256": "5d614a9ebd3e2e427f5db63af0d9faebfb76f23507265ce8bcd3e8539b935258"
+  },
+  {
+   "name": "h09-L1",
+   "deck_sha256": "a1cebb4496dfa3746923390a633450ebafe7cabeed3e87256b3cb5842bb49c45"
+  }
+ ]
+}

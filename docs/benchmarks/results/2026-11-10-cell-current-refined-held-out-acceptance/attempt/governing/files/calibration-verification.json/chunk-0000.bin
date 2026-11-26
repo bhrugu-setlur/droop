@@ -1,0 +1,62 @@
+{
+  "format": "powerscope-uneven-grid-calibration-verification-v1",
+  "passed": true,
+  "verified_at_utc": "2026-11-09T22:36:06.133088+00:00",
+  "command": "prepare-acceptance-refined (read-only)",
+  "executable_sha256": "fbce6bf11d358b39cc85ed552b773445bf5a21182eb66a1592d416cd56aee3f6",
+  "preparation_report_sha256": "894e5171949d1f747a750c2ce6fafecb402d35b60629f1295d90bdc9f3419efa",
+  "candidate_sha256": "34d48aab3d368452573ddc7c3e896345eff35f7c656a1be352108642c0d42764",
+  "model_assembly_summary_sha256": "932c26dd0890ebaa1bfb738a3f99a1abc209adb0151d286e5d067b0ebef485b4",
+  "calibration_sources": [
+    {
+      "attempt_label": "uneven-calibration-20261025-r2-2",
+      "byte_len": 87711641,
+      "summary_sha256": "a4ca9acf23db7af067fa59b466f3a8b0dbde02e6c009d096cfe80a6d618d5e94"
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-a",
+      "byte_len": 220970,
+      "summary_sha256": "45a77638a007bc20c31030a74f2cd21604a44cca7452e936321b1d6258ab29e1"
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-b",
+      "byte_len": 86070,
+      "summary_sha256": "1d85550ed1cf0952f8336ac8498081008f1f2f905487b7633b5db8fc4530a719"
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-c",
+      "byte_len": 71639,
+      "summary_sha256": "117a4bc21636f2f8006eb47d5df53df4ae9451c0b02ded7a1961ba348d9f0612"
+    },
+    {
+      "attempt_label": "uneven-corner-rerun-20261028-r2-1-d",
+      "byte_len": 36284,
+      "summary_sha256": "431d5f86ce97c24ccf6115a0888b6bf17995fa591a43fee4e59336079314c9ca"
+    },
+    {
+      "attempt_label": "uneven-refined-calibration-20261103-r2-1-n",
+      "byte_len": 157761979,
+      "summary_sha256": "2bcf8bd4a56cc9be4bba689dcc13ae14220aae8db6a5f2424afd1a217215d820"
+    },
+    {
+      "attempt_label": "uneven-refined-rerun-20261107-r2-1-a",
+      "byte_len": 386700,
+      "summary_sha256": "b28a1688fbf4284fb2ccb7d26aa928c574791fba44a581b1009f37db627c705b"
+    },
+    {
+      "attempt_label": "uneven-refined-rerun-20261107-r2-1-b",
+      "byte_len": 101046,
+      "summary_sha256": "0800b53e664db6db9c8bc3a847ee86d67bc03a2d5892ae5b391c5cd714130be1"
+    },
+    {
+      "attempt_label": "uneven-refined-rerun-20261107-r2-1-c",
+      "byte_len": 70927,
+      "summary_sha256": "141dee9a7837c906fea85f818f03382237a2c7a527ccc81d0ae8a9a26d6b03ff"
+    }
+  ],
+  "copies": "candidate/ and calibration-sources/<label>/summary.json are single-link clones of the retained originals; every hash is checked by the code at plan check and launch",
+  "prediction_index_sha256": "1c9de33e3f83a131a5ba477d0b6f97a3f5ba1ee727c1b84ed5332badd9a2a93a",
+  "verified_predictions": 336,
+  "deck_index_sha256": "e783a0b82daea98a8b656e643a26717f1b08698d522ccab744d5c25bba7b449d",
+  "native_calls_launched": 0
+}

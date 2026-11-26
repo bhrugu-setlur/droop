@@ -1,0 +1,722 @@
+{
+  "format_version": 1,
+  "authorization": {
+    "user_instruction": "I approve, keep going until a full calibration has started.",
+    "authorized_objective": "Resolve calibration blockers and start full calibration after actual independent admission.",
+    "specific_numerical_hypothesis_selected_within_authorized_objective": true,
+    "user_approval_of_this_specific_parameter_not_claimed": true
+  },
+  "stage": "fixed-full51-clock-selective-midpoint-grid-diagnostic",
+  "label": "full51-clock-selective-midpoint-grid-20261015-r2-1",
+  "coordinates": [
+    [
+      34,
+      5,
+      1
+    ],
+    [
+      34,
+      5,
+      2
+    ],
+    [
+      34,
+      5,
+      3
+    ],
+    [
+      34,
+      5,
+      4
+    ],
+    [
+      34,
+      5,
+      5
+    ],
+    [
+      34,
+      5,
+      6
+    ],
+    [
+      34,
+      6,
+      0
+    ],
+    [
+      34,
+      6,
+      1
+    ],
+    [
+      34,
+      6,
+      2
+    ],
+    [
+      34,
+      6,
+      3
+    ],
+    [
+      34,
+      6,
+      4
+    ],
+    [
+      34,
+      6,
+      5
+    ],
+    [
+      34,
+      6,
+      6
+    ],
+    [
+      35,
+      0,
+      0
+    ],
+    [
+      35,
+      0,
+      1
+    ],
+    [
+      35,
+      0,
+      3
+    ],
+    [
+      35,
+      0,
+      4
+    ],
+    [
+      35,
+      0,
+      5
+    ],
+    [
+      35,
+      0,
+      6
+    ],
+    [
+      35,
+      1,
+      0
+    ],
+    [
+      35,
+      1,
+      1
+    ],
+    [
+      35,
+      1,
+      2
+    ],
+    [
+      35,
+      1,
+      3
+    ],
+    [
+      35,
+      1,
+      4
+    ],
+    [
+      35,
+      1,
+      5
+    ],
+    [
+      35,
+      1,
+      6
+    ],
+    [
+      35,
+      2,
+      0
+    ],
+    [
+      35,
+      2,
+      1
+    ],
+    [
+      35,
+      2,
+      2
+    ],
+    [
+      35,
+      2,
+      3
+    ],
+    [
+      35,
+      2,
+      4
+    ],
+    [
+      35,
+      2,
+      5
+    ],
+    [
+      35,
+      2,
+      6
+    ],
+    [
+      35,
+      3,
+      0
+    ],
+    [
+      35,
+      3,
+      1
+    ],
+    [
+      35,
+      3,
+      2
+    ],
+    [
+      35,
+      3,
+      3
+    ],
+    [
+      35,
+      3,
+      4
+    ],
+    [
+      35,
+      3,
+      5
+    ],
+    [
+      35,
+      3,
+      6
+    ],
+    [
+      35,
+      4,
+      0
+    ],
+    [
+      35,
+      4,
+      1
+    ],
+    [
+      35,
+      4,
+      2
+    ],
+    [
+      35,
+      4,
+      3
+    ],
+    [
+      35,
+      4,
+      4
+    ],
+    [
+      35,
+      4,
+      5
+    ],
+    [
+      35,
+      4,
+      6
+    ],
+    [
+      35,
+      5,
+      0
+    ],
+    [
+      35,
+      5,
+      1
+    ],
+    [
+      35,
+      5,
+      2
+    ],
+    [
+      35,
+      5,
+      3
+    ],
+    [
+      35,
+      5,
+      4
+    ],
+    [
+      35,
+      5,
+      5
+    ],
+    [
+      35,
+      5,
+      6
+    ],
+    [
+      35,
+      6,
+      0
+    ],
+    [
+      35,
+      6,
+      1
+    ],
+    [
+      35,
+      6,
+      2
+    ],
+    [
+      35,
+      6,
+      3
+    ],
+    [
+      35,
+      6,
+      4
+    ],
+    [
+      35,
+      6,
+      5
+    ],
+    [
+      35,
+      6,
+      6
+    ],
+    [
+      47,
+      6,
+      4
+    ],
+    [
+      71,
+      1,
+      1
+    ],
+    [
+      34,
+      3,
+      1
+    ],
+    [
+      34,
+      1,
+      1
+    ],
+    [
+      34,
+      2,
+      6
+    ],
+    [
+      34,
+      1,
+      4
+    ],
+    [
+      34,
+      1,
+      6
+    ],
+    [
+      35,
+      0,
+      2
+    ],
+    [
+      13,
+      0,
+      1
+    ],
+    [
+      34,
+      0,
+      0
+    ],
+    [
+      34,
+      0,
+      1
+    ],
+    [
+      34,
+      0,
+      2
+    ],
+    [
+      34,
+      0,
+      3
+    ],
+    [
+      34,
+      0,
+      4
+    ],
+    [
+      34,
+      0,
+      5
+    ],
+    [
+      34,
+      0,
+      6
+    ],
+    [
+      34,
+      1,
+      0
+    ],
+    [
+      34,
+      1,
+      2
+    ],
+    [
+      34,
+      1,
+      3
+    ],
+    [
+      34,
+      1,
+      5
+    ],
+    [
+      34,
+      2,
+      0
+    ],
+    [
+      34,
+      2,
+      1
+    ],
+    [
+      34,
+      2,
+      2
+    ],
+    [
+      34,
+      2,
+      3
+    ],
+    [
+      34,
+      2,
+      4
+    ],
+    [
+      34,
+      2,
+      5
+    ],
+    [
+      34,
+      3,
+      0
+    ],
+    [
+      34,
+      3,
+      2
+    ],
+    [
+      34,
+      3,
+      4
+    ],
+    [
+      34,
+      3,
+      3
+    ],
+    [
+      34,
+      3,
+      5
+    ],
+    [
+      34,
+      3,
+      6
+    ],
+    [
+      34,
+      4,
+      0
+    ],
+    [
+      34,
+      4,
+      1
+    ],
+    [
+      34,
+      4,
+      2
+    ],
+    [
+      34,
+      4,
+      3
+    ],
+    [
+      34,
+      4,
+      4
+    ],
+    [
+      34,
+      4,
+      5
+    ],
+    [
+      34,
+      4,
+      6
+    ],
+    [
+      34,
+      5,
+      0
+    ]
+  ],
+  "roles": [
+    "calibration",
+    "calibration_initial_control",
+    "calibration_final_control"
+  ],
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "requests": 909,
+  "fresh_calls": 909,
+  "distinct_decks": 363,
+  "profile_sha256": "1398399be436b28a9b1914017759b717537650ad874a04ff368e22cb87793b9e",
+  "matrix_sha256": "187df9b901f320650d7d3cbe1a5e79ef6fce722b8367f34bc7168b91f8294b4a",
+  "passing_seven_case_baseline_archive_seal_sha256": "9f71af2c5732c09d19d813c6506b027004311193f5824cbbfade340efdb8628f",
+  "required_stopped_qualification_prerequisite_sha256": {
+    "terminal": "134d18e32481f5e5a4404943ef669ec0d30b74767bcc4e50f9a4e6c88e78049e",
+    "complete_numerical_invalid_case": "fa87a337bca2435afef0d52f5998af6b920d6d60395a142e198c16c7f88180e6",
+    "initiating_process_failure": "f7d0c79db8c34044d3b8b933f095d053e070eee6f811b5d8e6d93848286a885d",
+    "strict_replay": "d161770be40de2f3feaf20a9544421c52fbb04082c95da15f89b587d7a2184a8",
+    "strict_replay_verification": "0a8a3add8fbd2bdf8ace584a65713471368484a3577ab3590ddc822de42fb878"
+  },
+  "blocked_qualification_archive_must_be_independently_reviewed_sealed_before_launch": true,
+  "actual_blocked_archive_seal_to_be_bound_by_final_launch_protocol": true,
+  "physical_inputs_unchanged": true,
+  "accuracy_rules_unchanged": true,
+  "require_actual_independent_admission": true,
+  "workers": 4,
+  "child_wall_limit_s": 120,
+  "arm_wall_limit_s": 7200,
+  "attempt_byte_cap": 68719476736,
+  "raw_byte_cap": 33554432,
+  "raw_sample_cap": 1000000,
+  "stream_and_case_byte_cap": 1048576,
+  "terminal_byte_cap": 8388608,
+  "free_disk_floor_bytes": 85899345920,
+  "conservative_storage_estimate_bytes": 42949672960,
+  "batches": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    9
+  ],
+  "ac_power_and_open_lid_required": true,
+  "aliases_allowed": false,
+  "retry_or_resume_allowed": false,
+  "runtime_overrides_allowed": false,
+  "broader_routes_allowed_for_this_profile": false,
+  "held_out_authorized": false,
+  "hypothesis_limit": "Only switching34/5/1level1 changesTRTOL0.5to0.375 versusD36; other908decksidentical bycanonicaltuple. This fixed numerical hypothesis is unproven. Retain sole34/3/3L2exactD15passingdeck andallotherD36settings/physicalinputs/accuracy/resourcebounds.",
+  "next_stage": "Onlyactual101passwithunchangedaccuracy/resourcegatesandindependentreviewmaypromotetheexactrecipeforanewunchanged690qualification;separatefullstorage/admissionremainsrequired.",
+  "fixed_priority_coordinates": [
+    [
+      34,
+      5,
+      1
+    ]
+  ],
+  "purpose_of_priority_order": "D36failed34/5/1 first, then89unrunconditions, then11validatedconditions; all101fresh, relative order retained within groups.",
+  "stopped_D17_D18_D19_D20_archives_must_be_independently_sealed_and_bound_before_launch": true,
+  "runtime_bypass_evidence_scope": "293 returned clock-switching calls require frontendbypass0echo. Sole34/3/3SWL2 and all controls/nonclock calls must omit that command andecho. Sole exceptiondeck is byte-identical to retainedD15passingdeck. No directCKTbypass readback or unique-cause claim.",
+  "stopped_D21_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "changed_clock_decks": 1,
+  "runtime_iteration_cap_scope": "Canonicalcase/cell/role/levelrequired. Four-coordinate fixedTRTOLpolicy; one retained finest-call frontendbypass omission;allcaps1M,Gear/default2/observedmaxord2withoutemittedmaxord.",
+  "stopped_D30_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D30_terminal_sha256": "1c383fa8d9e15dbf00a56e27ef6bb3dc435edc2aa4aa192bcbbdb74f63588ae0",
+  "prior_D30_initiating_failure_sha256": "deca87fc2b47a6349d551a17922fa0b537280d8020d5862b5455d1d2fa62dc10",
+  "prior_D30_numerical_trace_failure_sha256": "ea8a49d286eda6c5a274a5803a0614e971270810e2eb80db251c8d0659706310",
+  "fixed_coordinate_precision_policy": {
+    "base_clock_trtol": 0.5,
+    "switching_overrides": [
+      {
+        "event": 34,
+        "slew_index": 2,
+        "load_index": 6,
+        "roles": [
+          "calibration"
+        ],
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "trtol": 0.375
+      },
+      {
+        "event": 34,
+        "slew_index": 3,
+        "load_index": 1,
+        "roles": [
+          "calibration"
+        ],
+        "levels": [
+          0
+        ],
+        "trtol": 0.375
+      },
+      {
+        "event": 34,
+        "slew_index": 3,
+        "load_index": 3,
+        "roles": [
+          "calibration"
+        ],
+        "levels": [
+          2
+        ],
+        "trtol": 0.625
+      },
+      {
+        "event": 34,
+        "slew_index": 5,
+        "load_index": 1,
+        "roles": [
+          "calibration"
+        ],
+        "levels": [
+          1
+        ],
+        "trtol": 0.375
+      }
+    ],
+    "controls_clock_trtol": 0.5,
+    "edf_all_roles_levels_trtol": 0.5,
+    "others_trtol": 1,
+    "selection_frozen_before_launch": true,
+    "runtime_outcome_selection_or_retry": false
+  },
+  "stopped_D32_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D32_terminal_sha256": "cd83bc5528fd196fc15fc21c5785507aef1dcdf350d06af306f8659c581586e4",
+  "prior_D32_strict_replay_sha256": "1ef8a5704bc99cf9475f43c6be684147a2885920e0b5d562e0ea37b5c16f8e48",
+  "prior_D32_complete_validated_conditions": 5,
+  "unchanged_decks": 908,
+  "deck_change_comparison_baseline": "D36 fixed selective-fine recipe; compare canonical event/slew/load/role/level despite dispatch reprioritization",
+  "comparison_baseline_profile_sha256": "e8b938fb83dea470f4575a7248a3641deb74d84517c22633443f530a03a1a093",
+  "comparison_baseline_matrix_sha256": "1edbf2dd985d41c88fda1758c6a3edbfe2dea77712694ec656fba06f3d5c53b8",
+  "stopped_D33_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D33_terminal_sha256": "a5a4c9c91adf2746242a6efc123f04c1965b6ef130f75a3accd0451fa4fb7738",
+  "prior_D33_initiating_failure_sha256": "5119cc14e1e4f5723e962d4d158837dde011bb4834b7c1e3cc9d99abdc714efd",
+  "prior_D33_complete_validated_conditions": 25,
+  "ordered_scope_partition": {
+    "first_failed_condition": 1,
+    "previously_unrun_conditions": 89,
+    "previously_validated_conditions": 11,
+    "all_conditions_retained": true
+  },
+  "stopped_D34_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D34_terminal_sha256": "a1d689602d8bed43b4a796899f4402b164fed6f0f2657eb31da7b8e83b774491",
+  "prior_D34_initiating_failure_sha256": "5db8d217df2852e372e7f5f5b6f3ed012915b2e8e90ea56989cb9ef569121325",
+  "prior_D34_complete_validated_conditions": 27,
+  "stopped_D35_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D35_terminal_sha256": "dac056a9fdf0f1bde89aa3fab5f17f72c8c3f561744c7b4c1d7b11a4b248986b",
+  "prior_D35_initiating_failure_sha256": "64b70ffd71358bf0f02d2375a6a395d8d03c227b51865ced13583023869ea34a",
+  "prior_D35_complete_validated_conditions": 1,
+  "fixed_device_bypass_policy": {
+    "base_clock_switching_frontend_bypass": false,
+    "exception": {
+      "event": 34,
+      "slew_index": 3,
+      "load_index": 3,
+      "roles": [
+        "calibration"
+      ],
+      "levels": [
+        2
+      ],
+      "frontend_override": null,
+      "command_and_echo_omitted": true,
+      "retained_passing_deck_sha256": "ce918287beb28e03cac2f05a2132d53df0e840e5a2e7c541701f8e82aee94f1a"
+    },
+    "controls_and_nonclock_frontend_override": null,
+    "selection_frozen_before_launch": true,
+    "runtime_outcome_selection_or_retry": false
+  },
+  "matching_retained_D15_deck_sha256": "ce918287beb28e03cac2f05a2132d53df0e840e5a2e7c541701f8e82aee94f1a",
+  "remaining_coordinates_keep_D36_relative_order": true,
+  "stopped_D36_archive_must_be_independently_sealed_and_bound_before_launch": true,
+  "prior_D36_terminal_sha256": "d82237d5afd796c7ca340391d2ebf175494402fe69ccb2bfb4781d3ffb98b80e",
+  "prior_D36_initiating_failure_sha256": "b28db2f6ef4a91194bae56fba8e775523cfa51631d41454c9bf99b0dfd1b1b58",
+  "prior_D36_complete_validated_conditions": 11,
+  "only_numerical_change_from_retained_D36_recipe": "SW34/5/1level1TRTOL0.5to0.375; other908canonicaldecksidentical,includingretainedce918finestexception. No runtimechoice,retry,accuracygate,source,cap,method,bypassorphysicalinputchange."
+}

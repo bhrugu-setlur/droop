@@ -1,0 +1,14 @@
+{
+ "points": {
+  "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"fall\", [[\"A\", true]], null]": [
+   17,
+   17
+  ],
+  "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"rise\", [[\"A\", false]], null]": [
+   17,
+   17
+  ],
+  "[\"sky130_fd_sc_hd__clkinv_8\", \"A\", \"fall\", [[\"A\", true]], null]": 17,
+  "[\"sky130_fd_sc_hd__clkinv_8\", \"A\", \"rise\", [[\"A\", false]], null]": 33
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "format_version": 1,
+  "reviewed_proposal_sha256": "1262304de29f29afa8c67b957ccfd82f65244939a857833c9307963b25db9308",
+  "reviewed_proposal_seal_sha256": "3270e84d18b75978dfe70a574640a30b9878a55e0d2cd91dd6f0bc158d0d8a46",
+  "independent_proposal_review_sha256": "91842bed17ad3198e04d9267dabb4e31178db1c08204a34fc0811f546f03d746",
+  "user_scope_approval_text": "ok",
+  "scope_authorized": true,
+  "authorization_context": "Reply to the request to implement and run the reviewed90-call original-settings/half-VNTOL diagnostic, at most one hour, unchanged accuracy limits.",
+  "baseline_profile_sha256": "2e10a1cc78a4275e989b43731126056309300610e4cfd6340c2d2b41d97c3637",
+  "voltage_half_profile_sha256": "2b73db2787d026006243525d986bf93bf199b8d35d8b38ad5bbb6ee74cd6ba93",
+  "proposal": {
+    "format": "droop-full51-precision-diagnostic-proposal-v1",
+    "status": "proposal-awaiting-scope-authorization",
+    "native_launch_authorized": false,
+    "baseline_profile_sha256": "2e10a1cc78a4275e989b43731126056309300610e4cfd6340c2d2b41d97c3637",
+    "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+    "native_tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+    "current_full51_seal_sha256": "ef743c18604bb81e21cd003ea0a5fe0f7cdd2922ebb59c0a5275db041bc5f5bf",
+    "coordinates": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        34,
+        1,
+        3
+      ],
+      [
+        34,
+        1,
+        6
+      ],
+      [
+        47,
+        6,
+        4
+      ],
+      [
+        71,
+        1,
+        1
+      ]
+    ],
+    "arms": [
+      {
+        "arm": "baseline",
+        "requests": 45,
+        "fresh_distinct_decks": 45,
+        "matrix_sha256": "efb923bf34a31e4548bbee48894fb2a31ac2f119ab5afe423e3e1dd06633b5d1",
+        "log_sha256": "527f8e6f3bdb5d7e40f8e377a2b713799b64ee2d292236c1290c091782dc7b0c",
+        "native_calls_launched": 0,
+        "voltage_tolerance_scale": 1.0,
+        "run_label": "full51-precision-baseline-20261014-r2-1"
+      },
+      {
+        "arm": "voltage-half",
+        "requests": 45,
+        "fresh_distinct_decks": 45,
+        "matrix_sha256": "5964cedc48becf96cbbbcd6fcfcd7f621e71e9395892bac92261f15cf1a0a334",
+        "log_sha256": "527f8e6f3bdb5d7e40f8e377a2b713799b64ee2d292236c1290c091782dc7b0c",
+        "native_calls_launched": 0,
+        "voltage_tolerance_scale": 0.5,
+        "run_label": "full51-precision-voltage-half-20261014-r2-1"
+      }
+    ],
+    "per_arm_limits": {
+      "workers": 4,
+      "child_sleep_inclusive_seconds": 120,
+      "runner_sleep_inclusive_seconds": 1800,
+      "raw_bytes": 33554432,
+      "raw_samples": 1000000,
+      "stream_bytes": 1048576,
+      "case_bytes": 1048576,
+      "terminal_bytes": 8388608,
+      "aggregate_bytes": 4294967296,
+      "native_calls": 45,
+      "requests": 45,
+      "conditions": 5
+    },
+    "whole_prelaunch_disk_floor_bytes": 42949672960,
+    "storage_estimate_bytes": 8589934592,
+    "native_execution_budget_seconds": 3600,
+    "independent_variable": "VNTOL multiplied by exactly 0.5 in every role and level of the second arm",
+    "unchanged": [
+      "physical inputs and stimulus",
+      "source-point spacing",
+      "Gear and timestep levels",
+      "charge tolerances and TRTOL",
+      "RELTOL and ABSTOL",
+      "ITL4",
+      "origin and preparation guard",
+      "current representation and comparison code",
+      "all accuracy and reconstruction limits",
+      "original profiles, approvals, executables and evidence"
+    ],
+    "protocol_rules": [
+      "Fresh native calls in each arm; no prior reuse, retries, resume, subset or adaptive settings",
+      "Baseline runs first; all five original states, reasons and numerical records must be reproduced before advancing",
+      "Numerical failures are preserved as expected outcomes, with all frozen condition calls completed",
+      "Admission, ownership, identity, native-process or deadline failure stops the protocol and preserves closed partial evidence",
+      "Require AC/open lid, identified checked clean build, exact tool/source/input identities, version-2 review and unused labels/prefixes immediately before launch",
+      "Native entry remains forbidden until a separately implemented and checked closed scope binds the new contract and both matrices; arbitrary runtime overrides remain forbidden",
+      "Automatically perform strict saved-data replay and exclusive evidence capture on closure; independently audit and seal actual outcome"
+    ],
+    "claim_limits": [
+      "Diagnostic only; no model or library",
+      "A second-arm pass covers only these five cases",
+      "No 690 qualification, full calibration, held-out reference or acceptance authorization",
+      "No accuracy-limit or classifier changes authorized"
+    ],
+    "implementation_preparation_authorized_in_scope": true,
+    "authorization_record_present": false,
+    "native_calls_launched": 0
+  },
+  "launch_requires_checked_closed_scope_and_independent_actual_admission": true
+}

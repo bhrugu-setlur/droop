@@ -1,0 +1,18 @@
+{
+  "name": "e52-h125-q5e-22-v2.5e-07",
+  "event": 52,
+  "slew": 0,
+  "load": 0,
+  "maximum_step_fs": 125.0,
+  "charge_tolerance_c": 5e-22,
+  "voltage_tolerance_v": 2.5e-07,
+  "deck_sha256": "735f67f95d4bd4f47ed47a01fd75288c2d42d5641cf86a4bf8ef58705a9d4c5e",
+  "baseline_level": null,
+  "exit_code": 0,
+  "seconds": 19.502,
+  "resource_failure": null,
+  "deck.cir_sha256": "735f67f95d4bd4f47ed47a01fd75288c2d42d5641cf86a4bf8ef58705a9d4c5e",
+  "stdout.txt_sha256": "4f06d49ec6209ced9d4da6549c524b2a79bd799c913bace08a56aab9ee4a5cfe",
+  "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "trace.raw_sha256": "5ec013b3e942852fbb8b25fd9a5d557c3794c8e8d600cdcafb176510eef2bbf7"
+}

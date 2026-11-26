@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop cell_char: sky130_fd_sc_hd__bufinv_16 a fall slew 4.013890e-11 s load 0.000000e+00 f level 1
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+in_a                                       1.8
+out_y                              2.67658e-09
+v_in_a#branch                                0
+v_vnb#branch                       1.08604e-11
+v_vgnd#branch                      6.15302e-11
+v_vpb#branch                      -4.93064e-11
+v_vpwr#branch                     -6.15303e-11
+
+ Reference value :  0.00000e+00 Reference value :  3.13785e-10 Reference value :  6.36785e-10 Reference value :  9.38535e-10 Reference value :  1.24466e-09 Reference value :  1.55078e-09 Reference value :  1.88353e-09 Reference value :  2.20104e-09 Reference value :  2.52116e-09 Reference value :  2.84116e-09 Reference value :  3.14291e-09 Reference value :  3.50866e-09 Reference value :  3.81254e-09 Reference value :  4.14041e-09 Reference value :  4.47354e-09 Reference value :  4.80191e-09 Reference value :  5.11704e-09 Reference value :  5.42566e-09 Reference value :  5.73641e-09 Reference value :  6.06741e-09 Reference value :  6.35679e-09 Reference value :  6.70029e-09 Reference value :  7.03954e-09 Reference value :  7.37354e-09 Reference value :  7.69766e-09 Reference value :  8.03954e-09 Reference value :  8.36341e-09 Reference value :  8.67054e-09 Reference value :  8.96216e-09 Reference value :  9.26316e-09 Reference value :  9.55366e-09 Reference value :  9.84704e-09 Reference value :  1.01659e-08 Reference value :  1.04783e-08 Reference value :  1.07784e-08 Reference value :  1.11085e-08 Reference value :  1.14614e-08 Reference value :  1.17940e-08 Reference value :  1.21158e-08 Reference value :  1.24560e-08 Reference value :  1.27834e-08 Reference value :  1.30700e-08 Reference value :  1.34110e-08 Reference value :  1.37260e-08 Reference value :  1.40182e-08 Reference value :  1.43464e-08 Reference value :  1.46965e-08 Reference value :  1.50323e-08 Reference value :  1.53097e-08 Reference value :  1.56465e-08 Reference value :  1.59803e-08 Reference value :  1.62437e-08 Reference value :  1.65382e-08 Reference value :  1.68800e-08 Reference value :  1.72048e-08 Reference value :  1.75482e-08 Reference value :  1.78900e-08 Reference value :  1.82204e-08 Reference value :  1.85079e-08 Reference value :  1.88504e-08 Reference value :  1.90233e-08 Reference value :  1.91024e-08 Reference value :  1.93095e-08 Reference value :  1.96460e-08 Reference value :  1.99516e-08 Reference value :  2.02349e-08 Reference value :  2.05671e-08 Reference value :  2.08624e-08 Reference value :  2.12030e-08 Reference value :  2.15226e-08 Reference value :  2.18254e-08 Reference value :  2.21451e-08 Reference value :  2.24240e-08 Reference value :  2.27854e-08 Reference value :  2.31292e-08 Reference value :  2.34721e-08 Reference value :  2.37947e-08 Reference value :  2.41034e-08 Reference value :  2.44560e-08 Reference value :  2.48046e-08 Reference value :  2.50884e-08 Reference value :  2.54251e-08 Reference value :  2.57112e-08 Reference value :  2.60246e-08 Reference value :  2.62952e-08 Reference value :  2.65926e-08 Reference value :  2.69210e-08 Reference value :  2.71961e-08 Reference value :  2.75129e-08 Reference value :  2.77956e-08 Reference value :  2.81060e-08 Reference value :  2.84489e-08 Reference value :  2.87961e-08 Reference value :  2.90752e-08 Reference value :  2.93890e-08 Reference value :  2.97191e-08
+No. of Data Rows : 242349
+binary raw file "trace.raw"
+Note: Simulation executed from .control section 

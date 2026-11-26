@@ -1,0 +1,131 @@
+{
+  "format_version": 1,
+  "scope_authorized": true,
+  "user_scope_authorization": {
+    "user_text": "Yes, I approve",
+    "approved_scope": "The exact reviewed45-call TRTOL1 to0.5 test, guarded implementation/checks/review, clean build and independent launch admission, one-shot execution/replay/capture/evidence review/archive.",
+    "proposal_contract_sha256": "326ea28a8e59a98d45606eb6103677976902092d55183a79ae00d79cfde5ce4b",
+    "proposal_archive_seal_sha256": "13d8315db830529013c28fd3efaac2694b52cf00f23e218ce00dad007b26760f",
+    "independent_proposal_review_sha256": "9fc5b9e41a59a5dcd3cdefedfaca9d3bdd421da413d7cb5296989a4c9764118c"
+  },
+  "approved_proposal": {
+    "format_version": 1,
+    "scope_authorized": false,
+    "native_execution_authorized": false,
+    "user_instruction_for_this_preparation": "proceed",
+    "authorized_preparation": "Read-only analysis of saved evidence and preparation of a concrete next diagnostic; no new simulator calls.",
+    "proposed_scope": "Guarded implementation, focused/full software checks and one independent review, clean identified build, compiled exact45-deck check, retained-current-comparison check, actual independent launch admission, one fixed native attempt, saved replay/capture/evidence review/archive.",
+    "attempt_label": "full51-truncation-half-20261014-r2-1",
+    "arm": "truncation-half",
+    "native_calls": 45,
+    "fresh_distinct_decks": 45,
+    "coordinates": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        34,
+        1,
+        3
+      ],
+      [
+        34,
+        1,
+        6
+      ],
+      [
+        47,
+        6,
+        4
+      ],
+      [
+        71,
+        1,
+        1
+      ]
+    ],
+    "roles": [
+      "calibration",
+      "calibration_initial_control",
+      "calibration_final_control"
+    ],
+    "levels": [
+      0,
+      1,
+      2
+    ],
+    "change_from_completed_candidate": {
+      "truncation_error_factor": {
+        "before": 1.0,
+        "after": 0.5
+      }
+    },
+    "relative_tolerance_unchanged": 7.5e-07,
+    "proposed_profile_sha256": "0cc1446a5a687f94384271d83d94880929f2ebca4835abf98fbe5a97e60cdda6",
+    "proposed_profile_byte_len": 4152314,
+    "proposed_matrix_sha256": "e859dfc6e1b1c2cc690c14b93fe6b41a7b8bcb58d2553244f995e10bd8565788",
+    "source_analysis_sha256": "a601c7e11cdd75182cd92afa5398041fc892a064a9ae96a43ba92042b9e86f6c",
+    "source_completed_candidate": {
+      "archive": "2026-10-14-cell-current-full51-relative-three-quarter-diagnostic",
+      "archive_seal_sha256": "12e620416fe1321e954fb7bd41a2a29fe1b2a42a723f6977db1d52d63c71de5d",
+      "implementation_commit": "2f0190ab005b0a4779627c7b88259d9e1b8b4bb1",
+      "terminal_sha256": "f12cdc778d57069681cba01717cb4726dbec673bb4d3deedb3ca033d4d3d077d",
+      "strict_replay_sha256": "7c5b95dcb6991f927a07c9dfe9fed245983b794aaaeab81ab4bdcfc4456607f7",
+      "profile_sha256": "51a712c0c982d32309323e2da06c24d08faa65d85dc3533e1fa3c39e12a38c34",
+      "matrix_sha256": "f99c1e17acc3de616c05529cb4645ad4f74ccf6674e6b7fc51ed9b318692b1bd",
+      "comparison_only": true,
+      "new_invocations_from_prior_data": 0
+    },
+    "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+    "native_tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+    "unchanged": [
+      "physical models and sources",
+      "supply, temperature, slew, load, input waveforms and input-origin checks",
+      "maximum time steps and corner guards",
+      "RELTOL, ABSTOL, VNTOL and CHGTOL",
+      "Gear integration and iteration limit",
+      "all numerical gates, current reconstruction, feature matching and timing rules",
+      "held-out conditions and saved predictions"
+    ],
+    "resources": {
+      "raw_byte_cap": 33554432,
+      "maximum_samples": 1000000,
+      "per_stream_byte_cap": 1048576,
+      "child_wall_timeout_s": 120,
+      "total_wall_timeout_s": 1800,
+      "attempt_byte_cap": 4294967296,
+      "workers": 4,
+      "maximum_requests": 45,
+      "terminal_byte_cap": 8388608
+    },
+    "free_disk_floor_bytes": 42949672960,
+    "estimated_storage_bytes": 12884901888,
+    "requires_ac_power_and_open_lid": true,
+    "batches": [
+      36,
+      9
+    ],
+    "ordinary_profile_reader_bound_preserved_bytes": 4194304,
+    "automatic_retry": false,
+    "resume": false,
+    "runtime_override": false,
+    "cross_arm_reuse": false,
+    "numerical_failures_retained": true,
+    "operational_failure_stops_and_preserves_partial_evidence": true,
+    "model_update_authorized": false,
+    "qualification_authorized": false,
+    "full_calibration_authorized": false,
+    "held_out_authorized": false,
+    "measurement_approval_still_required": true,
+    "actual_launch_admission_still_required": true,
+    "claim_limit": "This is a calibration hypothesis on five fixed conditions. No pass, unique simulator cause, checker defect, monotonic improvement or held-out accuracy is established."
+  },
+  "actual_independent_launch_admission_required": true,
+  "automatic_retry": false,
+  "runtime_override": false,
+  "held_out_authorized": false,
+  "full_calibration_authorized": false,
+  "model_update_authorized": false
+}

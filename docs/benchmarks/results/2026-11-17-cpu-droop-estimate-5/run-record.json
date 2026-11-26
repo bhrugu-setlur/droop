@@ -1,0 +1,71 @@
+{
+ "format": "droop-cpu-droop-run-record-v1",
+ "estimate": 5,
+ "droop_commit_of_tools": "464d044b2 for the events (tools unchanged through 9e38d896c, the commit the solves ran from); step4_merge, step4_report and step7_squeeze at 9e38d896c afterwards; VDD charges composed with estimate 2's tools/compose_charges.py, ground charges with step7_squeeze charges",
+ "events_command": "python3 -B -m cpu_droop.step4_events docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib fixtures/cell-current/input-manifest-r2-calibration-uneven-refined.json <step 7 extract> <cpu-droop-20261110>/step2 estimate-5/events.json --tables estimate-5/tables-vdd --ground-tables estimate-5/tables-vss --ground-out estimate-5/events-vss.json",
+ "tables": {
+  "vdd": {
+   "tables.bin": "ea439081bc3f1855ddbf647ca08e9884af659d53bf6dbdaca9fe6ff69ffb12e2",
+   "tables.json": "5b760291f39d108392382803613814ab1aa27976b3b85b65073ce957e42649bf",
+   "source": "build-3-vdd/tables, byte for byte (38 classes: the 36 of estimate 4 and clkinv_8's 2)"
+  },
+  "vss": {
+   "tables.bin": "f629b002db702ed04b3c0ff7c3e0a8c2e98ba019cb5312a5b2d58667ad50961a",
+   "tables.json": "64945ef9cc9d0ba90772d8fd140301293d44d4bf60408e6d2a40ee8d954b2773",
+   "source": "build-3-vss/tables, byte for byte (54 classes; 50 left to rough pulses)"
+  },
+  "evidence": "docs/benchmarks/results/2026-11-16-cpu-droop-step7-ground-tables"
+ },
+ "binaries_sha256": {
+  "cpu_droop-step6 (solve, with traces)": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+ },
+ "grids_sha256": {
+  "vdd-grid.sp": "da60a39599da15586780ed0895e02aafa5b15f0c7fe942b214f9aa1ecdc57d53",
+  "vss-grid.sp": "9a519b039c57e3e23221dc8473e155dedb9065561975f12070cd6ea4a3e619a8",
+  "insts.tsv": "291a1f0aaa3513961ecd4a086a50fd185c01ea25c4c311e6e0b1325e51662844"
+ },
+ "intermediate_sha256 (kept outside git, target/cpu-droop-step7-20261116 in the cell-current-inputs checkout)": {
+  "estimate-5/charges-vss.json": "0c35b86084a626d739fb4cd4af340a1fb932c1e41653c399df8a285a6b4781cf",
+  "estimate-5/charges.json": "18aab9e4d5328e275b6005e604b0faa88498cb4bba01ad97d94d9d570a4a14c4",
+  "estimate-5/events-vss.json": "d4647145f108598e2575720f6d52db57011ee58e8ed523e574e410cc5f0e02d3",
+  "estimate-5/events.json": "05f05dbea0b7f5b3b4df6e16b14fcc7693531025dca40a1a19453aaf6d167d2a",
+  "estimate-5/squeeze-2/bound.json": "b7a4c3e7324b56c7af665a8b48566488bcd1756bc0c1467c80ac638aa96943ac",
+  "estimate-5/squeeze-2/squeeze.json": "b27f92ff29c0e2bf00a7a468ffb9247d4ebe20492253a5af3736b5d3d210db81",
+  "estimate-5/squeeze/bound.json": "88ee75b4a70d53ace667e5415f266e2c71f32214020e345d12af0499ee5aa615",
+  "estimate-5/squeeze/vdd-nodes.json": "33b929e2160f9d20f735bab59b9383ead38a4a5c59ef3ebdb2549df34e372272",
+  "estimate-5/squeeze/vss-nodes.json": "5ed29daaf26d129cb67af8d253212e1739a6172fc5229c683fa9ae22ef43b94c",
+  "estimate-5/vdd-batch-0/solve.json": "037607763a873c7bed811c8365d26a349ff899d69c13876c21eab354508a63c1",
+  "estimate-5/vdd-batch-1/solve.json": "bfd0c7e83abbf19e5fdf64da8d160362e255f088d4e9a53e6b6b16328e941e2a",
+  "estimate-5/vdd-batch-2/solve.json": "17f2c5c6c135a50c061920d2ac5c60e5b24426689451d14aa052e606bb5c0d55",
+  "estimate-5/vdd-batch-3/solve.json": "6a1710fd5427e4a5922047ff3c6221f6c8dc519af64baf4fc1828a82c8f01e8d",
+  "estimate-5/vdd-batch-4/solve.json": "f90406743872de60360c9053c000bbc2feb649f2a43c3e714f2fd08498d7d857",
+  "estimate-5/vdd-batch-5/solve.json": "5ba366f92e180753d7adfe5e007e1473c22ac00f5f0829eb4a2dcfbcbb892763",
+  "estimate-5/vdd-final/solve.json": "ee77879e0584601bc83286943f34caea0338227108b9762a731405da8bb4aff4",
+  "estimate-5/vdd-map-x0.5/solve.json": "d607ba88614baba3bfdaea83cd52e010ce7699a6692a9e71bee354fad0d9a34e",
+  "estimate-5/vdd-map-x1/solve.json": "24d85fa734b70abdb06d7a319ee48d98d0c809234d6fef11c8edf923d4fa4e4a",
+  "estimate-5/vdd-map-x2/solve.json": "f63908741530c27e0d5fb0dfdab711a23f0c6b71de9866b696f0d2568bf96bd0",
+  "estimate-5/vdd-trace/solve.json": "278d6a3d87ce5b12405198939cfe72667bd06cac17b79d398fb34b040d518adc",
+  "estimate-5/vss-batch-0/solve.json": "2277d2f3dd00e4970489a894348c4d61e076815f14f299e9f4ac21fab5663910",
+  "estimate-5/vss-batch-1/solve.json": "a353ebccfa78f2923d4e420fcf2bc121e8503560b96f4c45e8cdecc3af781834",
+  "estimate-5/vss-batch-2/solve.json": "eaf4646ffa7a99cdf721e075b545e1f594bc56d075db757f81dc997adf637d63",
+  "estimate-5/vss-batch-3/solve.json": "b7618a1aa53a9b3d30b0791dd1f958a0a9d6e6af8ccd892beec208dd680b2a29",
+  "estimate-5/vss-batch-4/solve.json": "d19b7b02dfc4937ef009b011bc9e33ba1605bad6b26bf0d198eefbbca0b6df3c",
+  "estimate-5/vss-batch-5/solve.json": "b641145b01e84f4b8c220b20d66d7d132b4685a5288db5d7941859f80baa01a4",
+  "estimate-5/vss-final/solve.json": "63652691ce53576bad78d3fd8afd0dbb8abe3cfdd3635cb2bcafc887594b613f",
+  "estimate-5/vss-map-x0.5/solve.json": "0b472389c8180622e86d330ce7e3fe6875a485da34ba4050d26a07c7af411af1",
+  "estimate-5/vss-map-x1/solve.json": "6f695bbbd3fe80b9a79ab38e140f01aced9b3a5070ae4437c60dfdc4388a65e8",
+  "estimate-5/vss-map-x2/solve.json": "382e8b87c4a053ed762b55a80cf9658a416158fafe95149d7e964b101290b294",
+  "estimate-5/vss-trace/solve.json": "d0d6894dd9a75eb35e2503394693c79b440b62d1dd99e7700bdaf7e0a3026e5a",
+  "raw-removal-manifest.json": "5c5949f1eb9cf0f22b27a4931c2c64ac033dce55c6108be9511115f0e7643c94",
+  "rough-vss-check/events-x0.json": "68018c3b1ee38135a10e1c6b4a757d34377e4e0361de7c6957ebd78e502f12b0",
+  "rough-vss-check/events-x2.json": "5d7546f345b6b777f06ecbcf26c14d0ce3b529ced309f93897e16cc0a54dffbb",
+  "rough-vss-check/solve-x0/solve.json": "491cb0e44e787ada0ecfef3abcc0529022cdb1c6115653e7dcd5ef112e88ddfc",
+  "rough-vss-check/solve-x2/solve.json": "e51b34e8c77dc76f10039f42291980cd58ab6ce9af77acee497842ab42838aa7",
+  "rough-vss-check/squeeze-x0/squeeze.json": "426a9b5895cfc9e3ba62fad48b46ede910f0d94473ff907354f23540981e420f",
+  "rough-vss-check/squeeze-x2/squeeze.json": "f5734ca3409fe8005996a6e50c5defc5f566596b36d4f27b3f987c6ae7316d53"
+ },
+ "how_it_ran": "One driver (tools/run-all.sh) started in its own process session at 21:50 on November 16 (local time). Ground: six batches of 74 edges (22:44 to 03:24) and the three map solves (03:56). VDD: six batches (04:59 to 10:20) and the map solves (10:54). Traces: ground 11:05, VDD 11:16 on November 17. Nothing was paused, stopped or rerun.",
+ "squeeze_bound_rerun": "The driver ran step7_squeeze bound on the raw map-x1 solves, which carry no map_windows record, so squeeze refused (squeeze/bound.json has map_windows null). bound was rerun on vdd-final and vss-final (the merged results, whose per-node maps are the map-x1 ones) into squeeze-2: the 200 cells, the largest untraced bound and both node lists are identical to squeeze/, which the traces used. squeeze ran on squeeze-2. bound now takes a raw solve's own windows.",
+ "charge_check": "per-edge sums of the per-event charges agree with the solver's within 0.088% on VDD (median 0.060%) and 0.013% on VSS (median 0.006%)",
+ "rough_ground_check": "diagnostic after the run: the 12 map edges on the VSS grid with every rough ground triangle x0 and x2 (tools/rough-vss-check), tracing the same 200 VGND nodes; squeeze from those with the unchanged VDD traces (rough-vss-check/squeeze-x0, squeeze-x2)"
+}

@@ -1,0 +1,159 @@
+{
+ "format": "droop-cell-char-sources-v1",
+ "note": "Device models and Liberty are the accepted five-cell copies; the other netlists come from the same upstream commit.",
+ "liberty": {
+  "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+  "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
+ },
+ "models": [
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+   "stage": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice",
+   "sha256": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130"
+  },
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+   "stage": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice",
+   "sha256": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03"
+  },
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+   "stage": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice",
+   "sha256": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818"
+  },
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+   "stage": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice",
+   "sha256": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631"
+  }
+ ],
+ "companions": [
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+   "stage": "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice",
+   "sha256": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b"
+  },
+  {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+   "stage": "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice",
+   "sha256": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2"
+  }
+ ],
+ "cells": {
+  "sky130_fd_sc_hd__dfrtp_1": {
+   "path": "hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice",
+   "stage": "hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice",
+   "sha256": "624808d817faf1b89a4299580acb8873fc0b6e9898cc3cfab8493bff836f1101",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice"
+  },
+  "sky130_fd_sc_hd__bufinv_16": {
+   "path": "hd/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice",
+   "stage": "hd/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice",
+   "sha256": "177efc583f3a22372d2ba074cbf77d9042f99b379313c7df4f53c6131d676fdf",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice"
+  },
+  "sky130_fd_sc_hd__clkinv_16": {
+   "path": "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice",
+   "stage": "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice",
+   "sha256": "3ed30faa0667a26d546e91d24d5678439a1665a559ca208b993aaad2d0d6dbf2",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice"
+  },
+  "sky130_fd_sc_hd__inv_6": {
+   "path": "hd/cells/inv/sky130_fd_sc_hd__inv_6.spice",
+   "stage": "hd/cells/inv/sky130_fd_sc_hd__inv_6.spice",
+   "sha256": "ef7e92b919b4d952e41b8f995fc5e5e2d47c060dd4ff7e0b59033c935417230c",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/inv/sky130_fd_sc_hd__inv_6.spice"
+  },
+  "sky130_fd_sc_hd__buf_4": {
+   "path": "hd/cells/buf/sky130_fd_sc_hd__buf_4.spice",
+   "stage": "hd/cells/buf/sky130_fd_sc_hd__buf_4.spice",
+   "sha256": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/buf/sky130_fd_sc_hd__buf_4.spice"
+  },
+  "sky130_fd_sc_hd__clkbuf_8": {
+   "path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice",
+   "stage": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice",
+   "sha256": "1e11557f4f816c4e4e4e941cd5507c76ca15720106156b3d0095a48f9c3271d3",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice"
+  },
+  "sky130_fd_sc_hd__clkbuf_16": {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+   "stage": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice",
+   "sha256": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "note": "accepted five-cell netlist, used for the tool check against the accepted model and step 7 ground curves"
+  },
+  "sky130_fd_sc_hd__edfxtp_1": {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+   "stage": "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice",
+   "sha256": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "note": "accepted five-cell netlist, used for the tool check against the accepted model and step 7 ground curves"
+  },
+  "sky130_fd_sc_hd__buf_12": {
+   "path": "hd/cells/buf/sky130_fd_sc_hd__buf_12.spice",
+   "stage": "hd/cells/buf/sky130_fd_sc_hd__buf_12.spice",
+   "sha256": "4288d2f35a81e4b0137698998b276f8afd66d675b69b2979054345f4f35f1146",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/buf/sky130_fd_sc_hd__buf_12.spice"
+  },
+  "sky130_fd_sc_hd__inv_16": {
+   "path": "hd/cells/inv/sky130_fd_sc_hd__inv_16.spice",
+   "stage": "hd/cells/inv/sky130_fd_sc_hd__inv_16.spice",
+   "sha256": "c016c54d03f4c3acdc2a482816434d59e4176fa42e99568f210c71f4dab442de",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/inv/sky130_fd_sc_hd__inv_16.spice"
+  },
+  "sky130_fd_sc_hd__mux4_2": {
+   "path": "hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice",
+   "stage": "hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice",
+   "sha256": "50e6740d3fec5a66844946f12be71a5c4b2f2c737cc050774f4da855e488092b",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/mux4/sky130_fd_sc_hd__mux4_2.spice",
+   "note": "used by the step 6 block"
+  },
+  "sky130_fd_sc_hd__clkbuf_1": {
+   "path": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice",
+   "stage": "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice",
+   "sha256": "80812164ffa70bdba0d1723455607dd4eb4db31df8d3230580dfc3aab2dde87c",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice",
+   "note": "used by the step 6 block"
+  },
+  "sky130_fd_sc_hd__mux2_2": {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+   "stage": "hd/cells/mux2/sky130_fd_sc_hd__mux2_2.spice",
+   "sha256": "269a52c37a62358e0cb9f4bf38a8d93896621c70fbe2615b39ba05afdffb97ea",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "note": "accepted five-cell netlist, used for step 7 ground curves"
+  },
+  "sky130_fd_sc_hd__nand2_1": {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+   "stage": "hd/cells/nand2/sky130_fd_sc_hd__nand2_1.spice",
+   "sha256": "1e2261e7a2f4e20b2ecbde8d1f16fe2071281487a83aa03846bb9f68b61ad30d",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "note": "accepted five-cell netlist, used for step 7 ground curves"
+  },
+  "sky130_fd_sc_hd__inv_1": {
+   "path": "../../docs/benchmarks/results/2026-10-04-cell-current-mux-charge8/precision-2e22/data/sources/hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+   "stage": "hd/cells/inv/sky130_fd_sc_hd__inv_1.spice",
+   "sha256": "1099e3641c46d241852db47974540b3ad161e20e01b74f2fd5cc152627011909",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "note": "accepted five-cell netlist, used for step 7 ground curves"
+  },
+  "sky130_fd_sc_hd__clkinv_8": {
+   "path": "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_8.spice",
+   "stage": "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_8.spice",
+   "sha256": "2d248069ec9f2eea71341a5b1aac46905533f7d9dbf9dc588676b3ef9ace77fe",
+   "upstream_commit": "cda3df2a40a56fbc51a320205445be338492363e",
+   "upstream_url": "https://raw.githubusercontent.com/google/skywater-pdk-libs-sky130_fd_sc_hd/cda3df2a40a56fbc51a320205445be338492363e/cells/clkinv/sky130_fd_sc_hd__clkinv_8.spice",
+   "note": "step 7"
+  }
+ }
+}

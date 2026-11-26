@@ -1,0 +1,15 @@
+{
+  "format": "powerscope-uneven-grid-calibration-policy-v1",
+  "status": "calibration_profile_for_the_uneven_grid_not_held_out_evidence",
+  "decisions": "user choices, October 24-25, 2026 (docs/development/full-calibration-sizing.md): factor-2 grid with 64 and 128 fF clock-buffer loads; +16 ns window for every cell; failures recorded and rerun with safer settings; raw traces deleted after each condition validates",
+  "input_manifest_sha256": "4ab6dd85372e8321859511cda222461752743c54135714c696693f01b6635de8",
+  "base_input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "analysis_window_end_s": 1.6e-8,
+  "final_settling_window_s": [1.5e-8, 1.6e-8],
+  "raw_byte_cap": 50331648,
+  "maximum_samples": 1000000,
+  "recipes": "candidate54 calibration recipe of the same event and role, without its 7 x 7 coordinate overrides",
+  "conditions": 11418,
+  "requests": 102762
+}

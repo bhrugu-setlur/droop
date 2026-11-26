@@ -1,0 +1,9 @@
+{
+ "stopped_utc": "2026-11-15T00:42:28Z",
+ "what": "edge-0230-fall/L1 ngspice stopped by SIGTERM at the user's request (too slow: estimated 5 days to 2 weeks more)",
+ "last_progress_time_s": 1.04904e-08,
+ "progress_lines": 245,
+ "log_last_modified_utc": "2026-11-15T00:18:35Z",
+ "elapsed": "02-03:54:09",
+ "cpu_time": "2635:09.10"
+}

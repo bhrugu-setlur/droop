@@ -1,0 +1,47 @@
+{
+ "format": "droop-cpu-droop-run-record-v1",
+ "estimate": 6,
+ "droop_commit_of_tools": "events-8 built at e6d490f4b (step 8 rough ground rule and merged table sets; step4_events unchanged in what it writes since); solves, merges, charges, reports and squeeze from the frozen checkout at f9acec451; the cap recheck (step7_squeeze bound with the 1 uV floor), compare.py and the viewer from the wrap-up branch",
+ "events_command": "python3 -B -m cpu_droop.step4_events <Liberty> fixtures/cell-current/input-manifest-r2-calibration-uneven-refined.json <step 7 extract> <cpu-droop-20261110>/step2 events-8/events.json --tables tables-vdd --ground-tables tables-vss --ground-out events-8/events-vss.json",
+ "tables": {
+  "vdd": {
+   "tables.json": "7d21a6a3392a2e712ed1fc736d0da214d930a2da0de55092f24915b5ef68e648",
+   "tables.bin": "ebf203e716c3661dcba3e473b953506a2ac1abaaf9639939c98c86ff394b93d6",
+   "merge-record.json": "a356850ac0df5ff70dd29e39433bc26ab00f1c21fb99cfa3f7c5fcaf5871271c"
+  },
+  "vss": {
+   "tables.json": "ae84e85f3e83f4bcc636611b73ddb0ff599da833fcb25576c07b039f5d87fb1f",
+   "tables.bin": "e9c6d1f53fc2079b36003a210b26f2169b6fac3305eceeb318c6a084e675dcbc",
+   "merge-record.json": "e5a5d49d3b19a355fdee4cdf12622b01b8b210ac25c70714a41b45fd3136a606"
+  }
+ },
+ "tables_source": "estimate 5's sets (step 7 build-3) merged with step 8's build-1, earlier classes bit for bit (same-curves)",
+ "binaries_sha256": {
+  "cpu_droop-step6 (solve, with traces)": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996"
+ },
+ "how_it_ran": "One driver (tools/run-all.sh) started in its own process session at 16:17 on November 25 (local time): ground batches, ground maps, VDD batches, VDD maps, then the traces; finished 04:10 on November 26. Nothing was paused, stopped or rerun.",
+ "progress": [
+  "Wed Nov 25 17:14:11 PST 2026 vss-batch-0 done",
+  "Wed Nov 25 18:08:33 PST 2026 vss-batch-1 done",
+  "Wed Nov 25 19:12:34 PST 2026 vss-batch-2 done",
+  "Wed Nov 25 20:13:45 PST 2026 vss-batch-3 done",
+  "Wed Nov 25 21:08:16 PST 2026 vss-batch-4 done",
+  "Wed Nov 25 22:01:05 PST 2026 vss-batch-5 done",
+  "Wed Nov 25 22:12:56 PST 2026 vss-map-x1 done",
+  "Wed Nov 25 22:24:25 PST 2026 vss-map-x0.5 done",
+  "Wed Nov 25 22:35:19 PST 2026 vss-map-x2 done",
+  "Wed Nov 25 23:27:21 PST 2026 vdd-batch-0 done",
+  "Thu Nov 26 00:16:28 PST 2026 vdd-batch-1 done",
+  "Thu Nov 26 01:04:08 PST 2026 vdd-batch-2 done",
+  "Thu Nov 26 01:51:55 PST 2026 vdd-batch-3 done",
+  "Thu Nov 26 02:39:33 PST 2026 vdd-batch-4 done",
+  "Thu Nov 26 03:27:28 PST 2026 vdd-batch-5 done",
+  "Thu Nov 26 03:36:00 PST 2026 vdd-map-x1 done",
+  "Thu Nov 26 03:44:32 PST 2026 vdd-map-x0.5 done",
+  "Thu Nov 26 03:53:02 PST 2026 vdd-map-x2 done",
+  "Thu Nov 26 04:01:51 PST 2026 vss-trace done",
+  "Thu Nov 26 04:10:40 PST 2026 vdd-trace done"
+ ],
+ "post_processing": "tools/post.sh on November 26: merges, VDD charges composed from estimate 5 (tools/compose_charges.py: 2,255,045 unchanged, 239 new table events), ground charges (step7_squeeze charges), both reports, squeeze, the cap recheck (squeeze/bound-recheck.json: the same 200 cells) and tools/compare.py. compare.py first failed on two file lookups (estimate 5 keeps its squeeze in squeeze-2; a batch log file read as a folder) and was fixed and rerun; no solve was touched.",
+ "charge_check": "per-edge sums of the per-event charges agree with the solver's within 0.088% on VDD (median 0.060%) and 0.013% on VSS (median 0.006%)"
+}

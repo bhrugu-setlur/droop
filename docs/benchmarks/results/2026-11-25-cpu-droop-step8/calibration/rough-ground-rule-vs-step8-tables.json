@@ -1,0 +1,20 @@
+[
+ {
+  "class": "_buf_12 A rise A=0",
+  "outputs": "X:rise",
+  "old_median_ratio": 16.709712964247316,
+  "new_median_ratio": 0.7052130615488686,
+  "old_worst": 21.435520035499533,
+  "new_worst": 0.6723445361397303,
+  "conservation_worst": null
+ },
+ {
+  "class": "_buf_4 A rise A=0",
+  "outputs": "X:rise",
+  "old_median_ratio": 23.13830064333288,
+  "new_median_ratio": 0.6760174126089094,
+  "old_worst": 30.693022619938798,
+  "new_worst": 0.6209283810501394,
+  "conservation_worst": -0.016582649216149
+ }
+]

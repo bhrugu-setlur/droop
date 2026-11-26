@@ -1,0 +1,33 @@
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * powerscope controlled cell-current experiment
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+a0                                           0
+a1                                           0
+s                                            0
+out                                2.67658e-09
+v_in_s#branch                                0
+v_in_a1#branch                               0
+v_in_a0#branch                               0
+v_vnb#branch                       5.45173e-12
+v_vgnd#branch                      1.07832e-11
+v_vpb#branch                      -5.19013e-12
+v_vpwr#branch                     -1.07832e-11
+
+ Reference value :  0.00000e+00 Reference value :  5.13830e-10 Reference value :  9.49293e-10 Reference value :  1.20327e-09 Reference value :  1.70389e-09 Reference value :  2.18196e-09 Reference value :  2.66221e-09 Reference value :  3.17902e-09 Reference value :  3.71596e-09 Reference value :  4.21864e-09 Reference value :  4.72158e-09 Reference value :  5.23633e-09 Reference value :  5.74389e-09 Reference value :  6.23308e-09 Reference value :  6.73139e-09 Reference value :  7.24552e-09 Reference value :  7.73427e-09 Reference value :  8.25671e-09 Reference value :  8.76639e-09 Reference value :  9.25739e-09 Reference value :  9.75483e-09 Reference value :  1.01052e-08 Reference value :  1.05858e-08 Reference value :  1.11010e-08 Reference value :  1.15738e-08 Reference value :  1.20760e-08 Reference value :  1.25837e-08 Reference value :  1.31121e-08 Reference value :  1.36307e-08 Reference value :  1.41671e-08 Reference value :  1.46653e-08 Reference value :  1.51331e-08 Reference value :  1.56499e-08 Reference value :  1.61664e-08 Reference value :  1.66542e-08 Reference value :  1.71150e-08 Reference value :  1.75848e-08

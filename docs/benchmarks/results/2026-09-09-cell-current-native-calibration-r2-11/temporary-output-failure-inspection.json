@@ -1,0 +1,27 @@
+{
+  "format": "powerscope-calibration-temporary-output-failure-inspection-v1",
+  "failed_call": "call-0684",
+  "failed_key": {
+    "event": 8,
+    "kind": "calibration",
+    "level": 0,
+    "load_index": 1,
+    "phase": "calibration",
+    "slew_index": 1
+  },
+  "primary_error": "private temporary output metadata: No such file or directory (os error 2)",
+  "cleanup_details": [
+    "native stdout pipe remained open after process-group cleanup",
+    "native stderr pipe remained open after process-group cleanup"
+  ],
+  "native_children_started": 685,
+  "returned_proofs": 684,
+  "validated_conditions": 76,
+  "same_deck_previous_success": {
+    "attempt": "calibration-20260908-r2-10",
+    "call": "call-0684",
+    "deck_sha256": "c1374945d97c1d2d25ce8753b94ced4fc7baa6e8c7c9be36edd776e8d7f3f639",
+    "raw_sha256": "52cfe97fc244b8d0a5cabc5cbce364167a2c7f2cbd847619cf80dc0a6b7acf50"
+  },
+  "interpretation": "The monitor treated ENOENT during a private temporary-output metadata lookup as terminal. A transient descendant disappearing after enumeration is a supported explanation; the old message does not identify the vanished path. The final private HOME/TMP roots remain present. Secondary reader messages do not independently prove a surviving child."
+}

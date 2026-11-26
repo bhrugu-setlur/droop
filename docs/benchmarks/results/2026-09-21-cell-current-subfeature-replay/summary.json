@@ -1,0 +1,97 @@
+{
+  "mode": "offline retained-trace replay; not native calibration or held-out acceptance",
+  "profile_sha256": "ef39acd198312c8154a50440ece8fe8e098580866b0c980cb3c251b2cd4c4abc",
+  "baseline_states": {
+    "validated": 751,
+    "invalid": 5
+  },
+  "production_states": {
+    "validated": 754,
+    "invalid": 2
+  },
+  "recovered": [
+    [
+      70,
+      0,
+      1
+    ],
+    [
+      70,
+      0,
+      2
+    ],
+    [
+      78,
+      1,
+      0
+    ]
+  ],
+  "regressions": [],
+  "remaining": [
+    {
+      "event": 52,
+      "failures": [
+        "event levels 1/2: case error: smooth current difference exceeds its inclusive budget"
+      ],
+      "load": 0,
+      "slew": 0,
+      "smooth_failure_peaks": [
+        {
+          "fine_current_at_peak_a": -9.848610704293621e-06,
+          "maximum_smooth_difference_a": 2.099916029728209e-06,
+          "peak_knot_difference_a": 2.099916029728209e-06,
+          "peak_time_s": -8.333189586735246e-12
+        }
+      ],
+      "state": "invalid"
+    },
+    {
+      "event": 55,
+      "failures": [
+        "event levels 1/2: case error: jump one-sided current difference exceeds its inclusive budget"
+      ],
+      "load": 2,
+      "slew": 0,
+      "smooth_failure_peaks": [],
+      "state": "invalid"
+    }
+  ],
+  "ringing_states": {
+    "invalid": 73,
+    "validated": 3
+  },
+  "ringing_validated": [
+    [
+      15,
+      0,
+      2
+    ],
+    [
+      22,
+      0,
+      2
+    ],
+    [
+      27,
+      1,
+      0
+    ]
+  ],
+  "baseline_replay_sha256": "03d4c3641e8eca0144ec41d557cbb8f7ae177e47d09ff3b4fb81e247695c7613",
+  "checks": {
+    "rust_passed": 1034,
+    "rust_ignored": 5,
+    "python_run": 21,
+    "python_passed": 18,
+    "python_skipped": 3,
+    "format_and_whitespace": "passed",
+    "full_check_log": "target/check-logs/full-fdfzf7se"
+  },
+  "files": {
+    "production-replay.jsonl": "0954a65e9f8b174cf27a9f375f749a166e4f770eebe5cfc02238f987f2faa92c",
+    "diagnostic-experiments.json": "767de00368adafdaba82b3e5ca9c83bec86db6390446dc45dd2b481682585581",
+    "independent-code-review.md": "d6d020edade0cdd44a2482d84038d2bc047ef3575a7e23fccd86dfb5a630d3fe",
+    "ringing-diagnostic-replay.jsonl": "60d3672a1dbc0110194da4ca94f87529a5e2b160fe5b3cc660ace7242f06b000",
+    "source-identities.json": "180b2faa783ffef16aaf1afec46954022a4d5d74fb623f532a70d0fabcd5c296"
+  }
+}

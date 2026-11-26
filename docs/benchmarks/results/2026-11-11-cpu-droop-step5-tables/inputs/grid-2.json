@@ -1,0 +1,16 @@
+{
+ "note": "Calibration attempt 2 after build-1 (docs/development/cpu-droop-step5-design.md): 17 points per axis where the 5-point grid failed the density check; three tiny dfrtp_1 classes stay rough.",
+ "points": {
+  "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"rise\", [[\"A\", false]], null]": 17,
+  "[\"sky130_fd_sc_hd__buf_4\", \"A\", \"fall\", [[\"A\", true]], null]": 17,
+  "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"fall\", [[\"A\", true]], null]": 17,
+  "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"rise\", [[\"A\", false]], null]": 17,
+  "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"fall\", [[\"A\", true]], null]": 17,
+  "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"rise\", [[\"A\", false]], null]": 17
+ },
+ "exclude": {
+  "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], false]": "failed the density check at 5 points; 374 events, 22.8 pC in the CPU run",
+  "[\"sky130_fd_sc_hd__dfrtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]": "failed the density check at 5 points; 240 events, 0.8 pC",
+  "[\"sky130_fd_sc_hd__dfrtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]": "failed the density check at 5 points; 371 events, -0.2 pC"
+ }
+}

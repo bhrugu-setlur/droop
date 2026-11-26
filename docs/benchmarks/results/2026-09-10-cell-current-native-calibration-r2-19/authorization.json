@@ -1,0 +1,34 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "attempt_label": "calibration-20260910-r2-19",
+  "profile_sha256": "0248aead6e10243fa352edd6c627d55adb4a892e6ce42c1374c94967650955d2",
+  "implementation_commit": "0d386cfb3a09c07ba454406da807cee899348da1",
+  "recorded_at_utc": "2026-09-10T00:10:27.673523+00:00",
+  "input_corner_fix": "Explicit revision 4 anchors qualifying detected current clusters to independently prescribed input corners, using the existing fixed 1fs band and unchanged estimator, classification, scientific bounds, residual accounting, native settings and resource caps. Earlier profiles and results remain unchanged. Actual independent affected contract/code approval and exact version-2 binding precede native execution.",
+  "current_numerical_settings": {
+    "CHGTOL_C": [
+      5e-22,
+      5e-22,
+      2.5e-22
+    ],
+    "ITL4": 100,
+    "all_other_settings": "Unchanged from reviewed coarse-charge profile."
+  }
+}

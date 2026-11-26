@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop cell_char: sky130_fd_sc_hd__clkinv_16 a rise slew 1.599734e-10 s load 0.000000e+00 f level 0
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vpwr                                       1.8
+vpb                                        1.8
+vgnd                                         0
+vnb                                          0
+in_a                                         0
+out_y                                      1.8
+v_in_a#branch                                0
+v_vnb#branch                       2.89603e-11
+v_vgnd#branch                      2.94434e-11
+v_vpb#branch                      -4.23531e-15
+v_vpwr#branch                     -2.94477e-11
+
+ Reference value :  0.00000e+00 Reference value :  9.30070e-10 Reference value :  1.72007e-09 Reference value :  2.51932e-09 Reference value :  3.36932e-09 Reference value :  4.23907e-09 Reference value :  5.07432e-09 Reference value :  5.93782e-09 Reference value :  6.72007e-09 Reference value :  7.59007e-09 Reference value :  8.48482e-09 Reference value :  9.37482e-09 Reference value :  1.03076e-08 Reference value :  1.11638e-08 Reference value :  1.19571e-08 Reference value :  1.28253e-08 Reference value :  1.37313e-08 Reference value :  1.46011e-08 Reference value :  1.54561e-08 Reference value :  1.63951e-08 Reference value :  1.72231e-08 Reference value :  1.81026e-08 Reference value :  1.88710e-08 Reference value :  1.94933e-08 Reference value :  2.03455e-08 Reference value :  2.12338e-08 Reference value :  2.20688e-08 Reference value :  2.29975e-08 Reference value :  2.38475e-08 Reference value :  2.46855e-08 Reference value :  2.55483e-08 Reference value :  2.63423e-08 Reference value :  2.71725e-08 Reference value :  2.79855e-08 Reference value :  2.88310e-08 Reference value :  2.97323e-08
+No. of Data Rows : 121091
+binary raw file "trace.raw"
+Note: Simulation executed from .control section 

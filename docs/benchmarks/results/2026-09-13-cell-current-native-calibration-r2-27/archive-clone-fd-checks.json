@@ -1,0 +1,9 @@
+{
+  "helper_sha256": "b556d94e37e2469102c06fb88f6072274033b7c9f27c4eba2feb773eb00a6b57",
+  "independent_equal_copy_and_reported_identity": true,
+  "private_write_preserves_source": true,
+  "occupied_destination_refused_and_unchanged": true,
+  "symlink_and_directory_sources_refused": true,
+  "unsupported_clone_has_no_copy_fallback": true,
+  "required_free_bytes": 159417106688
+}

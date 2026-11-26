@@ -1,0 +1,20 @@
+{
+  "format": "powerscope-calibration-process-failure-inspection-v1",
+  "validated_conditions": 85,
+  "native_children_started": 771,
+  "returned_proofs": 770,
+  "failed_call_index": 770,
+  "failed_key": {
+    "event": 9,
+    "kind": "calibration_initial_control",
+    "level": 2,
+    "load_index": 1,
+    "phase": "calibration",
+    "slew_index": 1
+  },
+  "failed_call_deck_retained": true,
+  "failed_call_raw_exists": false,
+  "failed_call_diagnostic_streams_retained": false,
+  "exact_error_recoverable_from_retained_evidence": false,
+  "note": "The process layer returned an error before invoke_reference could retain a ProcessResult. The portable terminal summary keeps only process/request. No native solver or operating-system cause is established."
+}

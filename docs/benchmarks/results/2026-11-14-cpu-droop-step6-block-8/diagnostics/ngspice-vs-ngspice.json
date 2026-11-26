@@ -1,0 +1,29 @@
+{
+ "calibration L0, new decks against block-6": {
+  "ratios": {
+   "block_dip": 0.0,
+   "dip_at_reference_worst_node": 0.0,
+   "node_dip": 0.0,
+   "peak_time": 0.0
+  },
+  "largest_waveform_difference_v": 0.0
+ },
+ "calibration L1, new decks against block-6": {
+  "ratios": {
+   "block_dip": 3.508211273716761e-08,
+   "dip_at_reference_worst_node": 0.0,
+   "node_dip": 3.760256543212516e-05,
+   "peak_time": 0.0
+  },
+  "largest_waveform_difference_v": 3.423413392766861e-07
+ },
+ "falling L0, redo against run 1": {
+  "ratios": {
+   "block_dip": 0.00018249208805120733,
+   "dip_at_reference_worst_node": 0.0,
+   "node_dip": 0.0015330720681827614,
+   "peak_time": 0.0
+  },
+  "largest_waveform_difference_v": 3.066144136365523e-07
+ }
+}

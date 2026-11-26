@@ -1,0 +1,15 @@
+{
+ "format": "droop-cell-char-merge-v1",
+ "sources": [
+  {
+   "tables_json_sha256": "5b760291f39d108392382803613814ab1aa27976b3b85b65073ce957e42649bf",
+   "tables_bin_sha256": "ea439081bc3f1855ddbf647ca08e9884af659d53bf6dbdaca9fe6ff69ffb12e2",
+   "classes": 38
+  },
+  {
+   "tables_json_sha256": "3c60dbdc210a41ffb31d6dc62dc4263fedfa5aa53f636a266cc366a305382fe0",
+   "tables_bin_sha256": "fade868ec955d519d37041941568f91d2e00216d0329d71262a6e8b81a1f2c5b",
+   "classes": 1
+  }
+ ]
+}

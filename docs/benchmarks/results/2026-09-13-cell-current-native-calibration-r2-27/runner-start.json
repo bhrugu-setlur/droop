@@ -1,0 +1,24 @@
+{
+  "attempt_label": "calibration-20260913-r2-27",
+  "started_at_utc": "2026-09-13T12:24:41.913831+00:00",
+  "pid": 20592,
+  "arguments": [
+    "./target/release/cell_current",
+    "calibrate",
+    "--inputs",
+    "fixtures/cell-current/input-manifest-r2-calibration.json",
+    "--profile",
+    "fixtures/cell-current/reference-profile-r2-calibration-discontinuous-supplemental-timing-provisional.json",
+    "--input-root",
+    "../../.superpowers/sdd/2026-08-28-cell-current-validation/native-source-candidate",
+    "--attempt",
+    "calibration-20260913-r2-27",
+    "--readiness-summary",
+    "docs/benchmarks/results/2026-09-05-cell-current-native-readiness-r2-6/summary.json",
+    "--attempt-issue-status",
+    "../../target/calibration-supplemental-timing-build-handoff/calibration-20260913-r2-27/attempt-issue-status.json",
+    "--implementation-review",
+    "../../target/calibration-supplemental-timing-build-handoff/review-record.json"
+  ],
+  "implementation_commit": "e006e7419bd8f72fb4b09f944775abb55443ed82"
+}

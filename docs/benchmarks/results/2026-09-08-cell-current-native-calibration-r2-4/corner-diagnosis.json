@@ -1,0 +1,85 @@
+{
+  "method": "Offline union-of-raw-knots signed-current comparison. Excluded-corner values localize the discrepancy only; they are NOT acceptance metrics and do not replace the unchanged full-window maximum.",
+  "pairs": [
+    {
+      "level_pair": [
+        0,
+        1
+      ],
+      "integrated_absolute_current_difference_c": 2.4916088258720003e-20,
+      "full_window_maximum_difference_a": 2.979757456192114e-05,
+      "diagnostic_only_excluded_corner_maxima": [
+        {
+          "radius_s": 1e-18,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        },
+        {
+          "radius_s": 1e-17,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        },
+        {
+          "radius_s": 1e-16,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        },
+        {
+          "radius_s": 1e-15,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        },
+        {
+          "radius_s": 5e-15,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        },
+        {
+          "radius_s": 1e-14,
+          "maximum_difference_a": 9.634092929860858e-06,
+          "at_aligned_time_s": 5.995257330685846e-12
+        }
+      ]
+    },
+    {
+      "level_pair": [
+        1,
+        2
+      ],
+      "integrated_absolute_current_difference_c": 1.3210910540769797e-20,
+      "full_window_maximum_difference_a": 3.25121661504589e-05,
+      "diagnostic_only_excluded_corner_maxima": [
+        {
+          "radius_s": 1e-18,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        },
+        {
+          "radius_s": 1e-17,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        },
+        {
+          "radius_s": 1e-16,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        },
+        {
+          "radius_s": 1e-15,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        },
+        {
+          "radius_s": 5e-15,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        },
+        {
+          "radius_s": 1e-14,
+          "maximum_difference_a": 8.611558939863031e-06,
+          "at_aligned_time_s": 5.995247259088563e-12
+        }
+      ]
+    }
+  ]
+}

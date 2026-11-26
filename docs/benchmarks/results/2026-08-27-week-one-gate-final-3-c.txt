@@ -1,0 +1,3 @@
+# PowerScope fixture-C static cross-check
+# status=INVALID
+# failure_code=CHILD_EVIDENCE_INVALID

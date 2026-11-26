@@ -1,0 +1,29 @@
+{
+ "note": "Files kept in target/cpu-droop-step8-20261125 of the cell-current-inputs checkout.",
+ "files": {
+  "block-4/edge-0237-rise/L0/trace.raw": {
+   "bytes": 3765894,
+   "sha256": "26e5c07d90cb087ce597d6b58738cebbca5bc48e081441bd627a2872475cb601"
+  },
+  "block-4/edge-0237-rise/L1/trace.raw": {
+   "bytes": 7883295,
+   "sha256": "a7d13a5101bcbab4bac999e3207c7f6d07371ca1d0bad327964ffe5a256b1ccb"
+  },
+  "block-4/edge-0237-rise/droop.json": {
+   "bytes": 5732266,
+   "sha256": "452d9d1ae09bb9c2888bf78a6c9c189be3cc66aac52a6ac4e4bf2668f8c904d1"
+  },
+  "block-4/edge-0237-rise/droop-vss.json": {
+   "bytes": 7067374,
+   "sha256": "a6dc588585988b715b03d370cc8b5d20ba9b1bae4220bf87f11a58797d999f7d"
+  },
+  "block-4/grid-cut.sp": {
+   "bytes": 684523,
+   "sha256": "f6b3c2ef3cdb6aba7f8329ef1e1967511a224051a4a881f342cdeaa48e944d1f"
+  },
+  "block-4/grid-vss-cut.sp": {
+   "bytes": 714317,
+   "sha256": "240114701857bbbbf325e6fdada59c3888ed274859be27c1d34a726dda80fd34"
+  }
+ }
+}

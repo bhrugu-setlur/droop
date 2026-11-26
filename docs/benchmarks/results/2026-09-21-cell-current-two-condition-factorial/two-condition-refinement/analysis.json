@@ -1,0 +1,321 @@
+{
+  "mode": "diagnostic only",
+  "runs": [
+    {
+      "name": "e52-h62.5-q2.5e-22-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 2.5e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "e6c40edd96223a9e0fdafe721a8c61e27c47d94e7a76de4f3720b60573b35dcf",
+      "baseline_level": 2,
+      "exit_code": 0,
+      "seconds": 18.469,
+      "resource_failure": null,
+      "deck.cir_sha256": "e6c40edd96223a9e0fdafe721a8c61e27c47d94e7a76de4f3720b60573b35dcf",
+      "stdout.txt_sha256": "9b6b201874fa9ce74f4438355e92d2e30b08f1251967c353d2c36200c9a80647",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "b6e15173d4c6ba556fc93426a25d75c7c70af2fb270550a52f49b0cb56aa4162",
+      "samples": 301116,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": true,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h62.5-q1.25e-22-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 1.25e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "b980f10153ba84eadf976ad3bd8deba64c1a45326285af0629f476f790abc97b",
+      "baseline_level": null,
+      "exit_code": 0,
+      "seconds": 18.355,
+      "resource_failure": null,
+      "deck.cir_sha256": "b980f10153ba84eadf976ad3bd8deba64c1a45326285af0629f476f790abc97b",
+      "stdout.txt_sha256": "645e0e1094cdc10ca2e4b1f9406be43e19bff39bfff4ca68195f49deb3a37df0",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "dce23f4348d99813255762956ec3348e467b754ccefe7107d8eef4f915540fbc",
+      "samples": 302229,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e52-h62.5-q6.25e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "727c9d0cec3e67aaeb690e9e6335f823ddffb3426cac175a8480a28617ca777f",
+      "baseline_level": null,
+      "exit_code": 0,
+      "seconds": 18.16,
+      "resource_failure": null,
+      "deck.cir_sha256": "727c9d0cec3e67aaeb690e9e6335f823ddffb3426cac175a8480a28617ca777f",
+      "stdout.txt_sha256": "22a2ac4284a0a22c4938933229fcfc8eecfedc8c81ca5c28506b9fe17c9734d4",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "e707dca0022067f1391f529211b620615ad71ba1c0d4d4fbb6e7799d5a68b299",
+      "samples": 303107,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h62.5-q2.5e-22-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 2.5e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "98eab47e932372018311beb07c68c1da043315ee05ccbd291d554bf0c3a42653",
+      "baseline_level": 2,
+      "exit_code": 0,
+      "seconds": 18.297,
+      "resource_failure": null,
+      "deck.cir_sha256": "98eab47e932372018311beb07c68c1da043315ee05ccbd291d554bf0c3a42653",
+      "stdout.txt_sha256": "f348a6106d8ae0eaba9e6dc06bb8d67a00ba8b3f3bf69221ad22c3fad0368d21",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "ee014454f1592beb5c9003bedc305be4d59768afd4c9848917994ec13eca2d4e",
+      "samples": 304021,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": true,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h62.5-q1.25e-22-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 1.25e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "060c7b30fa828bde3fc2346567ac55464c129ef0cfe6ac302fac068bf033cd6b",
+      "baseline_level": null,
+      "exit_code": 0,
+      "seconds": 18.475,
+      "resource_failure": null,
+      "deck.cir_sha256": "060c7b30fa828bde3fc2346567ac55464c129ef0cfe6ac302fac068bf033cd6b",
+      "stdout.txt_sha256": "c81599233de7608070adff94de0800d72a72f37792f0242bff7fe52fb2d94c99",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "25268a35013c952fc51d858180978f7fd2661323af6ee786db89b923ccd85a4a",
+      "samples": 305459,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    },
+    {
+      "name": "e55-h62.5-q6.25e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 62.5,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "8c096dc73ce39b95736b7aaad99e9513cdf3d2b7e93e203dfaf4db1b1f3ccffb",
+      "baseline_level": null,
+      "exit_code": 0,
+      "seconds": 18.528,
+      "resource_failure": null,
+      "deck.cir_sha256": "8c096dc73ce39b95736b7aaad99e9513cdf3d2b7e93e203dfaf4db1b1f3ccffb",
+      "stdout.txt_sha256": "c218100e016427bbc43350af3dd77c8490fbc7c7c911ad5639bacc18b4c5fbb7",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "d2612e1f07d33aa543fce56abb1c57eeabfac07a3330e385512a920225c3e463",
+      "samples": 306494,
+      "origin_s": 1.0000000000000002e-08,
+      "baseline_numeric_identical": null,
+      "stderr_empty": true
+    }
+  ],
+  "excluded_resource_failures": [
+    {
+      "name": "e52-h31.25-q2.5e-22-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 2.5e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "4d12a714aeb629f878988b2b123b155b0ea17778fb944b2609886381c36e04bf",
+      "baseline_level": null,
+      "exit_code": -15,
+      "seconds": 35.066,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "4d12a714aeb629f878988b2b123b155b0ea17778fb944b2609886381c36e04bf",
+      "stdout.txt_sha256": "3a7621f6418097bfde564dc9143f6cad9de8a0fb4687e19a0a09f8d4ccc2ee8c",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "36d7f7b1dcf68415116c43f6b65fcf05db0c8344b6138e0699af3c3fce889599"
+    },
+    {
+      "name": "e52-h31.25-q1.25e-22-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 1.25e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "35a10fb5ec9acba04e15e6f82ef7929fc7f1f2145871579f73a041008171fd6a",
+      "baseline_level": null,
+      "exit_code": -15,
+      "seconds": 35.12,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "35a10fb5ec9acba04e15e6f82ef7929fc7f1f2145871579f73a041008171fd6a",
+      "stdout.txt_sha256": "cf7aeac76094746f45a8d8fc9f7a8ff408ef2de228f26acf8dad0432b5202541",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "c2ed5fdd601e4ec74a0ccd079512ae5f307c42bf0ed43f039fb994d1fc92e4d7"
+    },
+    {
+      "name": "e52-h31.25-q6.25e-23-v2.5e-07",
+      "event": 52,
+      "slew": 0,
+      "load": 0,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "38b1c195d8227dad7608140f811a891aa17e3d6821fc6912326ddcafeba2b580",
+      "baseline_level": null,
+      "exit_code": -15,
+      "seconds": 35.204,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "38b1c195d8227dad7608140f811a891aa17e3d6821fc6912326ddcafeba2b580",
+      "stdout.txt_sha256": "a144629ae3e2e1288b59b9cdc9b963511eb1f1cae0ecbd0e6d7c8f679d34f6aa",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "04dd553146b24ad34a9cbb1ac4c549ab91a22fa9d7fa6275460a8723d498f36b"
+    },
+    {
+      "name": "e55-h31.25-q2.5e-22-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 2.5e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "6c8ad001295c0e0f31a76a9df3a54d8f46038d06785b886b29ba366cc324dae2",
+      "baseline_level": null,
+      "exit_code": -15,
+      "seconds": 35.489,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "6c8ad001295c0e0f31a76a9df3a54d8f46038d06785b886b29ba366cc324dae2",
+      "stdout.txt_sha256": "c8948fef595e64d3392441401bd37e47bcdf07de5eed922de448565a4f6074d6",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "2f435bd5d7c433877600798afb341f0041d38918f11e5e2047634216f43a99bd"
+    },
+    {
+      "name": "e55-h31.25-q1.25e-22-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 1.25e-22,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "cc4fcf165a8d77cccd420aec3233809e7693bbb04a61e4310e505bb98250b4ca",
+      "baseline_level": null,
+      "exit_code": -15,
+      "seconds": 35.547,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "cc4fcf165a8d77cccd420aec3233809e7693bbb04a61e4310e505bb98250b4ca",
+      "stdout.txt_sha256": "4c1898fd31db6fcc1e835e1983fa25979635184969337e6a80d7c407a0964c77",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "efdc68d0afa8f352b5eaa9aa10fa169afcf8fa6db812eca383f52ce7d202a14d"
+    },
+    {
+      "name": "e55-h31.25-q6.25e-23-v2.5e-07",
+      "event": 55,
+      "slew": 0,
+      "load": 2,
+      "maximum_step_fs": 31.25,
+      "charge_tolerance_c": 6.25e-23,
+      "voltage_tolerance_v": 2.5e-07,
+      "deck_sha256": "b6dbd68d5b0ca90cdcd03a38bf1a5403fa4990e182f65c13b5232c69306ce8db",
+      "baseline_level": null,
+      "exit_code": 0,
+      "seconds": 35.247,
+      "resource_failure": "trace.raw byte cap",
+      "deck.cir_sha256": "b6dbd68d5b0ca90cdcd03a38bf1a5403fa4990e182f65c13b5232c69306ce8db",
+      "stdout.txt_sha256": "10d8f307858dee9e6b69a0e6fbe79b4d8a341a0051ea2dcdf6dd9ba2d1fc56c9",
+      "stderr.txt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "trace.raw_sha256": "68b94301e0f8c341fb5344aaef14428f7c305d28a00b0413f820d8e83b1b115e"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "e52-h62.5-q2.5e-22-v2.5e-07",
+        "e52-h62.5-q1.25e-22-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 8.969614747705948e-07,
+      "raw_local_max_a": 7.37761043068415e-07,
+      "raw_local_peak_s": -8.333199253470632e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q2.5e-22-v2.5e-07",
+        "e52-h62.5-q6.25e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.2186515842223034e-06,
+      "raw_local_max_a": 1.2186515842223034e-06,
+      "raw_local_peak_s": -8.333190327338172e-12
+    },
+    {
+      "pair": [
+        "e52-h62.5-q1.25e-22-v2.5e-07",
+        "e52-h62.5-q6.25e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 9.78260424050329e-07,
+      "raw_local_max_a": 9.78260424050329e-07,
+      "raw_local_peak_s": -8.333190327338172e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q2.5e-22-v2.5e-07",
+        "e55-h62.5-q1.25e-22-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 4.9203777552496674e-06,
+      "raw_local_max_a": 3.0298756262270445e-06,
+      "raw_local_peak_s": 5.4873499930927644e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q2.5e-22-v2.5e-07",
+        "e55-h62.5-q6.25e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 4.9204009331539315e-06,
+      "raw_local_max_a": 3.0691355149422046e-06,
+      "raw_local_peak_s": 5.487335096375606e-12
+    },
+    {
+      "pair": [
+        "e55-h62.5-q1.25e-22-v2.5e-07",
+        "e55-h62.5-q6.25e-23-v2.5e-07"
+      ],
+      "changed_settings": [
+        "charge_tolerance_c"
+      ],
+      "raw_full_max_a": 1.2969973323705884e-06,
+      "raw_local_max_a": 1.023738356846777e-06,
+      "raw_local_peak_s": 5.487335096375606e-12
+    }
+  ]
+}

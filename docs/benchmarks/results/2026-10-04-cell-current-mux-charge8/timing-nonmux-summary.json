@@ -1,0 +1,10 @@
+{
+  "diagnostic_only": true,
+  "exact_profile": true,
+  "test_overrides": false,
+  "new_native_calls": 0,
+  "conditions": 520,
+  "validated": 520,
+  "failures": [],
+  "seconds": 1113.4575448340001
+}

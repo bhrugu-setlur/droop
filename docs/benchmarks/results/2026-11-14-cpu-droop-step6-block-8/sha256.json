@@ -1,0 +1,170 @@
+{
+ "calibration/edge-0355-rise/L0/progress.txt": {
+  "bytes": 2650,
+  "sha256": "647197cb8caf3ea92bea3f715d156bc672da597da556f4b279f626af88e90394"
+ },
+ "calibration/edge-0355-rise/L0/run.log": {
+  "bytes": 28830,
+  "sha256": "b3207e275f8df0bf7262133fb799623006c2242f875ce94fdc7a5758bb4b9d78"
+ },
+ "calibration/edge-0355-rise/L1/progress.txt": {
+  "bytes": 5364,
+  "sha256": "262ec936ff1df2ed0c1ec39412239a20dcd7d6e214b070106da7f5780be63a19"
+ },
+ "calibration/edge-0355-rise/L1/run.log": {
+  "bytes": 33823,
+  "sha256": "b3120d6df3439b91cfad4095e9e6fea91ddac3a576d4da35d38ab739eaf5d70f"
+ },
+ "calibration/edge-0355-rise/comparison.json": {
+  "bytes": 12021,
+  "sha256": "7d4b1b85120207ca9ecd26867cd446f8ab25518f68690eda550290ac812baf99"
+ },
+ "diagnostics/fall-itl/L1/deck-changes.txt": {
+  "bytes": 77,
+  "sha256": "d2f759ad0ec485921927cd04de20b5c5d2a3668e796194db0e5bc0f331559d94"
+ },
+ "diagnostics/fall-itl/L1/progress.txt": {
+  "bytes": 3041,
+  "sha256": "c6b3fa15815b8d65e2a5fe610aad15f8f9e2193db1c22cd5d5baa85209916e98"
+ },
+ "diagnostics/fall-itl/L1/run.log": {
+  "bytes": 30773,
+  "sha256": "b26e28033c6869b3fe3f603e22adcfa73bdcc7561f823ea787f5f2f746c0aefe"
+ },
+ "diagnostics/fall/L0/deck-changes.txt": {
+  "bytes": 81,
+  "sha256": "2a78657a2c8bf7214134ed18ed7db56da3302a92b46b3feab4d8fe2941eccce7"
+ },
+ "diagnostics/fall/L0/progress.txt": {
+  "bytes": 967,
+  "sha256": "e9315817ab6b0b81fbf7e94772efde3d0e747217b525704d523a3544be3e269f"
+ },
+ "diagnostics/fall/L0/run.log": {
+  "bytes": 26872,
+  "sha256": "c22ec4a4580259c9479b1d55cac1533b202dde46e97ec21725fb4c29cb69487e"
+ },
+ "diagnostics/fall/L1/deck-changes.txt": {
+  "bytes": 81,
+  "sha256": "353e08ae98e9bae1ef1564e2c27e19f5b06ac339f5bbfac4a90a34731ed148cb"
+ },
+ "diagnostics/fall/L1/progress.txt": {
+  "bytes": 460,
+  "sha256": "2b9cf145a0494e9f7037f6874c723fe00a2568fad08ff63fbdefa3c7c69b4659"
+ },
+ "diagnostics/fall/L1/run.log": {
+  "bytes": 24600,
+  "sha256": "33d6c119a3059d79e66559831dd7b60dddc2dbd39e196f7c2b935139342bad16"
+ },
+ "diagnostics/ngspice-vs-ngspice.json": {
+  "bytes": 731,
+  "sha256": "52e08499866b602264817ad95367613e84636285e9691229e31757ac1b28c286"
+ },
+ "diagnostics/rise/L0/deck-changes.txt": {
+  "bytes": 81,
+  "sha256": "2a78657a2c8bf7214134ed18ed7db56da3302a92b46b3feab4d8fe2941eccce7"
+ },
+ "diagnostics/rise/L0/progress.txt": {
+  "bytes": 882,
+  "sha256": "8aeb36597e7370ddb85ea328330837eb3c17bc1c337b04f89926c1e0d7bef972"
+ },
+ "diagnostics/rise/L0/run.log": {
+  "bytes": 26710,
+  "sha256": "845e078d38acb8f417d6071b831e74e29801489a92cb84c3cd4aa234ddd7ad3a"
+ },
+ "diagnostics/rise/L1/deck-changes.txt": {
+  "bytes": 81,
+  "sha256": "353e08ae98e9bae1ef1564e2c27e19f5b06ac339f5bbfac4a90a34731ed148cb"
+ },
+ "diagnostics/rise/L1/progress.txt": {
+  "bytes": 1429,
+  "sha256": "9423a63eb8365d74930dc1be28d357e118ff352c71004c68804b2bc03d6153c0"
+ },
+ "diagnostics/rise/L1/run.log": {
+  "bytes": 26424,
+  "sha256": "ce193a1f08ad0c2644a3c96af3e4c50cf97c56cc4afa18387fe3a8feb1131bb9"
+ },
+ "diagnostics/stamp.py": {
+  "bytes": 791,
+  "sha256": "749b722a5166b8b0c8eecf5c43b0c0af977958ede49e3125ca3aa8900301c969"
+ },
+ "edges/edge-0230-fall/L0/deck.cir": {
+  "bytes": 198306,
+  "sha256": "c21aa51bfe6e3f1bedf8ef00ad76d249f5d093e715981a6e5f44df21542b82c2"
+ },
+ "edges/edge-0230-fall/L0/run.log": {
+  "bytes": 29502,
+  "sha256": "f8239e7c45dab47e1ec8b138754b1660268db0238ea40bb5b6466815177b2628"
+ },
+ "edges/edge-0230-fall/L1/deck.cir": {
+  "bytes": 198306,
+  "sha256": "b32c5daadcc914ee458ae6dad95653fc60085ee21ebcf88e0d6e42c950ad5aeb"
+ },
+ "edges/edge-0230-fall/L1/run.log": {
+  "bytes": 37983,
+  "sha256": "4be0bfee0befe6b6fb4100ba9a85b716f03288ee074be7b2d963ddd62b56457f"
+ },
+ "edges/edge-0230-fall/droop-events.json": {
+  "bytes": 9298,
+  "sha256": "bdf08c9b95374ecd28b31c51b5ee98debb4a5e78080f098a8f78cb2cf171c0fb"
+ },
+ "edges/edge-0230-fall/expected-outputs.json": {
+  "bytes": 2605,
+  "sha256": "31c7de2cf667e8ba9fac4d7c1189d4ab95398b6bf136d35b4565d2a40ad7d6a1"
+ },
+ "frozen/block.json": {
+  "bytes": 8597,
+  "sha256": "f24b60bebcec5a29f6d60da11a0176667eea1b957ddf19027e60b6c1c369d38c"
+ },
+ "frozen/contract.json": {
+  "bytes": 3686,
+  "sha256": "03a9ca2455f9580272bb6681f2d5721d91e694a3bb815289d10adb3a38719dca"
+ },
+ "frozen/droop-rerun.log": {
+  "bytes": 80,
+  "sha256": "fd6a368ced3f80f39a7b8f1f7c1f06901adacbacb9d94ec3635f03e3e3e1183a"
+ },
+ "frozen/grid.sp": {
+  "bytes": 142051,
+  "sha256": "50807de5904638b95d14fc860bc953d842dfa065916f601583986836999dbc2f"
+ },
+ "frozen/ngspice.json": {
+  "bytes": 181,
+  "sha256": "3b60a37d839a69912f02188b86de01049169a846721a89afd945999fb11b4656"
+ },
+ "frozen/nodes.json": {
+  "bytes": 1797,
+  "sha256": "467b5f75cde87635fc0e33b36d1f45e750ee9fe232dc0b03f1749b6b232c6817"
+ },
+ "frozen/prepare-summary.json": {
+  "bytes": 605,
+  "sha256": "6198d4de8c9346fdc2c56e71681dac057075c36398e96aede15a42f983c2ff4b"
+ },
+ "outside-git.json": {
+  "bytes": 5780,
+  "sha256": "f5c62c98a38356bfaa79937c73049b3ba8740fb6f48e64c851c2b7bf5b7ad8b3"
+ },
+ "result.md": {
+  "bytes": 6404,
+  "sha256": "45c49c23d5b49597f76f638b0bf5654c2d6f9c325b4d3627022aa7f51bd99c59"
+ },
+ "reviews/contract-check-r3.md": {
+  "bytes": 14752,
+  "sha256": "6cb6660e2830f2e70698a9e6d3256d1633454c07038fb78d13e060927e42558c"
+ },
+ "run/check-report.json": {
+  "bytes": 7006,
+  "sha256": "2c322ce6aec87dadbea85234794b943127ea7e5e797882b4248b477ff753055a"
+ },
+ "run/driver.log": {
+  "bytes": 49,
+  "sha256": "3ab7a5a6100d6eda79d9b37977f4f66f59a343aa4dc612c2d81b36af44a15d68"
+ },
+ "run/run-started.json": {
+  "bytes": 345,
+  "sha256": "1fb81a7e30e26cbba0fa4e891ca80fe24ad8c6c055a459b187ef93d8ef2e431f"
+ },
+ "run/run.json": {
+  "bytes": 256,
+  "sha256": "c5b933445bcb4bc6711111ce38f08dad9d30bf799474a0128bcdccf881993d50"
+ }
+}

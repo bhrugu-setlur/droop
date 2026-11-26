@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+.DS_Store
+/.worktrees/
+
+# Solver scratch output — evidence belongs in docs/benchmarks/results/
+/scratch
+*.raw
+*.log
+
+# Retired generated output; do not reintroduce it into the repository.
+/graphify-out/
+
+# Evidence logs are part of the hash-indexed archives.
+!docs/benchmarks/results/**/*.log

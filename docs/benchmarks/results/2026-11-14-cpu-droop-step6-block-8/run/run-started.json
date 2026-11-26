@@ -1,0 +1,14 @@
+{
+ "started_utc": "2026-11-15T01:36:32Z",
+ "tool": {
+  "commit": "6a8d012e237622fce53b070ab633e0b1eaf0fe82",
+  "tracked_files_clean": true
+ },
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ }
+}

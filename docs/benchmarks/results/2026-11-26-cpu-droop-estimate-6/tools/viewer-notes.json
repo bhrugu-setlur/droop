@@ -1,0 +1,23 @@
+{
+ "facts": [
+  "The CPU is the 8-bit design's routed SKY130 layout, running its built-in demo: 222 clock cycles at 10 MHz, so 444 clock edges.",
+  "Typical process, 1.8 V and 25 °C. The power and ground grids come from the layout, held ideal at their 4,360 top-metal points each.",
+  "Each cell's current comes from the accepted five-cell model or transistor-level current tables; about 4.4% of the supply charge and 4.7% of the ground charge still come from rough pulses built from the cell library."
+ ],
+ "checks": [
+  {"name": "Grid solver against ngspice and PDNSim on three fixed networks", "result": "passed", "href": "../2026-08-27-week-one-gate-final-4-decision.txt"},
+  {"name": "Five-cell current model, 336 held-out points", "result": "passed", "href": "../2026-11-10-cell-current-refined-held-out-acceptance/result.md"},
+  {"name": "Cell currents fed into the grid solver", "result": "passed", "href": "../2026-11-10-grid-delivery-1/result.md"},
+  {"name": "Current tables for the other cells, six held-out checks", "result": "passed", "href": "../2026-11-25-cpu-droop-step8/result.md"},
+  {"name": "57 cells around the worst power dip, on both grids", "result": "passed", "href": "../2026-11-16-cpu-droop-step7-block/result.md"},
+  {"name": "28 cells around the worst squeeze, four clock edges", "result": "passed; on the worst edge ngspice gives a 16.4 mV squeeze against Droop's 15.6 mV", "href": "../2026-11-26-cpu-droop-step8-check-3/result.md"}
+ ],
+ "limits": [
+  "Every check compares with simulation, not with a measured chip.",
+  "No package, bond wires or inductance, and the supply and ground points are ideal.",
+  "Inputs switch as straight ramps timed by static timing; one process corner, voltage and temperature.",
+  "The rough pulses were checked only around the two worst spots; elsewhere they are library estimates.",
+  "The grid capacitance is a stand-in; halving or doubling it moves the worst values by well under 1%.",
+  "Heat is left out. The whole CPU uses about 2.6 mW, so its hottest spot is only about 0.01 to 0.02 °C warmer than the rest."
+ ]
+}

@@ -1,0 +1,248 @@
+{
+  "diagnostic_only": true,
+  "completed_simulations": 18,
+  "planned_simulations": 18,
+  "conditions_checked": 2,
+  "validated_conditions": 2,
+  "cases": [
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 2e-22,
+      "event": 13,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "raw_full_window",
+          "final_endpoint_difference_a": 1.2150749924595028e-15,
+          "initial_endpoint_difference_a": 8.033156346264276e-16,
+          "integrated_absolute_current_difference_c": 3.6631136075605895e-20,
+          "maximum_current_difference_a": 7.768875551484908e-07,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 5.585203371595684e-20
+        },
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 9.132128991402215e-10,
+            "maximum_jump_limit_difference_a": 9.084991567907558e-10,
+            "maximum_jump_time_difference_s": 1.6883604989515774e-17,
+            "maximum_smooth_difference_a": 5.8734012023547614e-08,
+            "original_maximum_difference_a": 3.0774522955704267e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -8.333333333335062e-12,
+                -8.333333333335062e-12
+              ],
+              [
+                8.333333333331754e-12,
+                8.333333333331754e-12
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [],
+                "matched_estimation_times_s": [],
+                "maximum_applied_time_difference_s": 0.0,
+                "maximum_estimation_time_difference_s": 0.0,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [],
+              "retained_baseline_pairs_s": [],
+              "turning_point_pairs_s": []
+            }
+          },
+          "final_endpoint_difference_a": 2.8606814295111574e-15,
+          "initial_endpoint_difference_a": 1.2149961777375423e-17,
+          "integrated_absolute_current_difference_c": 7.964628248844391e-21,
+          "maximum_current_difference_a": 3.0774522955704267e-06,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.71581998298562e-21
+        }
+      ],
+      "failures": [],
+      "load": 4,
+      "slew": 0,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    },
+    {
+      "breakpoint_guard_override_s": 8e-14,
+      "charge_override_c": 2e-22,
+      "event": 27,
+      "event_convergence": [
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 4.294678118178536e-15,
+            "maximum_jump_limit_difference_a": 4.6261121578020136e-15,
+            "maximum_jump_time_difference_s": 0.0,
+            "maximum_smooth_difference_a": 9.099992642527111e-07,
+            "original_maximum_difference_a": 1.18842714615022e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -4.2222222222222214e-10,
+                -4.2222222222222214e-10
+              ],
+              [
+                4.2222222222222214e-10,
+                4.2222222222222214e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    3.8784307411362475e-11,
+                    3.8784062827326474e-11
+                  ],
+                  [
+                    1.6308503139720669e-10,
+                    1.6308538263367798e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    3.8784308928835965e-11,
+                    3.8784067731498404e-11
+                  ],
+                  [
+                    1.630850314173505e-10,
+                    1.6308538289953998e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 3.5123647129387665e-16,
+                "maximum_estimation_time_difference_s": 3.514821894824374e-16,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  3.8784307411362475e-11,
+                  3.8784062827326474e-11
+                ],
+                [
+                  1.6308503139720669e-10,
+                  1.6308538263367798e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [],
+              "turning_point_pairs_s": [
+                [
+                  3.8784315393125067e-11,
+                  3.878408098634394e-11
+                ],
+                [
+                  1.630850314655106e-10,
+                  1.6308538333541453e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 1.3559277611611728e-16,
+          "initial_endpoint_difference_a": 7.330798376921982e-16,
+          "integrated_absolute_current_difference_c": 6.621001565627236e-20,
+          "maximum_current_difference_a": 1.18842714615022e-06,
+          "timing_bound_s": 1.25e-13,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 4.647869038944343e-20
+        },
+        {
+          "current_comparison_basis": "one_sided",
+          "discontinuous": {
+            "maximum_jump_amplitude_difference_a": 4.9131087915695016e-12,
+            "maximum_jump_limit_difference_a": 4.912688662592389e-12,
+            "maximum_jump_time_difference_s": 0.0,
+            "maximum_smooth_difference_a": 9.268345675433258e-07,
+            "original_maximum_difference_a": 1.1597266367296314e-06,
+            "original_maximum_within_budget": false,
+            "prescribed_corner_pairs_s": [
+              [
+                -4.2222222222222214e-10,
+                -4.2222222222222214e-10
+              ],
+              [
+                4.2222222222222214e-10,
+                4.2222222222222214e-10
+              ]
+            ],
+            "subfeature_timing": {
+              "original_raw_excursion_timing": {
+                "matched_anchor_times_s": [
+                  [
+                    3.8784062827326474e-11,
+                    3.878399531020726e-11
+                  ],
+                  [
+                    1.6308538263367798e-10,
+                    1.6308562346272356e-10
+                  ]
+                ],
+                "matched_estimation_times_s": [
+                  [
+                    3.8784067731498404e-11,
+                    3.8783994050618606e-11
+                  ],
+                  [
+                    1.6308538289953998e-10,
+                    1.630856235014655e-10
+                  ]
+                ],
+                "maximum_applied_time_difference_s": 2.408290455780889e-16,
+                "maximum_estimation_time_difference_s": 2.4060192551162565e-16,
+                "unmatched_estimation_times_s": [
+                  [],
+                  []
+                ]
+              },
+              "replaced_baseline_pairs_s": [
+                [
+                  3.8784062827326474e-11,
+                  3.878399531020726e-11
+                ],
+                [
+                  1.6308538263367798e-10,
+                  1.6308562346272356e-10
+                ]
+              ],
+              "retained_baseline_pairs_s": [],
+              "turning_point_pairs_s": [
+                [
+                  3.878408098634394e-11,
+                  3.8784010459568335e-11
+                ],
+                [
+                  1.6308538333541453e-10,
+                  1.6308562361831303e-10
+                ]
+              ]
+            }
+          },
+          "final_endpoint_difference_a": 3.197706767676037e-17,
+          "initial_endpoint_difference_a": 4.795684005945143e-16,
+          "integrated_absolute_current_difference_c": 1.6372817577369267e-20,
+          "maximum_current_difference_a": 1.1597266367296314e-06,
+          "timing_bound_s": 6.25e-14,
+          "timing_difference_s": null,
+          "total_signed_energy_difference_j": 7.066408865650549e-21
+        }
+      ],
+      "failures": [],
+      "load": 0,
+      "slew": 2,
+      "smooth_failure_peaks": [],
+      "state": "validated"
+    }
+  ],
+  "awake_seconds": 55.188,
+  "stopped": false,
+  "error": null,
+  "utc": "2026-10-04T13:39:34.738284+00:00"
+}

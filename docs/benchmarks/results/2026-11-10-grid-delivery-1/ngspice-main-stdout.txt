@@ -1,0 +1,86 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * droop grid-delivery deck grid-delivery-1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+n0_0                                       1.8
+n0_1                                       1.8
+n0_2                                       1.8
+n0_3                                       1.8
+n0_4                                       1.8
+n0_5                                       1.8
+n0_6                                       1.8
+n0_7                                       1.8
+n1_0                                   1.79999
+n1_1                                   1.79999
+n1_2                                   1.79999
+n1_3                                   1.79999
+n1_4                                   1.79999
+n1_5                                   1.79999
+n1_6                                   1.79999
+n1_7                                   1.79999
+n2_0                                   1.79999
+n2_1                                   1.79999
+n2_2                                   1.79998
+n2_3                                   1.79998
+n2_4                                   1.79998
+n2_5                                   1.79999
+n2_6                                   1.79999
+n2_7                                   1.79999
+n3_0                                   1.79998
+n3_1                                   1.79998
+n3_2                                   1.79998
+n3_3                                   1.79997
+n3_4                                   1.79998
+n3_5                                   1.79998
+n3_6                                   1.79998
+n3_7                                   1.79998
+n4_0                                   1.79998
+n4_1                                   1.79997
+n4_2                                   1.79997
+n4_3                                   1.79996
+n4_4                                   1.79997
+n4_5                                   1.79998
+n4_6                                   1.79998
+n4_7                                   1.79998
+n5_0                                   1.79997
+n5_1                                   1.79997
+n5_2                                   1.79997
+n5_3                                   1.79997
+n5_4                                   1.79997
+n5_5                                   1.79997
+n5_6                                   1.79998
+n5_7                                   1.79998
+n6_0                                   1.79997
+n6_1                                   1.79997
+n6_2                                   1.79997
+n6_3                                   1.79997
+n6_4                                   1.79997
+n6_5                                   1.79997
+n6_6                                   1.79998
+n6_7                                   1.79998
+n7_0                                   1.79997
+n7_1                                   1.79997
+n7_2                                   1.79997
+n7_3                                   1.79997
+n7_4                                   1.79997
+n7_5                                   1.79997
+n7_6                                   1.79997
+n7_7                                   1.79998
+vdd#branch                        -1.66533e-06
+
+ Reference value :  1.95479e-11 Reference value :  1.58400e-10 Reference value :  2.25869e-10 Reference value :  2.70923e-10 Reference value :  2.82601e-10 Reference value :  3.19780e-10 Reference value :  3.64984e-10 Reference value :  4.03980e-10 Reference value :  4.38835e-10 Reference value :  4.72064e-10 Reference value :  5.04024e-10 Reference value :  5.39046e-10 Reference value :  5.72044e-10 Reference value :  6.05258e-10 Reference value :  6.36679e-10 Reference value :  6.57323e-10 Reference value :  6.65946e-10 Reference value :  6.79566e-10 Reference value :  6.97469e-10 Reference value :  7.15996e-10 Reference value :  7.34357e-10 Reference value :  7.59641e-10 Reference value :  7.92411e-10 Reference value :  8.27165e-10 Reference value :  8.59432e-10 Reference value :  8.89308e-10 Reference value :  9.18254e-10 Reference value :  9.45415e-10 Reference value :  9.70449e-10 Reference value :  9.94411e-10 Reference value :  1.01684e-09 Reference value :  1.03853e-09 Reference value :  1.05851e-09 Reference value :  1.07817e-09 Reference value :  1.09686e-09 Reference value :  1.11519e-09 Reference value :  1.13296e-09 Reference value :  1.15090e-09 Reference value :  1.16882e-09 Reference value :  1.18709e-09 Reference value :  1.20563e-09 Reference value :  1.22454e-09 Reference value :  1.24419e-09 Reference value :  1.26318e-09 Reference value :  1.27821e-09 Reference value :  1.29550e-09 Reference value :  1.30885e-09 Reference value :  1.32153e-09 Reference value :  1.33225e-09 Reference value :  1.34040e-09 Reference value :  1.34716e-09 Reference value :  1.35300e-09 Reference value :  1.35840e-09 Reference value :  1.36354e-09 Reference value :  1.36842e-09 Reference value :  1.37325e-09 Reference value :  1.37809e-09 Reference value :  1.38297e-09 Reference value :  1.38821e-09 Reference value :  1.39419e-09 Reference value :  1.40117e-09 Reference value :  1.40925e-09 Reference value :  1.41897e-09 Reference value :  1.43049e-09 Reference value :  1.44357e-09 Reference value :  1.45768e-09 Reference value :  1.47236e-09 Reference value :  1.48623e-09 Reference value :  1.50031e-09 Reference value :  1.51447e-09 Reference value :  1.52640e-09 Reference value :  1.53663e-09 Reference value :  1.54575e-09 Reference value :  1.55434e-09 Reference value :  1.56237e-09 Reference value :  1.57003e-09 Reference value :  1.57702e-09 Reference value :  1.58334e-09 Reference value :  1.58900e-09 Reference value :  1.59398e-09 Reference value :  1.59858e-09 Reference value :  1.60278e-09 Reference value :  1.60662e-09 Reference value :  1.61044e-09 Reference value :  1.61424e-09 Reference value :  1.61822e-09 Reference value :  1.62237e-09 Reference value :  1.62667e-09 Reference value :  1.63091e-09 Reference value :  1.63433e-09 Reference value :  1.63785e-09 Reference value :  1.64121e-09 Reference value :  1.64441e-09 Reference value :  1.64743e-09 Reference value :  1.65038e-09 Reference value :  1.65466e-09 Reference value :  1.65932e-09 Reference value :  1.66423e-09 Reference value :  1.66945e-09 Reference value :  1.67493e-09 Reference value :  1.68029e-09 Reference value :  1.68552e-09 Reference value :  1.69019e-09 Reference value :  1.69434e-09 Reference value :  1.69813e-09 Reference value :  1.70179e-09 Reference value :  1.70540e-09 Reference value :  1.70892e-09 Reference value :  1.71244e-09 Reference value :  1.71600e-09 Reference value :  1.71978e-09 Reference value :  1.72372e-09 Reference value :  1.72832e-09 Reference value :  1.73379e-09 Reference value :  1.74001e-09 Reference value :  1.74661e-09 Reference value :  1.75339e-09 Reference value :  1.76027e-09 Reference value :  1.76723e-09 Reference value :  1.77440e-09 Reference value :  1.78168e-09 Reference value :  1.78914e-09 Reference value :  1.79685e-09 Reference value :  1.80461e-09 Reference value :  1.81230e-09 Reference value :  1.81998e-09 Reference value :  1.82761e-09 Reference value :  1.83517e-09 Reference value :  1.84137e-09 Reference value :  1.84436e-09 Reference value :  1.84719e-09 Reference value :  1.84995e-09 Reference value :  1.85266e-09 Reference value :  1.85534e-09 Reference value :  1.85799e-09 Reference value :  1.86064e-09 Reference value :  1.86329e-09 Reference value :  1.86593e-09 Reference value :  1.86863e-09 Reference value :  1.87136e-09 Reference value :  1.87417e-09 Reference value :  1.87715e-09 Reference value :  1.88031e-09 Reference value :  1.88412e-09 Reference value :  1.88946e-09 Reference value :  1.89556e-09 Reference value :  1.90009e-09 Reference value :  1.90371e-09 Reference value :  1.90675e-09 Reference value :  1.90939e-09 Reference value :  1.91186e-09 Reference value :  1.91490e-09 Reference value :  1.91844e-09 Reference value :  1.92447e-09 Reference value :  1.93270e-09 Reference value :  1.94295e-09 Reference value :  1.95410e-09 Reference value :  1.96547e-09 Reference value :  1.97697e-09 Reference value :  1.98907e-09 Reference value :  2.00147e-09 Reference value :  2.01445e-09 Reference value :  2.02783e-09 Reference value :  2.04146e-09 Reference value :  2.05563e-09 Reference value :  2.07005e-09 Reference value :  2.08472e-09 Reference value :  2.09991e-09 Reference value :  2.11537e-09 Reference value :  2.13088e-09 Reference value :  2.14643e-09 Reference value :  2.16150e-09 Reference value :  2.17591e-09 Reference value :  2.18926e-09 Reference value :  2.20152e-09 Reference value :  2.21372e-09 Reference value :  2.22583e-09 Reference value :  2.23818e-09 Reference value :  2.25235e-09 Reference value :  2.26974e-09 Reference value :  2.29106e-09 Reference value :  2.31524e-09 Reference value :  2.34100e-09 Reference value :  2.36748e-09 Reference value :  2.39420e-09 Reference value :  2.42053e-09 Reference value :  2.44618e-09 Reference value :  2.47310e-09 Reference value :  2.49924e-09 Reference value :  2.53210e-09 Reference value :  2.57839e-09 Reference value :  2.62548e-09 Reference value :  2.67251e-09 Reference value :  2.72063e-09 Reference value :  2.76891e-09 Reference value :  2.81731e-09 Reference value :  2.86582e-09 Reference value :  2.91515e-09 Reference value :  2.96420e-09
+No. of Data Rows : 862966
+binary raw file "reference.raw"
+Note: Simulation executed from .control section 

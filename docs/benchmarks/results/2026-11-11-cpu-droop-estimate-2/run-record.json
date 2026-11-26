@@ -1,0 +1,40 @@
+{
+ "format": "droop-cpu-droop-run-record-v1",
+ "estimate": 2,
+ "droop_commit_of_tools": "867583fe8 (events, solve binary); the charges composition is tools/compose_charges.py in this folder",
+ "inputs": "as estimate 1 (docs/benchmarks/results/2026-11-10-cpu-droop-estimate-1/run-record.json), plus step 5 tables",
+ "step5_tables": {
+  "tables.bin": "cd949beb8d18ec0d6c25af75a9a1830bc024ff7330e7a7527ce2abe4c9b566bd",
+  "tables.json": "6d59dc791a24e17d9eef7e58cf1a780222d9d5ee58d9f4940441552e709283d2",
+  "evidence": "docs/benchmarks/results/2026-11-11-cpu-droop-step5-tables"
+ },
+ "binaries_sha256": {
+  "cpu_droop (solve)": "5c4a6d4ac67385f6661468b0f9c84543a5b877132e47e34439fcdcbb092aa925"
+ },
+ "intermediate_sha256 (kept outside git, target/cpu-droop-step5-20261111/estimate-2 in the cell-current-inputs checkout)": {
+  "events.json": "02d1a97e32fdfcbdccef366656b5e07acadbdb1e95b9e717dd64a0d843688d80",
+  "charges.json": "2cbe04a16f930e1d3732e21c635189411ac120b2f3bdfc0d5a75fd61a16372b3",
+  "solve-final/solve.json": "f84139fa54cf1e619b26615950574592920d52f38adfde56f70b7d4af4db4a99",
+  "solve-batch-0/solve.json": "0db7e93a63d15afada73d853ee5162142d77c8b0a20c1b8467bc7e3ec0f36c8c",
+  "solve-batch-1/solve.json": "4af731fb6daf31460e4986c28c99ab85b07a4cbd8bd26203ac187d7a159009b0",
+  "solve-batch-2/solve.json": "f565b12a345ff7acd611d96a25c16f6d2b8047a49ef873e374237c8d29577eed",
+  "solve-batch-3/solve.json": "68dd2c07926cf8aebfd1410b4954f0089340b5f67a1b9db969a005304221467e",
+  "solve-batch-4/solve.json": "b8a2f523efe4b75c6ea7ae115e67f4e63158ac88663b2a380c2e5c2f42ee7169",
+  "solve-batch-5/solve.json": "2b3f7ea990837d5ae7977fe110d5dbabfd38605d70e45cdee33c5ccae33d2923",
+  "solve-map-x1/solve.json": "25cb024f9f5bb5051215350e435cc36f9e419c68eba2be400d2c7e7309ea3aee",
+  "solve-map-x0.5/solve.json": "e3165bf6c0e3bb60b24efb7bf5f278fa4de44887aa00a84a8524d2beb98f5141",
+  "solve-map-x2/solve.json": "6cc76a3ec7af65dfa10cb087cd5108ff0f9c96417b712552507073b98d13a7d5"
+ },
+ "solve": {
+  "step_ps": 1,
+  "window_ps": 10000,
+  "windows": 444,
+  "threads": 6,
+  "batches": "six batches of 74 edges (batch-0..5.txt order of estimate 1 chunk files)",
+  "map_and_sensitivity": "the 12 windows estimate 1 used, at grid capacitance x1, x0.5 and x2"
+ },
+ "charges": "Composed by tools/compose_charges.py: accepted-model and rough events are identical to estimate 1's, event by event (1,491,975 checked), and keep estimate 1's charges-v2.json; the 763,309 table events take the tables' blended charge. Two runs of `cpu_droop charges` were stopped: memory on the shared machine was exhausted and the accepted model thrashed in swap. Summed per edge, the composed charges are within 0.09% of the solved charge (estimate 1: 0.07%); the rest is standby current outside the 10 ns window.",
+ "stopped": [
+  "A first single 148-edge batch was stopped at the 2-hour command limit after 60 edges; it wrote no result and was replaced by the six batches."
+ ]
+}

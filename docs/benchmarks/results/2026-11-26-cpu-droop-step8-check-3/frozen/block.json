@@ -1,0 +1,237 @@
+{
+ "format": "droop-step6-block-v1",
+ "center_um": [
+  465.06,
+  728.96
+ ],
+ "half_um": 25.0,
+ "margin_um": 80.0,
+ "box_um": [
+  [
+   360.91,
+   562.54
+  ],
+  [
+   627.2,
+   830.72
+  ]
+ ],
+ "cells": {
+  "u0": {
+   "instance": "_09659_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_465290_718080",
+   "vss_node": "ITermNode_li1_465290_715360"
+  },
+  "u1": {
+   "instance": "_09845_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_478630_745280",
+   "vss_node": "ITermNode_li1_478630_748000"
+  },
+  "u2": {
+   "instance": "_09870_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_482310_723520",
+   "vss_node": "ITermNode_li1_482310_720800"
+  },
+  "u3": {
+   "instance": "_10319_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_441830_723520",
+   "vss_node": "ITermNode_li1_441830_720800"
+  },
+  "u4": {
+   "instance": "_10740_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_460690_718080",
+   "vss_node": "ITermNode_li1_460690_720800"
+  },
+  "u5": {
+   "instance": "_10974_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_466670_739840",
+   "vss_node": "ITermNode_li1_466670_737120"
+  },
+  "u6": {
+   "instance": "_11298_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_464830_734400",
+   "vss_node": "ITermNode_li1_464830_731680"
+  },
+  "u7": {
+   "instance": "_11499_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_440910_745280",
+   "vss_node": "ITermNode_li1_440910_742560"
+  },
+  "u8": {
+   "instance": "_17199_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_450570_712640",
+   "vss_node": "ITermNode_li1_450570_709920"
+  },
+  "u9": {
+   "instance": "_17328_",
+   "cell": "sky130_fd_sc_hd__mux2_2",
+   "node": "ITermNode_li1_474030_723520",
+   "vss_node": "ITermNode_li1_474030_726240"
+  },
+  "u10": {
+   "instance": "cache.l2.data[108][3]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_465980_712640",
+   "vss_node": "ITermNode_li1_465980_715360"
+  },
+  "u11": {
+   "instance": "cache.l2.data[19][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_471500_723520",
+   "vss_node": "ITermNode_li1_471500_720800"
+  },
+  "u12": {
+   "instance": "cache.l2.data[24][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_450340_712640",
+   "vss_node": "ITermNode_li1_450340_715360"
+  },
+  "u13": {
+   "instance": "cache.l2.data[56][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_455860_750720",
+   "vss_node": "ITermNode_li1_455860_753440"
+  },
+  "u14": {
+   "instance": "cache.l2.data[67][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_454020_718080",
+   "vss_node": "ITermNode_li1_454020_720800"
+  },
+  "u15": {
+   "instance": "cache.l2.data[86][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_465980_739840",
+   "vss_node": "ITermNode_li1_465980_742560"
+  },
+  "u16": {
+   "instance": "cache.l2.data[87][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_480700_707200",
+   "vss_node": "ITermNode_li1_480700_709920"
+  },
+  "u17": {
+   "instance": "cache.l2.data[92][3]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_463220_728960",
+   "vss_node": "ITermNode_li1_463220_731680"
+  },
+  "u18": {
+   "instance": "cache.l2.data[96][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_482540_723520",
+   "vss_node": "ITermNode_li1_482540_726240"
+  },
+  "u19": {
+   "instance": "cache.l2.data[98][5]$_DFFE_PP0P_",
+   "cell": "sky130_fd_sc_hd__dfrtp_1",
+   "node": "ITermNode_li1_479780_745280",
+   "vss_node": "ITermNode_li1_479780_742560"
+  },
+  "u20": {
+   "instance": "clkbuf_6_39_0_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_470580_707200",
+   "vss_node": "ITermNode_li1_470580_704480"
+  },
+  "u21": {
+   "instance": "clkbuf_leaf_184_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_441140_739840",
+   "vss_node": "ITermNode_li1_441140_737120"
+  },
+  "u22": {
+   "instance": "clkbuf_leaf_190_clk",
+   "cell": "sky130_fd_sc_hd__clkbuf_16",
+   "node": "ITermNode_li1_477480_712640",
+   "vss_node": "ITermNode_li1_477480_709920"
+  },
+  "u23": {
+   "instance": "clkload327",
+   "cell": "sky130_fd_sc_hd__clkbuf_1",
+   "node": "ITermNode_li1_473570_712640",
+   "vss_node": "ITermNode_li1_473570_715360"
+  },
+  "u24": {
+   "instance": "place2585",
+   "cell": "sky130_fd_sc_hd__buf_4",
+   "node": "ITermNode_li1_461840_723520",
+   "vss_node": "ITermNode_li1_461840_726240"
+  },
+  "u25": {
+   "instance": "place2589",
+   "cell": "sky130_fd_sc_hd__buf_4",
+   "node": "ITermNode_li1_460000_728960",
+   "vss_node": "ITermNode_li1_460000_726240"
+  },
+  "u26": {
+   "instance": "place2595",
+   "cell": "sky130_fd_sc_hd__buf_12",
+   "node": "ITermNode_li1_465060_728960",
+   "vss_node": "ITermNode_li1_465060_726240"
+  },
+  "u27": {
+   "instance": "place2767",
+   "cell": "sky130_fd_sc_hd__buf_4",
+   "node": "ITermNode_li1_452640_723520",
+   "vss_node": "ITermNode_li1_452640_726240"
+  }
+ },
+ "cell_types": {
+  "sky130_fd_sc_hd__mux2_2": 10,
+  "sky130_fd_sc_hd__dfrtp_1": 10,
+  "sky130_fd_sc_hd__clkbuf_16": 3,
+  "sky130_fd_sc_hd__clkbuf_1": 1,
+  "sky130_fd_sc_hd__buf_4": 3,
+  "sky130_fd_sc_hd__buf_12": 1
+ },
+ "grid": {
+  "resistors": 9310,
+  "supply_points": 160,
+  "nodes": 8859,
+  "reduced_resistors": 406,
+  "reduction_check_v": 2.3201926491189795e-15
+ },
+ "edges": {
+  "edge-0237-rise": {
+   "input_changes": 17,
+   "droop_events": 17,
+   "event_kinds": {
+    "c": 12,
+    "t": 2,
+    "m": 3
+   },
+   "ground_events": 17,
+   "ground_event_kinds": {
+    "c": 15,
+    "t": 2
+   }
+  }
+ },
+ "ground": {
+  "box_um": [
+   [
+    360.91,
+    562.54
+   ],
+   [
+    624.48,
+    833.44
+   ]
+  ],
+  "resistors": 9723,
+  "supply_points": 160,
+  "nodes": 9192,
+  "reduced_resistors": 406,
+  "reduction_check_v": 4.927915714381115e-15
+ }
+}

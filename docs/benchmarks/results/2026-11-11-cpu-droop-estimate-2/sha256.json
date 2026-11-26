@@ -1,0 +1,38 @@
+{
+ "comparison.json": {
+  "bytes": 2548,
+  "sha256": "970c16b6d7494a9a4148ecf1f23d9a86aad2fa3a9a2f22d82c501d09b644f0e1"
+ },
+ "droop-map.svg": {
+  "bytes": 1053642,
+  "sha256": "ea926b231596fd66780ec7dabd0a0da3d05a3e212b138c88a9520a6fbeaada84"
+ },
+ "edges.csv": {
+  "bytes": 36529,
+  "sha256": "bdc4fefdc5e4f4d404445ca15189b749d3a82c3ba9b67f6aba5dd6290656677b"
+ },
+ "events-summary.json": {
+  "bytes": 399,
+  "sha256": "584e01a3ae551731350c66ab7d391e06048b0dbc19400221f6c84b1d505f220d"
+ },
+ "result.md": {
+  "bytes": 5417,
+  "sha256": "b580ce1a8ee13cb56f099eea65dcc32f807b89ce1f10195ed9593f354dcd1690"
+ },
+ "run-record.json": {
+  "bytes": 2939,
+  "sha256": "7ca0f331695ec750214b501adba6c2423e0a1c88e31a96ef69a645979a81d1b2"
+ },
+ "summary.json": {
+  "bytes": 3533,
+  "sha256": "5acdfe0539b0386343b478016b4569d88dfbcac7c6800f03ed68643a95849b20"
+ },
+ "tools/compose_charges.py": {
+  "bytes": 2807,
+  "sha256": "6300d05a3308d3b6f1229ee0ff13ae82bb58ed37e52e5d2e15eeb605a1428362"
+ },
+ "tools/run-all.sh": {
+  "bytes": 1377,
+  "sha256": "9809e08e5b4cd763a6697c435ac1893eeb960042b0a2e0e5f504554e4ebe3705"
+ }
+}

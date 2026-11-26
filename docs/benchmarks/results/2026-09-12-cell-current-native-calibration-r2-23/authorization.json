@@ -1,0 +1,37 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "basis": "The current continuation request and retained standing calibration-fix authorization permit this fresh calibration attempt after actual independent final review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "current_numerical_settings": {
+    "CHGTOL_C": [
+      5e-22,
+      5e-22,
+      2.5e-22
+    ],
+    "ITL4": 100,
+    "all_other_settings": "Unchanged from reviewed coarse-charge profile."
+  },
+  "attempt_label": "calibration-20260912-r2-23",
+  "profile_sha256": "c358e4ed7cc306ca6f94d1dff5617c07a025e5b95fc4a1bbc71f87e0fe50afdd",
+  "implementation_commit": "fbf53f390d4b2e5690fbc03695c558ba35b3559d",
+  "recorded_at_utc": "2026-09-12T01:24:30.734752+00:00",
+  "operator_idle_sleep_assertion": "A temporary caffeinate -i -w process prevents automatic idle sleep while the exact runner PID exists, then exits. No permanent system power setting or native invocation changes.",
+  "current_user_statement": "ok monitor this attempt and if it fails keep implementing fixes till an attempt passes all conditions. try not to implement any hard fixes to brute force your way through a condition. All fixes should not result in another part of the solver to fail.",
+  "archive_storage_change": "Use independently hashed APFS file clones for completed evidence, retaining raw bytes verbatim. Replace the operator second full-copy allowance with 8 GiB metadata headroom; preserve the approved native reservation/cap and all existing evidence. Actual final review covers this change.",
+  "raw_excursion_timing_fix": "Explicit revision 8 retains independently classified timing landmarks for mutually unique same-direction raw excursions within the existing 100 fs bound. Every raw sample remains checked by the unchanged 1 microamp smooth-current limit. Preserve all independent signature checks, native settings, other scientific/resource limits and old profiles. Replay all saved conditions and pass full solver checks before actual final review and fresh checked admission."
+}

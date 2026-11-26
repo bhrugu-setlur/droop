@@ -1,0 +1,95 @@
+{
+  "all_by_cell": [
+    {
+      "cell": "Clkbuf16",
+      "method": "pointwise",
+      "passed": "1/10",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Edfxtp1",
+      "method": "pointwise",
+      "passed": "48/240",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Inv1",
+      "method": "pointwise",
+      "passed": "0/10",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Mux2_2",
+      "method": "pointwise",
+      "passed": "20/120",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Nand2_1",
+      "method": "pointwise",
+      "passed": "4/40",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Clkbuf16",
+      "method": "quantile",
+      "passed": "1/10",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Edfxtp1",
+      "method": "quantile",
+      "passed": "69/240",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Inv1",
+      "method": "quantile",
+      "passed": "0/10",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Mux2_2",
+      "method": "quantile",
+      "passed": "36/120",
+      "set": "outer_420"
+    },
+    {
+      "cell": "Nand2_1",
+      "method": "quantile",
+      "passed": "8/40",
+      "set": "outer_420"
+    }
+  ],
+  "checks": [
+    {
+      "method": "pointwise",
+      "passed": {
+        "all": "73/420",
+        "energy": "292/420",
+        "excess_energy": "292/420",
+        "idle": "276/420",
+        "peak": "78/420",
+        "shape": "110/420",
+        "timing": "128/419"
+      },
+      "set": "outer_420"
+    },
+    {
+      "method": "quantile",
+      "passed": {
+        "all": "114/420",
+        "energy": "292/420",
+        "excess_energy": "292/420",
+        "idle": "276/420",
+        "peak": "179/420",
+        "shape": "156/420",
+        "timing": "192/419"
+      },
+      "set": "outer_420"
+    }
+  ],
+  "input_manifest_sha256": "079305df3531e00ff2daae499ad42e24826a5f117af325f5e591624b997a25a3",
+  "library_sha256": "7ef3b6a11789d9cf042d9c61b447fc08c0f41bc565158a10b118be46990fa6b4",
+  "profile_sha256": "bf58a418e406354edee1ca189162d59d109c83b180a211f741c507ac1fcfc151"
+}

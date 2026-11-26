@@ -1,0 +1,48 @@
+Run44: two multiplexer failures diagnosed from retained traces
+
+Scope: calibration only, coordinates13/0/4 and27/2/0. No new native calls,
+no edits to the running build or evidence, and no changes to limits.
+The frozen production verifier reproduced both failures from all18 saved
+invocations. Input decks and raw hashes were checked before and after analysis.
+
+Case13/0/4: A0 rises while S=1, A1=1 (unselected input activity).
+Slew10ps, load198.537333fF. Levels1/2 exceed the1uA smooth-current
+limit at1.768056uA, near -0.088ps relative to input midpoint.
+Levels0/1 classify a roughly1.896uA current step; finest level2 does not.
+The middle run samples the sharp transition at about0.020fs intervals;
+the finest run traverses part of it in1.007fs, despite its smaller maximum
+allowed timestep. Smaller maximum timestep does not imply smaller accepted
+adaptive steps at every particular feature. The saved waveform shapes differ.
+A diagnostic translation search around the feature still leaves about1.216uA
+minimum observed local residual. This supports investigating adaptive numerical
+precision first; a simple local timing shift was not enough in this test.
+The exact underlying simulator mechanism is not established by saved traces.
+
+Case27/2/0: S rises with A0=0, A1=1.
+Slew506.666667ps, load0.5fF. Levels0/1 exceed the same1uA limit at
+1.017800uA, near163.085ps. A very short dip occurs as Vout crosses zero.
+The production subfeature rule replaces the independently detected half-amplitude
+landmark with the current minimum (discontinuity/subfeatures.rs). A local
+minimum-aligned comparison reproduces1.017799uA. The already detected
+half-amplitude landmark gives0.655852uA locally; an independent output-zero
+landmark gives0.693827uA. The issue is strongly localized to landmark selection
+and differing undershoot shape, not a missing control run or simulator crash.
+
+All three control checks and individual trace signatures succeeded. Each case
+has exactly one reported event-pair failure. Neither exact failing coordinate
+was present in the591-condition prescreen. Other coordinates for both events
+were screened, so that result did not establish coverage of these two points.
+
+Next fixes to test separately from the running build:
+- Case13: small calibration-only precision pilot using the same stimulus/model
+  and fixed comparison limits, to resolve the adaptive current-step mismatch.
+- Case27: a principled rule preserving an independently unique half-amplitude
+  landmark for an isolated step, while retaining multi-feature timing behavior.
+  Use synthetic counterexamples and full saved-trace replay before relying on it.
+
+The alternative alignments and error-minimizing translation are local diagnostic
+probes, not authorized replacements for the frozen comparison, full-case passes,
+or official acceptance. No fix is yet established. Run44 remains untouched.
+
+Evidence: detailed-results.jsonl, local-shape-analysis.json, local sample CSVs,
+replay.log, input-identities.json and verification.json in this directory.

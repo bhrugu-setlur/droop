@@ -1,0 +1,22 @@
+[
+  {
+    "levels": [
+      0,
+      1
+    ],
+    "maximum_difference_a": 4.2323913755041624e-05,
+    "time_s": -8.283333333332359e-12,
+    "integrated_upper_bound_c": 1.965684248760867e-17,
+    "maximum_current_limit_a": 1e-06
+  },
+  {
+    "levels": [
+      1,
+      2
+    ],
+    "maximum_difference_a": 4.200737788979417e-05,
+    "time_s": -8.30833333333371e-12,
+    "integrated_upper_bound_c": 7.740671468000135e-18,
+    "maximum_current_limit_a": 1e-06
+  }
+]

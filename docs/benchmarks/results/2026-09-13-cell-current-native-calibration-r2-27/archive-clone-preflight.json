@@ -1,0 +1,12 @@
+{
+  "verified_at_utc": "2026-09-13T12:24:21.944982+00:00",
+  "same_filesystem": true,
+  "copy_identity": {
+    "sha256": "c8f5d0341d54d951a71b136e6e2afcb14d11ed8489a7ae126a8fee0df6ecf193",
+    "byte_len": 4096
+  },
+  "distinct_inodes": true,
+  "destination_edit_preserved_source": true,
+  "archive_primitive_sha256": "b556d94e37e2469102c06fb88f6072274033b7c9f27c4eba2feb773eb00a6b57",
+  "archive_validator_sha256": "3af0bf8aa01ec926178f5b5a6967fe21d5045c047576000a7ce411e7e6a548ae"
+}

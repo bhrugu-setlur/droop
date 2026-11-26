@@ -1,0 +1,14 @@
+{
+  "conditions": 83,
+  "validated": 83,
+  "exact_profile": true,
+  "new_timing_policy": true,
+  "old_diagnostic_failures": [
+    [
+      27,
+      2,
+      4
+    ]
+  ],
+  "new_native_calls": 0
+}

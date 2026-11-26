@@ -1,0 +1,895 @@
+{
+ "format": "droop-cell-char-held-out-contract-v1",
+ "design": "docs/development/cpu-droop-step5-design.md",
+ "tool_commit": "867583fe8b2fa5a13853b0d256fc97bce1e1ca73",
+ "seed": 20261111,
+ "extra_classes": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "plan_sha256": "8dd62703b536ff658170425684f9dcd46520a66ccae531524fb6fa3d8d438cc2",
+ "build_report_sha256": "0d5aac637f156116ef922ff387718a2a407802d4207c34e29d1984cfb6e8f5a7",
+ "tables_json_sha256": "6d59dc791a24e17d9eef7e58cf1a780222d9d5ee58d9f4940441552e709283d2",
+ "tables_bin_sha256": "cd949beb8d18ec0d6c25af75a9a1830bc024ff7330e7a7527ce2abe4c9b566bd",
+ "source_files_sha256": {
+  "liberty": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+  "pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+  "pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+  "hd/cells/dfrtp/sky130_fd_sc_hd__dfrtp_1.spice": "624808d817faf1b89a4299580acb8873fc0b6e9898cc3cfab8493bff836f1101",
+  "hd/cells/bufinv/sky130_fd_sc_hd__bufinv_16.spice": "177efc583f3a22372d2ba074cbf77d9042f99b379313c7df4f53c6131d676fdf",
+  "hd/cells/clkinv/sky130_fd_sc_hd__clkinv_16.spice": "3ed30faa0667a26d546e91d24d5678439a1665a559ca208b993aaad2d0d6dbf2",
+  "hd/cells/inv/sky130_fd_sc_hd__inv_6.spice": "ef7e92b919b4d952e41b8f995fc5e5e2d47c060dd4ff7e0b59033c935417230c",
+  "hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_8.spice": "1e11557f4f816c4e4e4e941cd5507c76ca15720106156b3d0095a48f9c3271d3",
+  "hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+  "hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f"
+ },
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ },
+ "deck_rules": {
+  "origin_s": 1.9e-08,
+  "stop_s": 3e-08,
+  "levels_max_step_s": {
+   "0": 2.5e-13,
+   "1": 1.25e-13
+  },
+  "slew_fraction": 0.6,
+  "options": ".option method=gear reltol=7.5e-7 abstol=1e-12 chgtol=4e-22 vntol=1e-6 trtol=1\n.option itl4=1000000\n"
+ },
+ "curve_window_s": [
+  -2e-09,
+  1e-08
+ ],
+ "bin_s": 2.5e-13,
+ "limits": {
+  "energy_share": 0.1,
+  "integrated_share": 0.2,
+  "peak_share": 0.2,
+  "peak_floor_a": 1e-05,
+  "averaging_s": 1e-11,
+  "timing_share": 0.1,
+  "timing_floor_s": 2e-11,
+  "quiescent_share": 0.1,
+  "quiescent_floor_a": 1e-09,
+  "charge_floor_c": 1e-16,
+  "activity_floor_c": 2e-17,
+  "baseline_factor": 10.0
+ },
+ "rules": [
+  "Every deck runs once at levels 0 and 1; no retries, no resume, no replacement points.",
+  "A reference is invalid if ngspice fails, its output logic or quiet windows are wrong, or levels 0 and 1 differ by more than 0.1 of any allowance.",
+  "A valid point passes when every ratio of the saved prediction against the level-0 reference is at most 1.0; an active reference with unresolved timing is invalid.",
+  "Outcome: PASS if every point is valid and passes; FAIL if any valid point fails; otherwise INVALID. Every point is reported."
+ ],
+ "points": [
+  {
+   "point": 0,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 4.691508593147334e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h00.bin",
+   "prediction_sha256": "64571b3ec09fd04b770ac9c0b4690ab14862fb06b53f176c4d5777eff25c8e2b"
+  },
+  {
+   "point": 1,
+   "class": 0,
+   "key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 3.446436655823369e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h01.bin",
+   "prediction_sha256": "12aaa80c118bd245ddaa8c893d28de5974d4f5a786cf3875ea6a01bed3cf52ab"
+  },
+  {
+   "point": 2,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 6.261708343594556e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h02.bin",
+   "prediction_sha256": "f00803ed5a6575a454deac0c3a22f1a891cc9a4a07efe6378bf12ef7be4485f9"
+  },
+  {
+   "point": 3,
+   "class": 1,
+   "key": "[\"sky130_fd_sc_hd__bufinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 5.055770802396422e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h03.bin",
+   "prediction_sha256": "7ddb232069ae45c6fda85001e83f991b7f1ad203df821754e2f01113f0585b78"
+  },
+  {
+   "point": 4,
+   "class": 2,
+   "key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 3.73889610972428e-11,
+   "load_f": 0.0,
+   "expected": {
+    "X": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h04.bin",
+   "prediction_sha256": "597ab31939bc81e538a2120e13fbec6162ae52b3684520875efd789e973f6192"
+  },
+  {
+   "point": 5,
+   "class": 2,
+   "key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 4.834249207234693e-11,
+   "load_f": 0.0,
+   "expected": {
+    "X": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h05.bin",
+   "prediction_sha256": "abd9fb6379790dec616a92c73af1efbded8383db91f94e17d40b67dade88dff3"
+  },
+  {
+   "point": 6,
+   "class": 3,
+   "key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 7.104110522214996e-11,
+   "load_f": 0.0,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h06.bin",
+   "prediction_sha256": "fc61ba6c95bd4cbabe0986b3707ce4f829897ffdae15edab77c3e4a5cb4278fd"
+  },
+  {
+   "point": 7,
+   "class": 3,
+   "key": "[\"sky130_fd_sc_hd__clkbuf_8\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 6.883437466024762e-11,
+   "load_f": 0.0,
+   "expected": {
+    "X": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h07.bin",
+   "prediction_sha256": "0879e5603fa6f4425b12e9c63c327e06a21629f84b6dac83ce124472c886f5d1"
+  },
+  {
+   "point": 8,
+   "class": 4,
+   "key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 9.930185905941502e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h08.bin",
+   "prediction_sha256": "f2f55825dcd3ce934b69a57df51abec81b81e5c277f860790049636fd99a4df9"
+  },
+  {
+   "point": 9,
+   "class": 4,
+   "key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 9.452175692308483e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h09.bin",
+   "prediction_sha256": "7edc94b307304cfe0c21d7e787dfb7a0fe6d519d5943d57141c78573cbbc0430"
+  },
+  {
+   "point": 10,
+   "class": 5,
+   "key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.1914997662640654e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h10.bin",
+   "prediction_sha256": "f4a884a2976c063ed4de0bc6631a0402dbc2c8ffaa4f1cdbc9fe8b4b530572e0"
+  },
+  {
+   "point": 11,
+   "class": 5,
+   "key": "[\"sky130_fd_sc_hd__clkinv_16\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.3606077219867038e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h11.bin",
+   "prediction_sha256": "488906b4ba292e56b144cf3b11c33e2ad9cd64d8b1b159b716ccb2fc2b72687e"
+  },
+  {
+   "point": 12,
+   "class": 6,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 4.2647597008157343e-11,
+   "load_f": 7.761269992776754e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h12.bin",
+   "prediction_sha256": "e6a9fca9bd02639b096f92d8ad7659cbccdf78cd6eaa420a09c02f7657e91c02"
+  },
+  {
+   "point": 13,
+   "class": 6,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 3.481553262606081e-11,
+   "load_f": 7.527249272236726e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h13.bin",
+   "prediction_sha256": "719ed974913e1ae0b4b330006eab68159cc7302e4dc5c1372aebb5510e201c12"
+  },
+  {
+   "point": 14,
+   "class": 6,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 5.674345984695042e-11,
+   "load_f": 5.522451004112811e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h14.bin",
+   "prediction_sha256": "d656b2b082c3d0fd48108f71234c25d80df9281ed2634a1ff623a73628650ced"
+  },
+  {
+   "point": 15,
+   "class": 6,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 4.386028063222373e-11,
+   "load_f": 6.622504056014686e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h15.bin",
+   "prediction_sha256": "912de5fd78e545eabf5d57eb02743f0f229ab1aa35c7c2d29ed033ad08ee2730"
+  },
+  {
+   "point": 16,
+   "class": 7,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 4.588463713351846e-11,
+   "load_f": 5.797675063383472e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h16.bin",
+   "prediction_sha256": "0a40a5734deff793ded606b0655a2f637875af12c7d953a34fef7cc5df00a922"
+  },
+  {
+   "point": 17,
+   "class": 7,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 7.69330843975098e-11,
+   "load_f": 6.950825104832407e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h17.bin",
+   "prediction_sha256": "da026289c4a0e0b8b9e287a75aa14975cab674784d74fe3ec50f8708549cdac3"
+  },
+  {
+   "point": 18,
+   "class": 7,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 5.525571783107853e-11,
+   "load_f": 9.136380061914888e-15,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h18.bin",
+   "prediction_sha256": "70edc1847e23324b7427f4dda089bfbcb0b38cb75a3da6d276fc64c07edf2974"
+  },
+  {
+   "point": 19,
+   "class": 7,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], false]",
+   "slew_s": 6.913047760144958e-11,
+   "load_f": 6.400752789313666e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h19.bin",
+   "prediction_sha256": "716ac80869eacc12306d147ac2e794c1ea1deefdc891e3687dbf30493aae7b4b"
+  },
+  {
+   "point": 20,
+   "class": 8,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 3.339705214274131e-11,
+   "load_f": 7.528605752045058e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h20.bin",
+   "prediction_sha256": "2ec15f4bb606a00938cb83ec30d38c37a1b4297f12392e888f2f3b7cedc509c0"
+  },
+  {
+   "point": 21,
+   "class": 8,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 3.862502776076658e-11,
+   "load_f": 5.275549392025153e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h21.bin",
+   "prediction_sha256": "5b4c066c0c3fdbdce0a902984c9a255ccc64a0e933ac422ea1d39ecafff2af90"
+  },
+  {
+   "point": 22,
+   "class": 8,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 4.932958586642853e-11,
+   "load_f": 6.150325408499778e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h22.bin",
+   "prediction_sha256": "acd387385eb621fa5087d371a12b1b2563e976fa4f48c6a6da5f393b13111c4e"
+  },
+  {
+   "point": 23,
+   "class": 8,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 4.8932970053206313e-11,
+   "load_f": 1.1696171430699784e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h23.bin",
+   "prediction_sha256": "096ff117e747e6053eee09961d14bbe85c43e4f803c1d73c26e5efd9abe9df85"
+  },
+  {
+   "point": 24,
+   "class": 9,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 5.2113045439217585e-11,
+   "load_f": 2.507675937111538e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h24.bin",
+   "prediction_sha256": "fd9975fd7f0d4b6504ebcb2eff195177028e58a95c5ada8ca9ec45aa3c262534"
+  },
+  {
+   "point": 25,
+   "class": 9,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 5.714329206177013e-11,
+   "load_f": 5.58336010023495e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h25.bin",
+   "prediction_sha256": "3a70e587570d98ef5ab4c163a1e7f646dc9b2ac9db0b7cf2580337d642faa7fb"
+  },
+  {
+   "point": 26,
+   "class": 9,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 4.1940262154456737e-11,
+   "load_f": 8.006516891984273e-15,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h26.bin",
+   "prediction_sha256": "7d6fa02b515904273a1174dd40720ee156f177adafa879262be245494705ece3"
+  },
+  {
+   "point": 27,
+   "class": 9,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", true]], true]",
+   "slew_s": 6.682118660071078e-11,
+   "load_f": 6.358817468347807e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h27.bin",
+   "prediction_sha256": "1cb1720c5388edbc4e1b005874b49b8c1c3b6fc3f64cde5de8c6a21c50436f3c"
+  },
+  {
+   "point": 28,
+   "class": 10,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 4.748959058811964e-11,
+   "load_f": 7.649920788080575e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h28.bin",
+   "prediction_sha256": "cf27928d57614807029131e2c46ef4c849e393b854bb36f3b7272fef63942911"
+  },
+  {
+   "point": 29,
+   "class": 10,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 7.845990367234212e-11,
+   "load_f": 2.678874680268148e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h29.bin",
+   "prediction_sha256": "c0bf7a0fa0a2cc3a1237b5dd76a92924d65d8582c52ca9371886f2b742d825fb"
+  },
+  {
+   "point": 30,
+   "class": 11,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 3.592637747033145e-11,
+   "load_f": 5.5787549952137815e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h30.bin",
+   "prediction_sha256": "88c97df2ba2c9cf5238f538d398688eb775738bf58a11e3f36dfeadb1dbf721c"
+  },
+  {
+   "point": 31,
+   "class": 11,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 4.343758395064971e-11,
+   "load_f": 6.128084682864112e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h31.bin",
+   "prediction_sha256": "6600210f4d3ec19caf36f7f5a5435102b27793a7344ee89be579fe1ba499175e"
+  },
+  {
+   "point": 32,
+   "class": 12,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], false]",
+   "slew_s": 3.4398998121183836e-11,
+   "load_f": 2.886682999533672e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h32.bin",
+   "prediction_sha256": "7b15167e6c03b1aaa949fc683cd63f883cc42ec1e4105814f61053b5d51690ef"
+  },
+  {
+   "point": 33,
+   "class": 12,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", true]], false]",
+   "slew_s": 4.086526799896921e-11,
+   "load_f": 6.851891914433488e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h33.bin",
+   "prediction_sha256": "811c44a1fde6f2b063c84380491fb5a622aaa9406dd46950b49666ecb6451df6"
+  },
+  {
+   "point": 34,
+   "class": 13,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], true]",
+   "slew_s": 5.840126855484129e-11,
+   "load_f": 6.736667105710801e-14,
+   "expected": {
+    "Q": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h34.bin",
+   "prediction_sha256": "064848988190596b9dfddd3495591899cb59390666f8760d17fe784da852d5ae"
+  },
+  {
+   "point": 35,
+   "class": 13,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"RESET_B\", true]], true]",
+   "slew_s": 6.374881980429808e-11,
+   "load_f": 6.724900044842047e-14,
+   "expected": {
+    "Q": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h35.bin",
+   "prediction_sha256": "83638183514fef72b8dcc4b3b6311aa10fb0746e7f4605cfe238b505a825a672"
+  },
+  {
+   "point": 36,
+   "class": 14,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], true]",
+   "slew_s": 4.4727011126715026e-11,
+   "load_f": 9.734450300132567e-15,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h36.bin",
+   "prediction_sha256": "1f33ebeb49f01d6928deaee184dadaa7d8ac18da0d59a29505f5d903b11be76a"
+  },
+  {
+   "point": 37,
+   "class": 14,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", true]], true]",
+   "slew_s": 3.97587169615454e-11,
+   "load_f": 7.465467945936876e-14,
+   "expected": {
+    "Q": [
+     true,
+     true
+    ]
+   },
+   "prediction": "predictions/h37.bin",
+   "prediction_sha256": "54aa0c80a5dfdf8a2758409813421685d2d2bc5785e1634dc21af63170786d64"
+  },
+  {
+   "point": 38,
+   "class": 15,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", false]], false]",
+   "slew_s": 3.682628251173198e-11,
+   "load_f": 1.6942103666242242e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h38.bin",
+   "prediction_sha256": "15a23ea7aad5d10e754a605d6fe354e93dc1441ffe8943e5bad1d24a763bd741"
+  },
+  {
+   "point": 39,
+   "class": 15,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"RESET_B\", false]], false]",
+   "slew_s": 3.728118401553055e-11,
+   "load_f": 7.125167361221532e-15,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h39.bin",
+   "prediction_sha256": "644bc3b957f16cda98e3d77f365f4a54768962058c2c7ca9c161c1c32df6b120"
+  },
+  {
+   "point": 40,
+   "class": 16,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", false]], false]",
+   "slew_s": 4.749017228556172e-11,
+   "load_f": 7.77602396182373e-15,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h40.bin",
+   "prediction_sha256": "506655de508f2171af9c40ff3d62413bcf61a5105fb93c4d2804e35635917e7a"
+  },
+  {
+   "point": 41,
+   "class": 16,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"RESET_B\", false]], false]",
+   "slew_s": 4.7822640808540215e-11,
+   "load_f": 1.163671391683909e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h41.bin",
+   "prediction_sha256": "1042448bf55e6ae5781f28f7f84283412341fec0a481aff0882e0a4c7a39d743"
+  },
+  {
+   "point": 42,
+   "class": 17,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 1.4585983767755026e-10,
+   "load_f": 1.5623855172187943e-14,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h42.bin",
+   "prediction_sha256": "7b6be8fce6fbc8a8e9ea3c6f35ed0bb266ca46fcc6de1408ba02d12dc7f53536"
+  },
+  {
+   "point": 43,
+   "class": 17,
+   "key": "[\"sky130_fd_sc_hd__dfrtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"RESET_B\", false]], false]",
+   "slew_s": 1.7244624174232246e-10,
+   "load_f": 5.7032912903903404e-15,
+   "expected": {
+    "Q": [
+     false,
+     false
+    ]
+   },
+   "prediction": "predictions/h43.bin",
+   "prediction_sha256": "f7acf4b5f2959af1d8e42985269d6e9a1e7bf8a28ce0214e174a0ad86fc5901f"
+  },
+  {
+   "point": 44,
+   "class": 18,
+   "key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 6.829156765598992e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h44.bin",
+   "prediction_sha256": "4947acb713385704ddbc0ff7aa1ab872769ebbb442276392cf07109f529892d6"
+  },
+  {
+   "point": 45,
+   "class": 18,
+   "key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"fall\", [[\"A\", true]], null]",
+   "slew_s": 7.829329929162009e-11,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     false,
+     true
+    ]
+   },
+   "prediction": "predictions/h45.bin",
+   "prediction_sha256": "72343e23278f2bebd416c0065da751ff14b0535c2cd1dfc8fc5be1833a4b4d3d"
+  },
+  {
+   "point": 46,
+   "class": 19,
+   "key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.619874476912476e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h46.bin",
+   "prediction_sha256": "fdcd5c4a7f2490e1d9332ad30c155bb89f7ecd703f0b2d97d126c514a8897c8d"
+  },
+  {
+   "point": 47,
+   "class": 19,
+   "key": "[\"sky130_fd_sc_hd__inv_6\", \"A\", \"rise\", [[\"A\", false]], null]",
+   "slew_s": 1.0845989641897511e-10,
+   "load_f": 0.0,
+   "expected": {
+    "Y": [
+     true,
+     false
+    ]
+   },
+   "prediction": "predictions/h47.bin",
+   "prediction_sha256": "917741842df375d5f8b356679c7dfb5da0eb8a33808c3619854e825955706ade"
+  }
+ ],
+ "jobs": [
+  "h00-L0",
+  "h00-L1",
+  "h01-L0",
+  "h01-L1",
+  "h02-L0",
+  "h02-L1",
+  "h03-L0",
+  "h03-L1",
+  "h04-L0",
+  "h04-L1",
+  "h05-L0",
+  "h05-L1",
+  "h06-L0",
+  "h06-L1",
+  "h07-L0",
+  "h07-L1",
+  "h08-L0",
+  "h08-L1",
+  "h09-L0",
+  "h09-L1",
+  "h10-L0",
+  "h10-L1",
+  "h11-L0",
+  "h11-L1",
+  "h12-L0",
+  "h12-L1",
+  "h13-L0",
+  "h13-L1",
+  "h14-L0",
+  "h14-L1",
+  "h15-L0",
+  "h15-L1",
+  "h16-L0",
+  "h16-L1",
+  "h17-L0",
+  "h17-L1",
+  "h18-L0",
+  "h18-L1",
+  "h19-L0",
+  "h19-L1",
+  "h20-L0",
+  "h20-L1",
+  "h21-L0",
+  "h21-L1",
+  "h22-L0",
+  "h22-L1",
+  "h23-L0",
+  "h23-L1",
+  "h24-L0",
+  "h24-L1",
+  "h25-L0",
+  "h25-L1",
+  "h26-L0",
+  "h26-L1",
+  "h27-L0",
+  "h27-L1",
+  "h28-L0",
+  "h28-L1",
+  "h29-L0",
+  "h29-L1",
+  "h30-L0",
+  "h30-L1",
+  "h31-L0",
+  "h31-L1",
+  "h32-L0",
+  "h32-L1",
+  "h33-L0",
+  "h33-L1",
+  "h34-L0",
+  "h34-L1",
+  "h35-L0",
+  "h35-L1",
+  "h36-L0",
+  "h36-L1",
+  "h37-L0",
+  "h37-L1",
+  "h38-L0",
+  "h38-L1",
+  "h39-L0",
+  "h39-L1",
+  "h40-L0",
+  "h40-L1",
+  "h41-L0",
+  "h41-L1",
+  "h42-L0",
+  "h42-L1",
+  "h43-L0",
+  "h43-L1",
+  "h44-L0",
+  "h44-L1",
+  "h45-L0",
+  "h45-L1",
+  "h46-L0",
+  "h46-L1",
+  "h47-L0",
+  "h47-L1"
+ ]
+}

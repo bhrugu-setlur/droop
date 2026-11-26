@@ -1,0 +1,44 @@
+{
+ "format": "droop-grid-delivery-run-record-v1",
+ "freeze_commit": "791fcc749a8fc54cc95c50429e31c658138f47d5",
+ "started_utc": "2026-11-10T16:22:37Z",
+ "finished_utc": "2026-11-10T16:24:42Z",
+ "deck": {
+  "path": "fixtures/grid-delivery/deck-1.cir",
+  "sha256": "7049eef9805d015db8b51b724e798781887084c9ec22c9cedc663c91ac11dc2c"
+ },
+ "reference": {
+  "path": "fixtures/grid-delivery/reference-1.json",
+  "sha256": "50363a288f64623275ed736f0a2024f6677c2a81373b73f0e80be446129fdef6"
+ },
+ "ngspice": {
+  "version": "ngspice-47 : Circuit level simulation program",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511"
+ },
+ "runs": {
+  "main": {
+   "seconds": 52.8,
+   "points": 862966,
+   "raw_sha256": "96b6e889c755cb0772307aee759e82b929d391ea7ccf508116d2880e96b887c8",
+   "raw_bytes": 448743811,
+   "stderr_bytes": 0,
+   "warnings": []
+  },
+  "half_step": {
+   "seconds": 60.0,
+   "points": 962728,
+   "raw_sha256": "613d1e0c81e93412314a0d4f85dabb06a70f92645cedabb646c44944a7a39aff",
+   "raw_bytes": 500620051,
+   "stderr_bytes": 0,
+   "warnings": []
+  }
+ },
+ "agreement": {
+  "limit_v": 1e-06,
+  "max_minimum_difference_v": 8.893485947680801e-11,
+  "max_sample_difference_v": 2.4224067196598753e-10,
+  "valid": true
+ },
+ "raw_files": "kept locally (target/grid-delivery-reference-20261110/raw, git-ignored); hashes above",
+ "droop_test": "tests/grid_delivery_vs_ngspice.rs, release build, 1 ps steps; table in report.txt"
+}

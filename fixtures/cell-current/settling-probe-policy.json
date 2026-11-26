@@ -1,0 +1,16 @@
+{
+  "format": "powerscope-settling-probe-policy-v1",
+  "status": "calibration_only_settling_probe_not_calibration_held_out_or_model_evidence",
+  "decision": "user choice, October 24, 2026: measure MUX2 and flip-flop settling first with a calibration-only long-window probe on those cells",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "cells": ["Mux2_2", "Edfxtp1"],
+  "events": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83],
+  "condition": "pilot axes index 0: the legal minimum slew and minimum load",
+  "analysis_window_end_s": 4.8e-8,
+  "final_settling_window_s": [4.7e-8, 4.8e-8],
+  "raw_byte_cap": 67108864,
+  "maximum_samples": 1500000,
+  "recipes": "candidate54 calibration recipe of the same event and role",
+  "requests": 648
+}

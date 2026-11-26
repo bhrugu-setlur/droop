@@ -1,0 +1,35 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "current_numerical_settings": {
+    "CHGTOL_C": [
+      5e-22,
+      5e-22,
+      2.5e-22
+    ],
+    "ITL4": 100,
+    "all_other_settings": "Unchanged from reviewed coarse-charge profile."
+  },
+  "attempt_label": "calibration-20260910-r2-20",
+  "profile_sha256": "469246cc6c27c9f0fd7e889d95b57aae90b1490f7ad9dfd6d90c888123d74083",
+  "implementation_commit": "7bb9abbc2d51a263cbe0774766e359b4e5555c5d",
+  "recorded_at_utc": "2026-09-10T03:16:50.733718+00:00",
+  "raw_excursion_fix": "Explicit revision 5 keeps unresolved finite excursions as complete raw data, without a reconstruction band or time anchor. Preserve every classification, width, boundary, smooth-current, jump, resampling, raw charge/energy, timing, control, size and resource bound. Earlier profiles/results are unchanged. Actual independent affected review and exact version-2 binding precede native use.",
+  "operator_idle_sleep_assertion": "A temporary caffeinate -i -w process prevents automatic idle sleep while the exact runner PID exists, then exits. No permanent system power setting or native invocation changes."
+}

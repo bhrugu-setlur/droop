@@ -1,0 +1,20 @@
+{
+  "scope": "independent software review; not official measurement approval",
+  "result": "APPROVED; no actionable findings",
+  "base_commit": "36e5982e0969e2a94da700aaad971ea568d1fb85",
+  "implementation_commit": "2faf521f1113d8b6583b35af50fd09beac11dc5f",
+  "profile_sha256": "7dd4f144af628b32bdedb7acf58da5462409b8da4e3773bc8af95216bcd44b0b",
+  "findings": [],
+  "verified": [
+    "Only mux CHGTOL changes from4e-22 to8e-22 at all three levels",
+    "All other cells, comparator behavior, limits and older profile behavior preserved",
+    "Runtime rejects prior mux charge setting",
+    "882-deck and exact-byte/review-binding tests",
+    "Full software check logs passed"
+  ],
+  "limitations": [
+    "Numerical screen incomplete at review time",
+    "Separate runtime changes require integration checks",
+    "No exact-build measurement approval issued"
+  ]
+}

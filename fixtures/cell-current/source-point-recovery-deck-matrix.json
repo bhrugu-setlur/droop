@@ -1,0 +1,1210 @@
+[
+  {
+    "arm": "mux-charge-half-clock-62p5fs",
+    "profile": {
+      "sha256": "4641a35024244f986770229af58a105d7992e70d1d2557b5405ef977cfddf2df",
+      "byte_len": 4152315,
+      "currently_admitted": false
+    },
+    "requests": [
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0000",
+        "ordinal": 0,
+        "deck_sha256": "af646fc6fa5ffcaf85c6fa3e6adc8f80b3e7579f839fe9fb5864fa823a8f6b6b",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "d71f30982ddadae47923f2fe931057fd34cdf2f30991c1e41439eda6215c9a12",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0001",
+        "ordinal": 1,
+        "deck_sha256": "19fe2c0e44270689df6a70c8e5f2e76852940cfa4922cf05c32af9f2f84cfa26",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "da65bbc3ca8199e5fa5e24e82fc73314ba456795d4b2415bd3964625311709fd",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0002",
+        "ordinal": 2,
+        "deck_sha256": "aa2d9c7757a8017fab8dab6264c81e3586478af35be7a6416e87a466bbb68bf5",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "992e4ae827248473334ccacbe8a32737228e10466ce4a11690fbdf4e03fc2d1d",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0003",
+        "ordinal": 3,
+        "deck_sha256": "d0c70a805dbc4966c38d4d42cd188ae1f061f3edc5a8060b1b03642e3b907ff8",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "fdcc8331d0514c045e5443b9925bf6e8298c72922e0a4f30e5fd37a6d114dbaa",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0004",
+        "ordinal": 4,
+        "deck_sha256": "aee0904fedbfe46ebee0008e3dd54cd3c973b197151961f54cc32b8e2dd992e6",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "2723895dd762c1ea9b58eb95dd1b09b5e9106b6df5d93e43b1fb4302e6e83cc0",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0005",
+        "ordinal": 5,
+        "deck_sha256": "81ac2cd920d0d667d1efea64b88897abc2385a03a750c423b75d09a16722745d",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "4f595bfe4bdab8a4aa64e7af3de1c2eeb101dea3c98f9be64d5b4fe585c426fa",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0006",
+        "ordinal": 6,
+        "deck_sha256": "c3976186fa65940c7d953489a7ad213f2d12174235c7169b14fc239a09fdb3a3",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "61d8cf5e4021b64ac15e79ac55f8a980bd1a6bbf83999f34f948503a9a1004b1",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0007",
+        "ordinal": 7,
+        "deck_sha256": "597e370aca27cf0e2fbdc3b4c43e4aae3b55fdfd3390ff593b1a84214ea94f5a",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "e5b685ddead22d2bb40faa9407610222b2e92e626054c140732d8e1687b556cb",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0008",
+        "ordinal": 8,
+        "deck_sha256": "f83b49caf917cc35a0f96e2836f019b2c868c732d72005bae1c833382ab2dc09",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "b3384c391a4c4f52d4147396ad284160fd01e5b1cf1ea0fd7d28d228fd8cae06",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0009",
+        "ordinal": 9,
+        "deck_sha256": "f48457bb5498a1b866bb970de870bdd22fae0a5ee4e481b2fb8ca11b89999c3f",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "48e77f61ef1c282e467af7299d9c9dd5604a61441a54d8c2ac27fab1d57580f0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0010",
+        "ordinal": 10,
+        "deck_sha256": "39166d293132588b25182d187dcd609254619d28c3a9156f52f944d0a5abdca3",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "61f341d06ee9c54d83b082fab0f3177b58f8a2d2fc7e430b6bb9be4152217a1b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0011",
+        "ordinal": 11,
+        "deck_sha256": "e0783d784d5f4f365b6b1fc7ec57462a83082ba867cabee2639b46c6e1246aac",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5bc82fcbdd4cfc43d20831fef387995f0d71817ea877533300b97fb823698b3b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0012",
+        "ordinal": 12,
+        "deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0013",
+        "ordinal": 13,
+        "deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0014",
+        "ordinal": 14,
+        "deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0015",
+        "ordinal": 15,
+        "deck_sha256": "d512737bf586ef3a45e5f9bda8838879ff35c4db3a0fcab7c7ac3ed291ab74ab",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "98dc62d2bcec772c89310a69681465e9a56ee7c1b13f007cc5f48a5cf92f8c2f",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0016",
+        "ordinal": 16,
+        "deck_sha256": "37e0f7fd406daafc61f9fb8b64b6ab18fb1c3f29fa16c1b6fa87ce868fbee7bf",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1e7e2efbd3c9262a99bf8e19f304aa2b827d9c361a36b3bb1ec19c08f3bdc5e0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0017",
+        "ordinal": 17,
+        "deck_sha256": "4ffdfa68a3a66e821f695f4fcf654c0fe9cc4bda8b4731d041973cd1135e9b04",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1b8fef425c2cf645fb8c9e8a2990ca2c0d7e1071bc4ca7bef743f324aec2adce",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0018",
+        "ordinal": 18,
+        "deck_sha256": "e1ff3e77337fcb64f2d5e14874e69c621b98b2e9c8d249e0f4ac25653cb70eb1",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "7d29b3db53afd94f281b80ebad714b02a527979c899e7076e28d2257c1a72108",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0019",
+        "ordinal": 19,
+        "deck_sha256": "31d0139e00dc28cf3d4cff7e5c61e3c360e453e86f1dce8a60dea72e49e92735",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "b115b2d1fd1669a6cae91719c27304035dbb1ccd1ef39973e9241678b45bdd2c",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0020",
+        "ordinal": 20,
+        "deck_sha256": "b1910b5c1b1e5afbde5134e240ab07fa7f04a1321e3318adb15f1f4367e721fc",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "df40daa483b8234842274b0f6e577c52923c388385d850fb9f063e945334c3fe",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0021",
+        "ordinal": 21,
+        "deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0022",
+        "ordinal": 22,
+        "deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0023",
+        "ordinal": 23,
+        "deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0024",
+        "ordinal": 24,
+        "deck_sha256": "d512737bf586ef3a45e5f9bda8838879ff35c4db3a0fcab7c7ac3ed291ab74ab",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "98dc62d2bcec772c89310a69681465e9a56ee7c1b13f007cc5f48a5cf92f8c2f",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0025",
+        "ordinal": 25,
+        "deck_sha256": "37e0f7fd406daafc61f9fb8b64b6ab18fb1c3f29fa16c1b6fa87ce868fbee7bf",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1e7e2efbd3c9262a99bf8e19f304aa2b827d9c361a36b3bb1ec19c08f3bdc5e0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0026",
+        "ordinal": 26,
+        "deck_sha256": "4ffdfa68a3a66e821f695f4fcf654c0fe9cc4bda8b4731d041973cd1135e9b04",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1b8fef425c2cf645fb8c9e8a2990ca2c0d7e1071bc4ca7bef743f324aec2adce",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0027",
+        "ordinal": 27,
+        "deck_sha256": "11b9cf65c313e2e4ac4a31aaeaa7d5943d2a7230d158863fb53c306b847b52ff",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0cb4dbb63c9776f6cce8d18c2e6779b128508f9b6a9396b410319c0b5097350b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0028",
+        "ordinal": 28,
+        "deck_sha256": "44adc1b8cc1ab977dd944b2d94d92d5eb3decfa5528cb45d065f8eda72bbaaa5",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "4131c68c1cefca4eb6031536a816c262669dda7f73aae17693a96dde505e9f1d",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0029",
+        "ordinal": 29,
+        "deck_sha256": "b9a1ac76045a60defd2ab675b4fa3d4b8ff0e6742cf623264b42124fec8bfa85",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "62b31806fb2c67916937c1cfb5480ffd020a868712781e40bd95d902c89f81fb",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0030",
+        "ordinal": 30,
+        "deck_sha256": "dd1a3b46aae1ecda375dd8551ec672908e0f45b4b53615e34d773ff065b9ba04",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "dd1a3b46aae1ecda375dd8551ec672908e0f45b4b53615e34d773ff065b9ba04",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0031",
+        "ordinal": 31,
+        "deck_sha256": "5d322ecf38fa2bd9042eae27bb50b2941f57900c01ab4860d6255078665cb1eb",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5d322ecf38fa2bd9042eae27bb50b2941f57900c01ab4860d6255078665cb1eb",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0032",
+        "ordinal": 32,
+        "deck_sha256": "197776873c6fc5299b492abf71205c5613d7356c489e6fe87f82b816c261507b",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "197776873c6fc5299b492abf71205c5613d7356c489e6fe87f82b816c261507b",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0033",
+        "ordinal": 33,
+        "deck_sha256": "6d6049675bf4af5375b07b8426ba225421ec582327a209bec0c2078fe23b3cf1",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "b29c3e437542fb63e332aa190bee735feb955cbb55e4215752e4c4dde8f4f23a",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0034",
+        "ordinal": 34,
+        "deck_sha256": "21ca11d22b362c244952e6c6a235a898dc562e6b08126eed5ede7c9ab7c6aa73",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "ec0125c58ecc52004ebe75ed177fa52e0660424a2769f0b9eeb533dbee61bc90",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0035",
+        "ordinal": 35,
+        "deck_sha256": "6aa2d2c0e119c31c16344283f3fd54f0b47338c96448d635502b035609201b52",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "8c69f2d6a0f769edc924395a785353aeff0cca26c5f71ea9d1f759a251de7b83",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      }
+    ]
+  },
+  {
+    "arm": "mux-charge-quarter-clock-125fs",
+    "profile": {
+      "sha256": "041aa6f64e0feba7dc84d59ecc35d5b29e23b9a8e52c62d43ecb82846a2c659f",
+      "byte_len": 4152317,
+      "currently_admitted": false
+    },
+    "requests": [
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0000",
+        "ordinal": 0,
+        "deck_sha256": "28994b77426ce3d12c7caff96ac158836db7e779df1179d1a3c53af0f9618617",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "d71f30982ddadae47923f2fe931057fd34cdf2f30991c1e41439eda6215c9a12",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0001",
+        "ordinal": 1,
+        "deck_sha256": "c42004934457766138086d7371a2898c61a1aba7aef32e36760a9b9c9bf121cb",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "da65bbc3ca8199e5fa5e24e82fc73314ba456795d4b2415bd3964625311709fd",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0002",
+        "ordinal": 2,
+        "deck_sha256": "4963ea6fe0b7e20098770f827425e3665682dd66a7894a8a74750e82f19cf371",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "992e4ae827248473334ccacbe8a32737228e10466ce4a11690fbdf4e03fc2d1d",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0003",
+        "ordinal": 3,
+        "deck_sha256": "6790af9c9f266aa05e065f7380adbcea2ef5507fe04a1ca12014d9ec69ac070d",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "fdcc8331d0514c045e5443b9925bf6e8298c72922e0a4f30e5fd37a6d114dbaa",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0004",
+        "ordinal": 4,
+        "deck_sha256": "4a82b1df710bdac6d2efcbf1244c95abf928731cd940f13bf80e80556efbc351",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "2723895dd762c1ea9b58eb95dd1b09b5e9106b6df5d93e43b1fb4302e6e83cc0",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0005",
+        "ordinal": 5,
+        "deck_sha256": "c7db54f530b58c08633fb116de592d8edff4ce754cb7f34c1062be0a9bb6997c",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "4f595bfe4bdab8a4aa64e7af3de1c2eeb101dea3c98f9be64d5b4fe585c426fa",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0006",
+        "ordinal": 6,
+        "deck_sha256": "e435b94b6e9d7310719514086daa25265eb804278758fc3ac0640756287c3527",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "61d8cf5e4021b64ac15e79ac55f8a980bd1a6bbf83999f34f948503a9a1004b1",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0007",
+        "ordinal": 7,
+        "deck_sha256": "c0a9221af4f216846ab79ec75f9ff1b0dc29ee49d8e196ff3375b1b0bcf3853f",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "e5b685ddead22d2bb40faa9407610222b2e92e626054c140732d8e1687b556cb",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 28,
+        "slew": 3,
+        "load": 0,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 7.55e-10,
+        "load_f": 5e-16,
+        "name": "native/call-0008",
+        "ordinal": 8,
+        "deck_sha256": "fcfd4a875d0f63dca33bdeda1d0369f71c21314c8f53bb53b3deba70d9e9a9ed",
+        "source_frozen_arm": "baseline",
+        "source_frozen_deck_sha256": "b3384c391a4c4f52d4147396ad284160fd01e5b1cf1ea0fd7d28d228fd8cae06",
+        "declared_changes": [
+          "mux-charge-tolerance"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0009",
+        "ordinal": 9,
+        "deck_sha256": "3ac4d172da9b7d6d9c97aa4e8defb7e076e7ad8198b2fc3f0d04dfd131502e50",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "48e77f61ef1c282e467af7299d9c9dd5604a61441a54d8c2ac27fab1d57580f0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0010",
+        "ordinal": 10,
+        "deck_sha256": "57b0725215f47cbec27b3e7ad4f68f58fd52e239a437958ea39045e7a6b018b8",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "61f341d06ee9c54d83b082fab0f3177b58f8a2d2fc7e430b6bb9be4152217a1b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0011",
+        "ordinal": 11,
+        "deck_sha256": "475613a56b2056fef7ba5f33843da7d4c7e8c65cf9aea16bfdbce84a08152a2e",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5bc82fcbdd4cfc43d20831fef387995f0d71817ea877533300b97fb823698b3b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0012",
+        "ordinal": 12,
+        "deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0013",
+        "ordinal": 13,
+        "deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0014",
+        "ordinal": 14,
+        "deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0015",
+        "ordinal": 15,
+        "deck_sha256": "12761b8110114e76438db8be2cd15aeef64255c1215863d2ce12f453237e690b",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "98dc62d2bcec772c89310a69681465e9a56ee7c1b13f007cc5f48a5cf92f8c2f",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0016",
+        "ordinal": 16,
+        "deck_sha256": "dc4286dc01c3777dfee847ed9e5f9a338de56357fc8de641fc56a34ac873b693",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1e7e2efbd3c9262a99bf8e19f304aa2b827d9c361a36b3bb1ec19c08f3bdc5e0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 1,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 2.5833333333333337e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0017",
+        "ordinal": 17,
+        "deck_sha256": "621fb813992b4f106a08deaf9c39502cc817ccf0be353ca02f1cf834a86207c1",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1b8fef425c2cf645fb8c9e8a2990ca2c0d7e1071bc4ca7bef743f324aec2adce",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0018",
+        "ordinal": 18,
+        "deck_sha256": "7f5da43e0b80b58fdaf030380bbf692106ed7e1d9f412e172a4576c555886918",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "7d29b3db53afd94f281b80ebad714b02a527979c899e7076e28d2257c1a72108",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0019",
+        "ordinal": 19,
+        "deck_sha256": "d009cc114eb8ae52f4578826e420511262f822484e74f83a548b235f1e6200c3",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "b115b2d1fd1669a6cae91719c27304035dbb1ccd1ef39973e9241678b45bdd2c",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0020",
+        "ordinal": 20,
+        "deck_sha256": "814637af5cb8118f95a182dc1a4e8a130028db09c5ea3d5d373cdd532ff185a9",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "df40daa483b8234842274b0f6e577c52923c388385d850fb9f063e945334c3fe",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0021",
+        "ordinal": 21,
+        "deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0c41048e443b8ca93875e217db1a00b111218dbc4092d1bf35928b337c142962",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0022",
+        "ordinal": 22,
+        "deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5ebafa895841860f62191acccac6e3713e41181cdd33fafc4da26a838d52ce77",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0023",
+        "ordinal": 23,
+        "deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "e460a1ff4430a38229688e3f338764ef96f474921cee897b9491eedff33da504",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0024",
+        "ordinal": 24,
+        "deck_sha256": "12761b8110114e76438db8be2cd15aeef64255c1215863d2ce12f453237e690b",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "98dc62d2bcec772c89310a69681465e9a56ee7c1b13f007cc5f48a5cf92f8c2f",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0025",
+        "ordinal": 25,
+        "deck_sha256": "dc4286dc01c3777dfee847ed9e5f9a338de56357fc8de641fc56a34ac873b693",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1e7e2efbd3c9262a99bf8e19f304aa2b827d9c361a36b3bb1ec19c08f3bdc5e0",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 1,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 2.556983333333333e-13,
+        "name": "native/call-0026",
+        "ordinal": 26,
+        "deck_sha256": "621fb813992b4f106a08deaf9c39502cc817ccf0be353ca02f1cf834a86207c1",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "1b8fef425c2cf645fb8c9e8a2990ca2c0d7e1071bc4ca7bef743f324aec2adce",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0027",
+        "ordinal": 27,
+        "deck_sha256": "9dc99be06d53dcb1979c76cba7f2cfd02ee54d04b0d8ea4367beef8cbe1b22c5",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "0cb4dbb63c9776f6cce8d18c2e6779b128508f9b6a9396b410319c0b5097350b",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0028",
+        "ordinal": 28,
+        "deck_sha256": "c6d01104d74f8f1021345768ac8ee34d42e7b53e084e290a11d944b44f9ce318",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "4131c68c1cefca4eb6031536a816c262669dda7f73aae17693a96dde505e9f1d",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0029",
+        "ordinal": 29,
+        "deck_sha256": "f06b1409062b4b17e67dbe84bd29137ded715dbfa4f6d1e10c1a704777b28587",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "62b31806fb2c67916937c1cfb5480ffd020a868712781e40bd95d902c89f81fb",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0030",
+        "ordinal": 30,
+        "deck_sha256": "dd1a3b46aae1ecda375dd8551ec672908e0f45b4b53615e34d773ff065b9ba04",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "dd1a3b46aae1ecda375dd8551ec672908e0f45b4b53615e34d773ff065b9ba04",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0031",
+        "ordinal": 31,
+        "deck_sha256": "5d322ecf38fa2bd9042eae27bb50b2941f57900c01ab4860d6255078665cb1eb",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "5d322ecf38fa2bd9042eae27bb50b2941f57900c01ab4860d6255078665cb1eb",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_initial_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0032",
+        "ordinal": 32,
+        "deck_sha256": "197776873c6fc5299b492abf71205c5613d7356c489e6fe87f82b816c261507b",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "197776873c6fc5299b492abf71205c5613d7356c489e6fe87f82b816c261507b",
+        "declared_changes": []
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 0,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0033",
+        "ordinal": 33,
+        "deck_sha256": "154f591478fab2bec7d1d33307f195311510b835cd68bc9680a76dd8e87d3cfe",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "b29c3e437542fb63e332aa190bee735feb955cbb55e4215752e4c4dde8f4f23a",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 1,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0034",
+        "ordinal": 34,
+        "deck_sha256": "51853a914a0fa3749460c511d0ee49988dc08bed32949449c1e94cf14a444f1c",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "ec0125c58ecc52004ebe75ed177fa52e0660424a2769f0b9eeb533dbee61bc90",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      },
+      {
+        "event": 34,
+        "slew": 2,
+        "load": 2,
+        "kind": "calibration_final_control",
+        "level": 2,
+        "slew_s": 5.066666666666667e-10,
+        "load_f": 5.108966666666666e-13,
+        "name": "native/call-0035",
+        "ordinal": 35,
+        "deck_sha256": "ac581108acdafe331c78c1410b02edc22e6b9d4c635c029209c43e65a4c888dd",
+        "source_frozen_arm": "voltage-half",
+        "source_frozen_deck_sha256": "8c69f2d6a0f769edc924395a785353aeff0cca26c5f71ea9d1f759a251de7b83",
+        "declared_changes": [
+          "clock-redundant-source-knots"
+        ]
+      }
+    ]
+  }
+]

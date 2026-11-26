@@ -1,0 +1,24 @@
+* PowerScope fixture A - single RC node, transient droop
+* FROZEN 2026-08-20. Do not edit: this file is gate evidence.
+*
+* The minimal case: one supply, one series resistance, one node capacitance,
+* one pulsed load. A closed-form answer exists. If PowerScope fails this,
+* nothing downstream is worth debugging.
+
+Vdd vdd 0 DC 1.8
+Rs  vdd n1 0.5
+Cn  n1  0  500p
+Il n1 0 DC 0.1
+
+* Converged reference: tightest tolerances, trapezoidal integration.
+* The reference is NOT configured to imitate backward Euler --
+* PowerScope must match the true solution, not a matching error.
+.options method=trap reltol=1e-7 abstol=1e-14 vntol=1e-11 trtol=1
+.op
+.control
+set numdgt=12
+op
+print v(n1)
+print v(vdd)
+.endc
+.end

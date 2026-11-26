@@ -1,0 +1,78 @@
+{
+  "attempt-issue-status.json": {
+    "sha256": "9d2f002dd20008229e98f7e5d811bc7b7a28400b461feca5e3f4640ea058b65a",
+    "byte_len": 762
+  },
+  "authorization.json": {
+    "sha256": "a529628f05f17d13047008aec7bab83988148600ac27a8be9f1f2d0780ed1ee9",
+    "byte_len": 413
+  },
+  "build-identity.json": {
+    "sha256": "e2c408a6f079b1f998fb9c830773897b81cac2b10d26344382744de3f93ef626",
+    "byte_len": 765
+  },
+  "comments.json": {
+    "sha256": "4d82cd5b72373b4d56937ed38ccb733724ab90964f55caa4ce2c57b15cd01682",
+    "byte_len": 6279
+  },
+  "deck.cir": {
+    "sha256": "ca0199a2cfe6cd6994905b44d4e29ca2b778ea801a1e06ba875142a8237c40cc",
+    "byte_len": 2250
+  },
+  "implementation-review.json": {
+    "sha256": "a52615e97c9cb86a7e33671fb756e90c0691cfbdc79e0ba7da25a5e5df673ac4",
+    "byte_len": 939
+  },
+  "independent-review.md": {
+    "sha256": "4c1486adbbab33c60d20d84fdfa561f4ba6fa323090c51037f9373fb5735fa73",
+    "byte_len": 3731
+  },
+  "invocations/readiness/event-00-calibration-slew-1-load-1/level-0.stderr.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "byte_len": 0
+  },
+  "invocations/readiness/event-00-calibration-slew-1-load-1/level-0.stdout.txt": {
+    "sha256": "03f150cc31a5c680ddcfca15d6ffb3618a1c6d129a469bea3dc732c35ad0771d",
+    "byte_len": 3200
+  },
+  "issue-fetch-metadata.json": {
+    "sha256": "efaa75717d6857e688d2d9894b4cc0848ec912aa3ffa477fe2d6ce5392bbf11e",
+    "byte_len": 635
+  },
+  "issue.json": {
+    "sha256": "db0bf1434923300e6ab1657ee8ed9799605a168cbdce8d08e88b34cd2a70f5f0",
+    "byte_len": 4128
+  },
+  "result.md": {
+    "sha256": "780a8b1cce4ab1309a1f838ec586ecefbf0011fbfc17c0cce91c2ef3c5689739",
+    "byte_len": 2921
+  },
+  "retained-staged-source-index.json": {
+    "sha256": "8469345d456bd7a911fc6368c704994cd13354c492b29a8c6e415e9925896226",
+    "byte_len": 2211
+  },
+  "runner-completion.json": {
+    "sha256": "7fc9c749c2782d698f0ea1719bfe8a6c87752bd1b46951ea0f8007e315da66bc",
+    "byte_len": 385
+  },
+  "runner-start.json": {
+    "sha256": "0a46a141bc1d2ec99e2f7bc3e3a52e8af6f1417ac3927a8cd610c32d93792ab2",
+    "byte_len": 263
+  },
+  "runner-stderr.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "byte_len": 0
+  },
+  "runner-stdout.txt": {
+    "sha256": "5a1720f65d630d93acfe5ccf682a595a52045f8e56ce0b0415e79575c18c306e",
+    "byte_len": 32
+  },
+  "summary.json": {
+    "sha256": "dc6f1d9c776c9943ddf865e68fa0504b0f15fd10dcad95ec544a1083c61e03df",
+    "byte_len": 213115
+  },
+  "trace.raw.txt": {
+    "sha256": "98c308ef53ba410778f9faca6de3794a93c24f4e0206dd7797b208e8054b0eed",
+    "byte_len": 1933419
+  }
+}

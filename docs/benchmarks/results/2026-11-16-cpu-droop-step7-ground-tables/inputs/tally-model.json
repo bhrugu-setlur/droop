@@ -1,0 +1,970 @@
+{
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", false]], false]": {
+  "count": 459746,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.041659,
+   0.077592
+  ],
+  "load_pf": [
+   0.001926647,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]": {
+  "count": 459680,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.033884,
+   0.056063
+  ],
+  "load_pf": [
+   0.001926647,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]": {
+  "count": 190,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.04948,
+   0.693577
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]": {
+  "count": 2189,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.033884,
+   0.044949
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0738199
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", false]], false]": {
+  "count": 2184,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.041659,
+   0.059237
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0738199
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]": {
+  "count": 44,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.056496,
+   0.305723
+  ],
+  "load_pf": [
+   0.0026284959999999997,
+   0.0738199
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], false]": {
+  "count": 141,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.112154,
+   0.823162
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], false]": {
+  "count": 190,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.033884,
+   0.046743
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", true]], false]": {
+  "count": 190,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.041659,
+   0.063366
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {
+   "Q": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]": {
+  "count": 471,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.06119,
+   0.390904
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]": {
+  "count": 5152,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.033884,
+   0.046743
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", false]], true]": {
+  "count": 5122,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.041659,
+   0.063366
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]": {
+  "count": 133,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.025397,
+   0.431621
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]": {
+  "count": 13791,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.033884,
+   0.04516
+  ],
+  "load_pf": [
+   0.0019454309999999999,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", false]], true]": {
+  "count": 13760,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.041659,
+   0.060105
+  ],
+  "load_pf": [
+   0.0019454309999999999,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], false]": {
+  "count": 753,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.11208,
+   0.823162
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]": {
+  "count": 704,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.037901,
+   0.046743
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", true]], false]": {
+  "count": 704,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.048076,
+   0.063366
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]": {
+  "count": 833,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.06109,
+   0.390906
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]": {
+  "count": 52,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.062098,
+   0.511899
+  ],
+  "load_pf": [
+   0.002605722,
+   0.0596104
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], false]": {
+  "count": 49,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.039359,
+   0.511899
+  ],
+  "load_pf": [
+   0.003025043,
+   0.0403786
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", true], [\"DE\", false]], true]": {
+  "count": 360,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.112137,
+   0.823152
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0642323
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]": {
+  "count": 349,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.037901,
+   0.046743
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0642323
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", true], [\"DE\", true]], true]": {
+  "count": 349,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.048076,
+   0.063366
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0642323
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"fall\", [[\"CLK\", true], [\"D\", true], [\"DE\", true]], true]": {
+  "count": 87,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.038923,
+   0.231639
+  ],
+  "load_pf": [
+   0.00255528,
+   0.0596104
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]": {
+  "count": 129,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.037901,
+   0.046743
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"CLK\", \"rise\", [[\"CLK\", false], [\"D\", false], [\"DE\", true]], true]": {
+  "count": 129,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.048076,
+   0.063366
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {
+   "Q": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", false]], true]": {
+  "count": 118,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.116034,
+   0.823162
+  ],
+  "load_pf": [
+   0.0024826831,
+   0.0784421
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"DE\", \"fall\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]": {
+  "count": 68,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.246181,
+   0.383435
+  ],
+  "load_pf": [
+   0.00255528,
+   0.0596104
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__edfxtp_1\", \"D\", \"rise\", [[\"CLK\", true], [\"D\", false], [\"DE\", true]], true]": {
+  "count": 8,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.100578,
+   0.397261
+  ],
+  "load_pf": [
+   0.00392598,
+   0.0521967
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__inv_1\", \"A\", \"rise\", [[\"A\", false]], null]": {
+  "count": 180,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.043466,
+   0.976557
+  ],
+  "load_pf": [
+   0.002095773,
+   0.08239350000000001
+  ],
+  "outputs": {
+   "Y": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__inv_1\", \"A\", \"fall\", [[\"A\", true]], null]": {
+  "count": 168,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.03209,
+   0.593651
+  ],
+  "load_pf": [
+   0.0024872970000000003,
+   0.08239350000000001
+  ],
+  "outputs": {
+   "Y": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 514,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.051686,
+   0.931912
+  ],
+  "load_pf": [
+   0.0021730070000000002,
+   0.10147439999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 30,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.037702,
+   0.569087
+  ],
+  "load_pf": [
+   0.0023236789999999995,
+   0.024039500000000002
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 32,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.089647,
+   0.679966
+  ],
+  "load_pf": [
+   0.0023236789999999995,
+   0.024039500000000002
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 108,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.051686,
+   0.932024
+  ],
+  "load_pf": [
+   0.002170247,
+   0.024039500000000002
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 157,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.042465,
+   0.801229
+  ],
+  "load_pf": [
+   0.002170247,
+   0.013982600000000001
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 147,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.075364,
+   0.921238
+  ],
+  "load_pf": [
+   0.002170247,
+   0.0459947
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 89,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.065307,
+   0.587466
+  ],
+  "load_pf": [
+   0.0023236789999999995,
+   0.0459947
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 37,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.044618,
+   0.435794
+  ],
+  "load_pf": [
+   0.002335209,
+   0.0155792
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 64,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.11109,
+   0.845476
+  ],
+  "load_pf": [
+   0.002335209,
+   0.014514200000000001
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 64,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.051686,
+   0.587466
+  ],
+  "load_pf": [
+   0.0021730070000000002,
+   0.10147439999999999
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 1583,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.026025,
+   0.466694
+  ],
+  "load_pf": [
+   0.0021730070000000002,
+   0.10147439999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"S\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 565,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.075364,
+   0.921297
+  ],
+  "load_pf": [
+   0.0021730070000000002,
+   0.10147439999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"rise\", [[\"A\", false], [\"B\", false]], null]": {
+  "count": 1505,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.059312,
+   0.907899
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.10471539999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"rise\", [[\"A\", true], [\"B\", false]], null]": {
+  "count": 376,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.045365,
+   0.937373
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.10299849999999999
+  ],
+  "outputs": {
+   "Y": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"fall\", [[\"A\", true], [\"B\", true]], null]": {
+  "count": 494,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.034305,
+   0.676017
+  ],
+  "load_pf": [
+   0.0018539740000000002,
+   0.10299849999999999
+  ],
+  "outputs": {
+   "Y": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"rise\", [[\"A\", false], [\"B\", true]], null]": {
+  "count": 518,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.044247,
+   0.941403
+  ],
+  "load_pf": [
+   0.0018539740000000002,
+   0.10299849999999999
+  ],
+  "outputs": {
+   "Y": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"fall\", [[\"A\", true], [\"B\", true]], null]": {
+  "count": 372,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.034698,
+   0.483191
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.10299849999999999
+  ],
+  "outputs": {
+   "Y": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"fall\", [[\"A\", false], [\"B\", true]], null]": {
+  "count": 912,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.034698,
+   0.483204
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.104422
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"B\", \"rise\", [[\"A\", false], [\"B\", false]], null]": {
+  "count": 919,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.045753,
+   0.937373
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.104422
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__nand2_1\", \"A\", \"fall\", [[\"A\", true], [\"B\", false]], null]": {
+  "count": 1476,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.025879,
+   0.404147
+  ],
+  "load_pf": [
+   0.0018288260000000002,
+   0.10471539999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 44,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.042121,
+   0.872693
+  ],
+  "load_pf": [
+   0.002640575,
+   0.10147439999999999
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 211,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.056351,
+   1.003686
+  ],
+  "load_pf": [
+   0.0021730070000000002,
+   0.005725
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 13,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.049154,
+   0.305748
+  ],
+  "load_pf": [
+   0.002640575,
+   0.00626627
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 1838,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.026407,
+   0.466386
+  ],
+  "load_pf": [
+   0.002148545,
+   0.007158539999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 1817,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.073107,
+   1.012789
+  ],
+  "load_pf": [
+   0.00219475,
+   0.0058511
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 1998,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.064471,
+   1.008789
+  ],
+  "load_pf": [
+   0.002148545,
+   0.007158539999999999
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 232,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.089589,
+   0.443525
+  ],
+  "load_pf": [
+   0.002170247,
+   0.013982600000000001
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", true], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 76,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.030722,
+   0.403012
+  ],
+  "load_pf": [
+   0.002472247,
+   0.0058511
+  ],
+  "outputs": {},
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"rise\", [[\"A0\", false], [\"A1\", true], [\"S\", false]], null]": {
+  "count": 33,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.045649,
+   0.571616
+  ],
+  "load_pf": [
+   0.002640575,
+   0.0155792
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"rise\", [[\"A0\", true], [\"A1\", false], [\"S\", true]], null]": {
+  "count": 11,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.045047,
+   0.790148
+  ],
+  "load_pf": [
+   0.002720165,
+   0.00495108
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A0\", \"fall\", [[\"A0\", true], [\"A1\", false], [\"S\", false]], null]": {
+  "count": 14,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.063383,
+   0.240322
+  ],
+  "load_pf": [
+   0.002720165,
+   0.024039500000000002
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__mux2_2\", \"A1\", \"fall\", [[\"A0\", false], [\"A1\", true], [\"S\", true]], null]": {
+  "count": 18,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.099808,
+   0.460237
+  ],
+  "load_pf": [
+   0.002718008,
+   0.10147439999999999
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"rise\", [[\"A\", false]], null]": {
+  "count": 124764,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.024757,
+   0.208907
+  ],
+  "load_pf": [
+   0.01865335,
+   0.191454
+  ],
+  "outputs": {
+   "X": "rise"
+  },
+  "variant": "accepted range"
+ },
+ "[\"sky130_fd_sc_hd__clkbuf_16\", \"A\", \"fall\", [[\"A\", true]], null]": {
+  "count": 124764,
+  "charge_c": 0.0,
+  "slew_ns": [
+   0.024459,
+   0.127925
+  ],
+  "load_pf": [
+   0.01865335,
+   0.191454
+  ],
+  "outputs": {
+   "X": "fall"
+  },
+  "variant": "accepted range"
+ }
+}

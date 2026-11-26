@@ -1,0 +1,38 @@
+diff --git a/tmp/discontinuity.rs.orig b/src/cell_current/discontinuity.rs
+index a2bc39e72..e43bd732a 100644
+--- a/tmp/discontinuity.rs.orig
++++ b/src/cell_current/discontinuity.rs
+@@ -708,6 +708,14 @@ fn compare_with_anchors(
+             .maximum_jump_amplitude_difference_a
+             .max(((ar - al) - (br - bl)).abs());
+     }
++    #[cfg(test)]
++    replay_diagnostics::record_jump(
++        &a,
++        &b,
++        report.maximum_jump_time_difference_s,
++        report.maximum_jump_limit_difference_a,
++        report.maximum_jump_amplitude_difference_a,
++    );
+     bounded(
+         report.maximum_jump_time_difference_s,
+         TIME_LIMIT_S,
+@@ -2714,6 +2722,18 @@ pub(crate) mod replay_diagnostics {
+         });
+     }
+ 
++    // Temporary diagnostic: record every jump comparison with its measured maxima.
++    pub(crate) fn record_jump(a: &[f64], b: &[f64], time_s: f64, limit_a: f64, amplitude_a: f64) {
++        FAILURES.with(|f| {
++            f.borrow_mut().push(serde_json::json!({
++                "jump_times_left_s": a, "jump_times_right_s": b,
++                "maximum_jump_time_difference_s": time_s,
++                "maximum_jump_limit_difference_a": limit_a,
++                "maximum_jump_amplitude_difference_a": amplitude_a,
++            }))
++        });
++    }
++
+     pub(crate) fn take() -> Vec<serde_json::Value> {
+         FAILURES.with(|f| std::mem::take(&mut *f.borrow_mut()))
+     }

@@ -1,0 +1,27 @@
+# PowerScope week-one synthetic gate report
+# fixture=A
+# measured_commit_sha=8b881caa3d355b3d488a1a8b0834b8f91ede51df
+# package_manager=homebrew
+# version=47
+# architecture=arm64
+# direct_solver=KLU
+# frozen_hash_gate_contract_sha256=f68bfd551e7a5aad8268f5162a011efe3e3f4b2dd6b0b27866432f7b38d79a7a
+# frozen_hash_fixture_a_sha256=6d4ca1eb85fd2002e9b0062379a64eb00800b258d01877effd24974e7e6a2e6a
+# frozen_hash_fixture_b_sha256=a62ffb6e47adb00b5dc86440793440d0463322e4bc5601920a19aaef02aab3c7
+# frozen_hash_fixture_c_analysis_sha256=558a02321abd4b97b5b4c81561ca41f4f33f0ccccf5880bd0a6aa96e0f3a12ae
+# frozen_hash_reference_sha256=f72c115a8a1ad8a5f2ed59ca83d4c3d12ed94abda99f3199b67ba654c4cdd88c
+# timestep_ps=1
+# window_ps=1500
+# completeness=COMPLETE
+# fresh_frozen_reproduction=PASS
+# fresh_frozen_mismatch_count=0
+# expected_node_count=1
+# expected_gated_count=1
+# node_count=1
+# gated_count=1
+# fixture A
+n1 ref_drop=3.817000e-2 got_drop=3.813390e-2 abs_err=3.610358e-5 pct=0.095% tol=7.634000e-4 ref_peak_ps=623.670 got_peak_ps=623.000 time_err_ps=0.670 gated PASS
+# gated=1 informational=0 overall=PASS
+# worst_gated_droop node=n1 abs_err=3.610358e-5
+# worst_gated_time node=n1 time_err_ps=0.670
+# verdict=PASS

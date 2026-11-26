@@ -1,0 +1,41 @@
+{
+ "format": "droop-cpu-droop-run-record-v1",
+ "droop_commit_of_tools": "the commit that adds this record (after review r1)",
+ "cpu_design_commit": "9a831a31c2d96659b773983a9dc58e2eea7a38af",
+ "inputs_sha256": {
+  "6_final.v": "861852dd317f00ce6f9ea6ea05ebc3f585d98bf7ef272ef9e4a593b1f0de9193",
+  "6_final.def": "8f0f09f18ce0190de066d46c0bbfd465db1f6a2efba17aaed2e5c055d7717da2",
+  "constraint.sdc": "5cd66eac070f3e4b1184074e5612757334b5e975d17785b07f24b48b8f8427b5",
+  "program.mem": "eae26c6e131571c9cf6700551184da5ffb3e8198df9b41720b74cbfd8c708054",
+  "sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "accepted_model": "34d48aab3d368452573ddc7c3e896345eff35f7c656a1be352108642c0d42764",
+  "openroad_image": "sha256:1671deadac534ca2caf402d2b50d2ac8451f2cd2ed210c691e3b004dcc91ce75"
+ },
+ "intermediate_sha256 (kept outside git, target/cpu-droop-20261110 in the cell-current-inputs checkout)": {
+  "extract/cpu.spef": "b33d4b46e14d9ce86a6c5984c9239a8c0c4a235aff13b0a90ee34cbf15386388",
+  "extract/vdd-grid.sp": "da60a39599da15586780ed0895e02aafa5b15f0c7fe942b214f9aa1ecdc57d53",
+  "extract/pins.tsv": "71e40cfab60cc72f60689491f387add9707831f12b58a010f7ac879ba734c1c9",
+  "extract/insts.tsv": "291a1f0aaa3513961ecd4a086a50fd185c01ea25c4c311e6e0b1325e51662844",
+  "step2/activity.vcd": "f3dfa7df690e168ef192bb1f47ccfe15cd65e2fbd5e2731c374950278fb8192e",
+  "events-v3.json": "5f138053e9067ec4e176e7eecdd1c7865bf70d5865902bb747eaab2c7b0d6a8c",
+  "charges-v2.json (same charges as events-v3, event by event)": "002c70026099250b79609b87958b69494b9d8536648f08d42f0388614ec1cf23",
+  "solve-v3-final/solve.json": "1f5173cfb8d74d306e1bed8681e08dbd41c1842e27fbefadad153d4f2bb0709f"
+ },
+ "solve": {
+  "step_ps": 1,
+  "window_ps": 10000,
+  "windows": 444,
+  "threads": 6,
+  "batches": [
+   "solve-v3-chunk-0 (148)",
+   "solve-v3-chunk-1 (148)",
+   "solve-v3-chunk-2 (148)"
+  ],
+  "map_and_sensitivity": [
+   "solve-v3-map-x1",
+   "solve-v3-map-x0.5",
+   "solve-v3-map-x2"
+  ],
+  "superseded": "events.json (v1, half-adder triangles) and events-v2.json (output triangles twice the output transition wide), with their solves; the first published version of this folder (commit 08bf91322) used v2"
+ }
+}

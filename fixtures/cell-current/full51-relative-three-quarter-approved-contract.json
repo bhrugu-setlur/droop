@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "scope_authorized": true,
+  "user_scope_approval_text": "ok i approve",
+  "authorization_context": "Approves the reviewed fixed45-call RELTOL7.5e-7 intermediate test, unchanged physical inputs/accuracy/resource limits and30-minute maximum; includes guarded implementation/checks/review, new clean build, actual independent launch admission, one-shot execution, replay/capture/evidence review and sealed archive without routine repeated start permission.",
+  "proposal_sha256": "083ea705c6c818e99cb39cf6b0ba4766d144b886eb358650637235acf41b51ad",
+  "proposal_archive_seal_sha256": "05f214ef95fe1cba3f33b6052b324159d7504eb638cc5dd6d5266dda38936afc",
+  "independent_proposal_review_sha256": "b907b002268b05899f085d021bd779ae97f2e3d73c9be94819c54c6071ec68b5",
+  "profile_sha256": "51a712c0c982d32309323e2da06c24d08faa65d85dc3533e1fa3c39e12a38c34",
+  "matrix_sha256": "f99c1e17acc3de616c05529cb4645ad4f74ccf6674e6b7fc51ed9b318692b1bd",
+  "baseline_terminal_sha256": "e6b88216472c5a3f23aa1372eb5a4583b790ce6c795951bb27534e89bdb33296",
+  "baseline_implementation_commit": "afa309b6756db5353ee29e5f3dd96667f93e6a0e",
+  "proposal": {
+    "format_version": 1,
+    "proposal_only": true,
+    "scope_authorized": false,
+    "native_execution_authorized": false,
+    "user_scope_approval_text": null,
+    "prior_approval_does_not_extend_to_new_profile_or_label": true,
+    "purpose": "Test whether an intermediate relative tolerance can finish the same five calibration conditions and improve their existing fixed comparisons. Completion or improvement is not predicted.",
+    "label": "full51-relative-three-quarter-20261014-r2-1",
+    "arm": "relative-three-quarter",
+    "ordered_coordinates": [
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        34,
+        1,
+        3
+      ],
+      [
+        34,
+        1,
+        6
+      ],
+      [
+        47,
+        6,
+        4
+      ],
+      [
+        71,
+        1,
+        1
+      ]
+    ],
+    "conditions": 5,
+    "fresh_native_calls": 45,
+    "roles_per_condition": 3,
+    "levels_per_role": 3,
+    "only_numeric_recipe_change_from_retained_baseline": {
+      "setting": "RELTOL",
+      "baseline": 1e-06,
+      "proposed": 7.5e-07,
+      "prior_failed_candidate": 5e-07
+    },
+    "profile_sha256": "51a712c0c982d32309323e2da06c24d08faa65d85dc3533e1fa3c39e12a38c34",
+    "matrix_sha256": "f99c1e17acc3de616c05529cb4645ad4f74ccf6674e6b7fc51ed9b318692b1bd",
+    "source_stopped_archive_seal_sha256": "562ca7074f0b98211ff0d82b2be535cbcc6a84bca3cfa0e62d52675ada203196",
+    "retained_baseline_archive_seal_sha256": "79e5ee0b25d31e549294920d77aaccf70f759d8f2941fff369619afdd50fefc0",
+    "retained_baseline_terminal_sha256": "e6b88216472c5a3f23aa1372eb5a4583b790ce6c795951bb27534e89bdb33296",
+    "baseline_reference_only": true,
+    "fresh_baseline_calls": 0,
+    "prior_data_used_as_new_invocations": false,
+    "analysis_sha256": "71acf053ed9ab4926ff1f7bc373a6a100ed5f81771e5bd9c299bb1240a392250",
+    "tool_sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+    "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+    "resources": {
+      "workers": 4,
+      "child_wall_timeout_s": 120,
+      "total_wall_timeout_s": 1800,
+      "attempt_byte_cap": 4294967296,
+      "raw_byte_cap": 33554432,
+      "maximum_samples": 1000000,
+      "per_stream_byte_cap": 1048576,
+      "terminal_byte_cap": 8388608,
+      "maximum_requests": 45
+    },
+    "disk": {
+      "estimated_total_storage_bytes": 12884901888,
+      "free_disk_floor_bytes": 42949672960,
+      "current_observed_free_bytes": 98001813504,
+      "fresh_prelaunch_check_required": true
+    },
+    "ac_and_open_lid_required": true,
+    "wall_clock_sleep_inclusive": true,
+    "numeric_failures_preserved_and_remaining_fixed_calls_continue": true,
+    "operational_failures_stop_and_preserve_closed_partial_evidence": true,
+    "retry_or_resume_allowed": false,
+    "aliases_or_previous_invocation_reuse_allowed": false,
+    "runtime_overrides_allowed": false,
+    "physical_inputs_and_step_limits_unchanged": true,
+    "validation_limits_unchanged": true,
+    "full_calibration_authorized": false,
+    "qualification_authorized": false,
+    "held_out_authorized": false,
+    "new_model_authorized": false,
+    "before_execution_required": [
+      "explicit user scope approval for this new profile and unused label",
+      "guarded canonical route implementation and meaningful checks/review",
+      "new clean identified measured build and verifier",
+      "compiled45 exact deck identity verification",
+      "actual unchanged retained baseline evidence verification",
+      "fresh source/tool/upstream/host/disk/unused prefix checks",
+      "actual independent launch admission over the concrete frozen protocol"
+    ],
+    "after_attempt_required": [
+      "strict replay or explicit unavailable comparison disposition",
+      "closed partial or complete evidence capture",
+      "independent evidence review",
+      "portable archive and seal preserving every original"
+    ],
+    "claim_limit": "Five calibration conditions only. No unique simulator cause, accuracy improvement, model, qualification, full-grid or held-out result is established by this saved-data diagnosis or proposal."
+  },
+  "historical_pending_authorization_fields_preserved": true,
+  "actual_independent_launch_admission_required": true,
+  "retries_authorized": false,
+  "model_update_authorized": false,
+  "held_out_authorized": false,
+  "full_calibration_authorized": false
+}

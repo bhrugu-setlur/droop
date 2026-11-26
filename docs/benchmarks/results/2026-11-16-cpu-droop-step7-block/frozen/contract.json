@@ -1,0 +1,76 @@
+{
+ "format": "droop-step6-contract-v1",
+ "design": "docs/development/cpu-droop-step7-design.md",
+ "tool_commit": "e18da2d22e7e68209eb1b27624fe5053a4103a2f",
+ "calibration_edge": "edge-0355-rise",
+ "edges": [
+  "edge-0230-fall",
+  "edge-0159-rise"
+ ],
+ "sha256": {
+  "block.json": "8bd0e008a6381db16cc3f098243bda5b442ba172f15c15bb3a3683c06990ae80",
+  "grid.sp": "50807de5904638b95d14fc860bc953d842dfa065916f601583986836999dbc2f",
+  "grid-cut.sp": "b38d7238226c036a15223a0d30d7c78311680a09fef64ed20187640b87a84322",
+  "nodes.json": "467b5f75cde87635fc0e33b36d1f45e750ee9fe232dc0b03f1749b6b232c6817",
+  "grid-vss.sp": "9c1aab2d961a0aa73a5ed58826bbd9ab800c1702cde907fa239a08a5f8ddfcf7",
+  "grid-vss-cut.sp": "36063f5f7bbdfc7df5b1dfc01cb8175006b299b06136afea67e456a03336cfae",
+  "nodes-vss.json": "5f15038a6d128efb31ac8cd3fa6da1ce77c0f8bc74b5c4c7a897a232f7187ccf",
+  "sources/hd/cells/buf/sky130_fd_sc_hd__buf_4.spice": "ea462df085563296d3ee44d60cc9bbb257892a0506c7cb86c13533d20c40d682",
+  "sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice": "80812164ffa70bdba0d1723455607dd4eb4db31df8d3230580dfc3aab2dde87c",
+  "sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_16.spice": "9b06a4257c1be90d1b1722511b7017bef75f6c70f35c876cf0857fb62968f9bb",
+  "sources/hd/cells/edfxtp/sky130_fd_sc_hd__edfxtp_1.spice": "e758b3843d313bd4e8c2584fe583f9fc679541d84f5b3e2110a377da1d384c5f",
+  "sources/hd/cells/mux4/sky130_fd_sc_hd__mux4_2.spice": "50e6740d3fec5a66844946f12be71a5c4b2f2c737cc050774f4da855e488092b",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+  "sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice": "05e258ab6724c8276cc058f6dba732e8024c5f0bb79ff3131ca219143491d631",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice": "69401f9b657f9ebb20d201d39e3fbf36b68628307d6fa982168fa51db3e77b03",
+  "sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.pm3.spice": "f575eef5caea7f9638fa7e1b0078aedcf6d8513f5499b5bb79399186557881f2",
+  "edge-0230-fall/L0/deck.cir": "e1c79e336e726f7b2a820b0be46361f02bb65179e08aa8a2476d1c58fc9571ea",
+  "edge-0230-fall/L1/deck.cir": "44c98656503d535f5a1baff8f89e6e68249409d73da9115936deba7b3f5b0e82",
+  "edge-0230-fall/droop.json": "7516060ab69728ff43824f7954857c488e69807a8395cb9982f63867da4d33cd",
+  "edge-0230-fall/droop-events.json": "548d7c9d450b830dec1ec33e6b624e15d908a362ef9300cf5ffc9207caf45f19",
+  "edge-0230-fall/expected-outputs.json": "31c7de2cf667e8ba9fac4d7c1189d4ab95398b6bf136d35b4565d2a40ad7d6a1",
+  "edge-0230-fall/droop-vss.json": "6f0fcfb7855a1bb8178b033454406efc71d4f7cad225ca1390e090e33115cf2b",
+  "edge-0230-fall/droop-events-vss.json": "cfeeebb1fdd0d10ddd2768a34ffe7a74f82d36b435f651927300db2378176a7c",
+  "edge-0159-rise/L0/deck.cir": "f1011d1dad41343128ca1b94cc332905790f9aaa37220b67d128e282f26173f0",
+  "edge-0159-rise/L1/deck.cir": "29267ba63caf11a17b18e34cfacf2deff9b93b077b2ed7bf27002b6669cfdda9",
+  "edge-0159-rise/droop.json": "bc9913740c46c2e0014a86e8e51faf69dfe1b2f56b375afd3fbf1f707a6465f4",
+  "edge-0159-rise/droop-events.json": "2eecfe4ca5cb917de08158c10b5fb6292202eec24d92673960c5121ad453076d",
+  "edge-0159-rise/expected-outputs.json": "3df42cd56660c639c8fa0555f565d2d9dcfc992783121ebf14750b83b8954e87",
+  "edge-0159-rise/droop-vss.json": "1ecd79ab08b89c89055e665382f0cfaf004f3380e1d0b01e1893a5768aab6140",
+  "edge-0159-rise/droop-events-vss.json": "d7b7187b65cc694d7b48745961745d060f01e0fe22fa377147f70ef43bb595a4"
+ },
+ "solver_binary_sha256": "19bd67f22877b09f6a719ac5ce0e7d4e037f762d69ab3c49f2969c62e75ee996",
+ "ngspice": {
+  "path_basename": "ngspice",
+  "sha256": "5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511",
+  "version": [
+   "** ngspice-47 : Circuit level simulation program"
+  ]
+ },
+ "levels": {
+  "0": {
+   "reltol": 1e-05,
+   "step_s": 5e-12
+  },
+  "1": {
+   "reltol": 1e-06,
+   "step_s": 2.5e-12
+  }
+ },
+ "limits": {
+  "block_dip_share": 0.1,
+  "node_dip_share": 0.1,
+  "node_dip_floor_v": 0.0002,
+  "peak_time_s": 5e-11
+ },
+ "rules": [
+  "Each frozen edge runs once at levels 0 and 1 (no retries, no resume).",
+  "An edge is invalid if ngspice fails or its trace does not cover the whole deck (0 to 20 ns), a cell output is not at its expected level 1 ns before the edge or at the end of the window, or level 1 differs from level 0 by more than 0.1 of any limit.",
+  "With the ground grid, the limits apply separately to the VDD dip at every VPWR node, the VSS bounce at every VGND node and the squeeze (dip plus bounce at the same moment) of every cell, and so does the level-1 rule.",
+  "A valid edge passes when every ratio of Droop against ngspice level 0 is at most 1.0.",
+  "Outcome: PASS if every edge is valid and passes; FAIL if any valid edge fails; otherwise INVALID."
+ ],
+ "ground": true
+}

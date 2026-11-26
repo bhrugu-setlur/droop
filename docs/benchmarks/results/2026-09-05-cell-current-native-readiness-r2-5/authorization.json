@@ -1,0 +1,7 @@
+{
+  "user_statement": "Yes.",
+  "authorized_scope": "One fifth checked R2 readiness attempt, at most 756 serial calls, 30 seconds per child, configured 22680-second wall budget and 17179869184-byte aggregate storage cap; stop at first failure with no retry.",
+  "attempt_label": "readiness-20260905-r2-5",
+  "implementation_commit": "93ba3878f8f58c5990136543a3e652fa8ceceded",
+  "recorded_at_utc": "2026-09-05T14:54:38.507018+00:00"
+}

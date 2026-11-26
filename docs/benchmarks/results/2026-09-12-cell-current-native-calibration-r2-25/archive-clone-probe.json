@@ -1,0 +1,8 @@
+{
+  "same_filesystem": true,
+  "distinct_inodes": true,
+  "original_sha256": "a1119d4babe5751aea4fc898fca02258df4ca5723598c438723aab23a5627eb3",
+  "byte_len": 2023743,
+  "independent_write_preserved_original": true,
+  "probe_removed": true
+}

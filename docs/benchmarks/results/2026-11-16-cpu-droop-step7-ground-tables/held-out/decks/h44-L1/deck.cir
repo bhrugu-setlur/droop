@@ -1,0 +1,23 @@
+* droop cell_char: sky130_fd_sc_hd__clkbuf_1 A fall slew 5.151785e-11 s load 0.000000e+00 F level 1
+.option scale=1.0u
+.include "../../sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice"
+.include "../../sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__tt.corner.spice"
+.include "../../sources/pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+.include "../../sources/pr/cells/pfet_01v8_hvt/sky130_fd_pr__pfet_01v8_hvt__mismatch.corner.spice"
+.include "../../sources/hd/cells/clkbuf/sky130_fd_sc_hd__clkbuf_1.spice"
+.temp 25
+.option method=gear reltol=7.5e-7 abstol=1e-12 chgtol=4e-22 vntol=1e-6 trtol=1
+.option itl4=1000000
+V_VPWR VPWR 0 DC 1.8
+V_VPB VPB VPWR DC 0
+V_VGND VGND 0 DC 0
+V_VNB VNB VGND DC 0
+V_IN_A IN_A 0 PWL(0.00000000000000000e+00 1.80000000000000004e+00 1.89570684550341369e-08 1.80000000000000004e+00 1.90429315449658659e-08 0.00000000000000000e+00 2.99999999999999973e-08 0.00000000000000000e+00)
+XUUT IN_A VGND VNB VPB VPWR OUT_X sky130_fd_sc_hd__clkbuf_1
+.tran 1.250000e-13 3.000000e-08 0 1.250000e-13
+.control
+set filetype=binary
+run
+write trace.raw time i(v_vpwr) i(v_vgnd) v(out_x) v(in_a)
+.endc
+.end

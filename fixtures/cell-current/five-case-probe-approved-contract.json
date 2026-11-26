@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "status": "proposed-not-approved-not-simulated",
+  "scope": "single-fixed-five-case-calibration-only-probe",
+  "failed_qualification_index_sha256": "1c81b8095889d92e2f3ebb39084470d318b5dbd7f716158c456574f6b9f5321b",
+  "prior_passing_diagnostic_index_sha256": "80fabdbb49c65b3d00cd5473a8bc98ea3af3bf1dfa22af3f68e989417cb2ebe9",
+  "input_manifest_sha256": "f318ee263ce8940f2e7a114266068a347c0ae33156f2ed64fff08346117adadd",
+  "ordered_coordinates": [
+    [
+      28,
+      3,
+      0
+    ],
+    [
+      34,
+      1,
+      1
+    ],
+    [
+      34,
+      2,
+      1
+    ],
+    [
+      34,
+      2,
+      2
+    ],
+    [
+      35,
+      0,
+      3
+    ]
+  ],
+  "ordered_arms": [
+    "mux-charge-quarter-clock-125fs"
+  ],
+  "numerical_settings_origin_profile": {
+    "sha256": "041aa6f64e0feba7dc84d59ecc35d5b29e23b9a8e52c62d43ecb82846a2c659f",
+    "byte_len": 4152317
+  },
+  "proposed_native_profile": {
+    "sha256": "9c0c2b7b7ad4961c6a9e6a4de703b6f8731df796126731b9369b5c140179dde4",
+    "byte_len": 4152324
+  },
+  "namespace_only_profile_change": {
+    "from": "source_point_recovery_arm",
+    "to": "source_point_five_case_probe_arm"
+  },
+  "deck_matrix": {
+    "sha256": "5859656ad441d34cce10c6fcceab4e095f997d1f28158be8b8007f157126d665",
+    "byte_len": 12323
+  },
+  "source_equivalence": {
+    "sha256": "c267e1e07f995e694c2478153128663562b7117250fc99db378c3cedf25167ff",
+    "byte_len": 6439
+  },
+  "offline_preparation": {
+    "sha256": "741da8f15df209d87d23fdfb1ec3901db087e41055886e652b7d0ccd6dcc43e2",
+    "byte_len": 1293
+  },
+  "saved_diagnosis": {
+    "sha256": "55734ca7d9f483e76c5232453c48d34a9b6d580ef414e424ea8338f8e198a3c3",
+    "byte_len": 2317
+  },
+  "settings": {
+    "mux_charge_tolerance_c": 2e-22,
+    "mux_voltage_tolerances_v": [
+      1e-06,
+      5e-07,
+      2.5e-07
+    ],
+    "clock_voltage_tolerances_v": [
+      1.25e-07,
+      6.25e-08,
+      3.125e-08
+    ],
+    "clock_auxiliary_collinear_spacing_s": 1.25e-13,
+    "clock_charge_tolerance_c": 4e-20,
+    "transient_iteration_limit": 1000000
+  },
+  "conditions": 5,
+  "requests": 45,
+  "maximum_native_calls": 39,
+  "same_attempt_aliases_on_completion": 6,
+  "resources": {
+    "workers": 4,
+    "child_sleep_inclusive_timeout_s": 120,
+    "whole_runner_sleep_inclusive_timeout_s": 1800,
+    "raw_byte_cap": 33554432,
+    "maximum_samples": 1000000,
+    "stream_case_terminal_byte_cap": 1048576,
+    "attempt_byte_cap": 4294967296,
+    "required_free_bytes_strictly_greater_than": 35668361216
+  },
+  "retries": false,
+  "resume": false,
+  "subsets": false,
+  "adaptive_settings": false,
+  "runtime_overrides": false,
+  "prior_or_cross_attempt_reference_reuse": false,
+  "acceptance_gates_changed": false,
+  "physical_inputs_changed": false,
+  "current_representation_changed": false,
+  "comparison_algorithm_changed": false,
+  "native_status": "not_admitted_by_current_source; no approval record created",
+  "native_launch_prerequisites": [
+    "explicit approval for this exact five-case amendment",
+    "separate guarded five-case entry point preserving existing four-case and qualification routes",
+    "focused and full checks with independent implementation review",
+    "clean identified build and all 45 deck bytes reproduced",
+    "actual version-2 review and final independent measurement check",
+    "READY and fresh source/tool/provenance/unused label/disk/AC/open-lid checks",
+    "active supervision through scientific terminal and immediate saved-data/evidence follow-through"
+  ],
+  "selection": "All five conditions and all unchanged process, numerical and resource checks must pass in this single complete setting. Scientific failure remains BLOCKED.",
+  "qualification_or_full_calibration_authorized": false,
+  "held_out_authorized": false,
+  "estimate_native_minutes": [
+    3,
+    8
+  ],
+  "estimate_limit": "Based on prior same-setting four-case run of 141.534 seconds; new condition may fail or take longer. Thirty-minute whole-runner bound. Preparation/check/review time separate."
+}

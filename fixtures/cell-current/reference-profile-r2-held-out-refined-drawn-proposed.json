@@ -1,0 +1,69 @@
+{
+  "format": "powerscope-refined-grid-held-out-reference-policy-v1",
+  "status": "proposed_settings_not_native_approval",
+  "input_manifest_sha256": "8182cf6035436b57b32c8e47e3f64987047f605e268d12089dbd112c828ccb74",
+  "calibration_profile_sha256": "5e5a16e0ee915699f5e554d62feaea1afba2a4ef7a53c2e2791b90411240133f",
+  "base_profile_sha256": "e85edc86033eb71bc98be114052e83d6a482bd56f584488c3cf37d4633023d1e",
+  "candidate_sha256": "34d48aab3d368452573ddc7c3e896345eff35f7c656a1be352108642c0d42764",
+  "model_assembly_summary_sha256": "932c26dd0890ebaa1bfb738a3f99a1abc209adb0151d286e5d067b0ebef485b4",
+  "recipe": "uneven_grid_calibration_recipes_candidate54_defaults_without_coordinate_overrides",
+  "event_comparison": "revision_15_corner_step_ends_in_the_main_pass_and_every_retry_rung",
+  "roles": "held_out_event_and_matching_initial_final_controls_only",
+  "held_out_set": "refined_drawn",
+  "held_out_coordinates_sha256": "f6ea39d5c26e9487c1d7b0baaa312f7929589ae21ec4c547b4a97bc644e543e5",
+  "held_out_points_sha256": "bf85878ac98f6f4e9d752900bda2a28d2df53bd2682e20eb8c3a2bcf0dea0286",
+  "design": "docs/development/uneven-grid-refined-held-out-design.md, user decisions November 9, 2026",
+  "signal_floors": {
+    "noise_voltage_v": 1e-06,
+    "current_floor_a": 1e-05,
+    "charge_floor_c": 2e-17
+  },
+  "event_numerical_budgets": {
+    "maximum_current_difference_a": 1e-06,
+    "integrated_current_difference_c": 2e-18,
+    "total_energy_difference_j": 1.8e-18,
+    "resampling_current_difference_a": 1e-06
+  },
+  "control_numerical_budgets": {
+    "maximum_current_difference_a": 1e-10,
+    "integrated_current_difference_c": 2e-18,
+    "total_energy_difference_j": 1.8e-18,
+    "initial_endpoint_difference_a": 1e-10,
+    "final_endpoint_difference_a": 1e-10
+  },
+  "static_control_quiescence": {
+    "mean_absolute_excess_current_a": 1.25e-09,
+    "charge_c": 3e-17,
+    "rule": "each static control's activity charge over the 24 ns window must be strictly below this limit: the same mean current as the charge floor over the 16 ns window of the 7 x 7 policies; the event activity floor is unchanged"
+  },
+  "adjacent_activity_timing_bound_s": 2e-12,
+  "raw_byte_cap": 50331648,
+  "maximum_samples": 1000000,
+  "analysis_window_end_s": 1.6e-08,
+  "final_settling_window_s": [
+    1.5e-08,
+    1.6e-08
+  ],
+  "inherited": "windows, grids, control recipes, settling and default cell numerical settings from the exact refined-grid calibration profile",
+  "additional_precision_required": "acceptance-level adjacent curve and reconstruction precision, including endpoint and activity timing checks; no reference is validated by profile parsing",
+  "reference_precision": {
+    "ceilings": "one_tenth_of_each_comparison_allowance_for_the_finest_reference_never_below_the_fixed_ceilings",
+    "representation_residuals": "required_but_excluded_from_precision_terms",
+    "static_control_activity": "reported_not_gated_control_convergence_budgets_apply",
+    "approved": "user-approved October 21, 2026, unchanged here; the static-control quiescence limit above is the October 30, 2026 amendment; event comparison revision 15 as decided November 1, 2026"
+  },
+  "failed_reference_retries": {
+    "rerun_policy_sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+    "rungs": [
+      "a",
+      "b",
+      "c"
+    ],
+    "eligible": "a condition whose event calls did not all return, or whose reference failed the precision rule, with all six control calls returned",
+    "scope": "the condition's held-out event calls at all three levels; its main-pass control calls are reused",
+    "maximum_conditions": 16,
+    "selection": "rungs run in order after the main pass; a condition takes the first rung whose reference passes the precision rule; the model comparison never selects a rung"
+  },
+  "fill_adjacent_conditions": [],
+  "fill_adjacent_reporting": "no cell of this set has a filled or rerun-validated corner; every condition is in the main result"
+}

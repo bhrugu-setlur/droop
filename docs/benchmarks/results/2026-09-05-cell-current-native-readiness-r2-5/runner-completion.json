@@ -1,0 +1,9 @@
+{
+  "attempt_label": "readiness-20260905-r2-5",
+  "started_at_utc": "2026-09-05T14:54:38.528110+00:00",
+  "implementation_commit": "93ba3878f8f58c5990136543a3e652fa8ceceded",
+  "runner_sha256": "8ee59d1447b16eebe22e2bf5a963c1a7d59c98de5752af6d37c9e47a7af3e2f3",
+  "completed_at_utc": "2026-09-05T14:55:48.261796+00:00",
+  "elapsed_seconds": 69.73358670800008,
+  "runner_exit_code": 0
+}

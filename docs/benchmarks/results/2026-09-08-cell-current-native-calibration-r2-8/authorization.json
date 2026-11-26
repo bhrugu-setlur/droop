@@ -1,0 +1,27 @@
+{
+  "user_statement": "keep going till the simulator passes. if it gets blocked i approve any fix you want to implement",
+  "authorized_scope": "Continue calibration with the specifically authorized discontinuous-current comparison amendment, fixes, newly reviewed clean builds and fresh unique attempt labels until calibration completes. Preserve consumed evidence and all remaining scientific gates. No held-out acceptance, Task 10, Docker, provisioning or final-4.",
+  "recorded_at_utc": "2026-09-08T19:45:33.832621+00:00",
+  "attempt_label": "calibration-20260908-r2-8",
+  "implementation_commit": "3ea10107b0b8accd5f991f933ae1320a96187666",
+  "execution_scope": {
+    "phase": "calibration",
+    "conditions": 756,
+    "serial_child_calls": 6804,
+    "per_child_timeout_s": 30,
+    "total_attempt_timeout_s": 204120,
+    "aggregate_byte_cap": 154618822656,
+    "stop_at_first_failure": true
+  },
+  "profile_sha256": "14909a6b48ee79b5bd816d93d351d9c374f80457f7617390437214e16279b711",
+  "basis": "Current user instruction provides continuing authority for necessary calibration fixes and fresh attempts; no per-attempt reconfirmation is required. Launch remains conditional on actual approved independent review and successful checked admission.",
+  "comparison_amendment_authorization": {
+    "user_reply": "yes",
+    "question_answered": "Do you authorize the proposed revision to how current jumps are compared?",
+    "proposal": "docs/development/calibration-discontinuity-proposal.md",
+    "developed_contract": "docs/development/calibration-discontinuities.md"
+  },
+  "numerical_fix": "Restore original approved R2 RELTOL 1e-5 and ABSTOL 1e-12 at all three levels; retain charge/timestep refinement and every comparison/pass limit. New independent review and exact version-2 run binding precede execution.",
+  "classification_fix": "Revision2 distinguishes jump candidates from steep local smooth continuation; every current/timing/charge/error bound and native setting remains unchanged. Earlier profiles retain revision1. Independent affected-contract review and exact version2runbinding remain required.",
+  "settling_fix": "Move only shared final-state observation from +4\u20135ns to +7\u20138ns within existing native window; unchanged stability/error limits, native decks, representation and resource bounds. Standing fix authority; requires actual independent review and new exact run binding."
+}

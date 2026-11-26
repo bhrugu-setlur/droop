@@ -1,0 +1,1594 @@
+{
+  "format_version": 1,
+  "input_manifest_sha256": "3305537660fca7c84cbfbb3ad9e040891ebc27393614b5139f3e8f5b8d3579e4",
+  "event_grids": [
+    {
+      "event_id": 0,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 1,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 2,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 3,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 4,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 5,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 6,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 7,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 8,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 9,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 10,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 11,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 12,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 13,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 14,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 15,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 16,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 17,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 18,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 19,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 20,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 21,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 22,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 23,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 24,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 25,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 26,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 27,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 28,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 29,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 30,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 31,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 32,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 33,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 34,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 35,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 36,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 37,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 38,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 39,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 40,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 41,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 42,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 43,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 44,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 45,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 46,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 47,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 48,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 49,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 50,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 51,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 52,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 53,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 54,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 55,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 56,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 57,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 58,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 59,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 60,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 61,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 62,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 63,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 64,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 65,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 66,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 67,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 68,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 69,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 70,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 71,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 72,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 73,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 74,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 75,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 76,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 77,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 78,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 79,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 80,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 81,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 82,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    },
+    {
+      "event_id": 83,
+      "nominal_event_origin_s": 1e-08,
+      "analysis_window": {
+        "start_s": -8e-09,
+        "end_s": 8e-09
+      },
+      "preparation_settle_s": 1e-10,
+      "preparation_settling_window": {
+        "start_s": -7e-09,
+        "end_s": -6e-09
+      },
+      "time_grid_s": [
+        -8e-09,
+        0.0,
+        8e-09
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "level": 0,
+      "maximum_timestep_s": 1e-12,
+      "integration_method": "gear",
+      "relative_tolerance": 1e-05,
+      "absolute_tolerance_a": 1e-12,
+      "control_agreement_current_a": 1e-06,
+      "control_agreement_voltage_v": 0.001
+    },
+    {
+      "level": 1,
+      "maximum_timestep_s": 5e-13,
+      "integration_method": "gear",
+      "relative_tolerance": 1e-05,
+      "absolute_tolerance_a": 1e-12,
+      "control_agreement_current_a": 1e-06,
+      "control_agreement_voltage_v": 0.001
+    },
+    {
+      "level": 2,
+      "maximum_timestep_s": 2.5e-13,
+      "integration_method": "gear",
+      "relative_tolerance": 1e-05,
+      "absolute_tolerance_a": 1e-12,
+      "control_agreement_current_a": 1e-06,
+      "control_agreement_voltage_v": 0.001
+    }
+  ],
+  "initial_control_recipe": {
+    "state": "initial",
+    "settling_window": {
+      "start_s": -5e-09,
+      "end_s": -4e-09
+    },
+    "require_fixed_inputs": true
+  },
+  "final_control_recipe": {
+    "state": "final",
+    "settling_window": {
+      "start_s": 4e-09,
+      "end_s": 5e-09
+    },
+    "require_fixed_inputs": true
+  },
+  "settling_limits": {
+    "maximum_current_drift_a": 1e-06,
+    "maximum_current_spread_a": 1e-06,
+    "maximum_voltage_drift_v": 0.001,
+    "maximum_voltage_spread_v": 0.001,
+    "maximum_low_output_v": 0.2,
+    "minimum_high_output_v": 1.6
+  },
+  "trace_limits": {
+    "raw_byte_cap": 16777216,
+    "maximum_samples": 1000000
+  },
+  "signal_floors": {
+    "noise_voltage_v": 1e-06,
+    "current_floor_a": 0.001,
+    "charge_floor_c": 1e-12
+  },
+  "event_numerical_budgets": {
+    "maximum_current_difference_a": 1e-06,
+    "integrated_current_difference_c": 1e-15,
+    "total_energy_difference_j": 1e-15,
+    "resampling_current_difference_a": 1e-06
+  },
+  "control_numerical_budgets": {
+    "max_current_difference_a": 1e-06,
+    "integrated_current_difference_c": 1e-14,
+    "total_energy_difference_j": 1e-15,
+    "initial_endpoint_difference_a": 1e-06,
+    "final_endpoint_difference_a": 1e-06
+  },
+  "provisional": true
+}

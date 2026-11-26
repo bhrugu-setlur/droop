@@ -1,0 +1,101 @@
+{
+  "format": "powerscope-uneven-grid-model-assembly-v1",
+  "input_manifest_sha256": "4ab6dd85372e8321859511cda222461752743c54135714c696693f01b6635de8",
+  "base_policy_sha256": "0a69877f3210ff13a693337f1f7969a70e9931b7afc1211b30f28557268df33c",
+  "sources": [
+    {
+      "attempt_label": "uneven-calibration-20261025-r2-2",
+      "summary_sha256": "a4ca9acf23db7af067fa59b466f3a8b0dbde02e6c009d096cfe80a6d618d5e94",
+      "profile_sha256": "0a69877f3210ff13a693337f1f7969a70e9931b7afc1211b30f28557268df33c",
+      "rung": null
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-a",
+      "summary_sha256": "45a77638a007bc20c31030a74f2cd21604a44cca7452e936321b1d6258ab29e1",
+      "profile_sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+      "rung": "a"
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-b",
+      "summary_sha256": "1d85550ed1cf0952f8336ac8498081008f1f2f905487b7633b5db8fc4530a719",
+      "profile_sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+      "rung": "b"
+    },
+    {
+      "attempt_label": "uneven-rerun-20261028-r2-1-c",
+      "summary_sha256": "117a4bc21636f2f8006eb47d5df53df4ae9451c0b02ded7a1961ba348d9f0612",
+      "profile_sha256": "e9d2a80f9017c7bbafcfdbab7bfb590d9b7c9a3ef73ed6cffa7d36dae9e0949c",
+      "rung": "c"
+    },
+    {
+      "attempt_label": "uneven-corner-rerun-20261028-r2-1-d",
+      "summary_sha256": "431d5f86ce97c24ccf6115a0888b6bf17995fa591a43fee4e59336079314c9ca",
+      "profile_sha256": "3d732a30d985425dec2cea4c46907029e2637b568a8513a017889b46921dbb87",
+      "rung": "d"
+    }
+  ],
+  "selection": "each condition takes its row from the first source, in order, that validated it",
+  "fill_rule": "a condition no source validated is the format-5 blend of its two measured neighbours on one axis, weighted by the physical axis fraction: the adjacent loads at the same slew, or the adjacent slews at the same load when it is on the first or last load",
+  "fills": [
+    {
+      "condition": [
+        23,
+        2,
+        4
+      ],
+      "axis": "load",
+      "neighbours": [
+        [
+          23,
+          2,
+          3
+        ],
+        [
+          23,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "condition": [
+        34,
+        5,
+        9
+      ],
+      "axis": "load",
+      "neighbours": [
+        [
+          34,
+          5,
+          8
+        ],
+        [
+          34,
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "condition": [
+        34,
+        6,
+        14
+      ],
+      "axis": "slew",
+      "neighbours": [
+        [
+          34,
+          5,
+          14
+        ],
+        [
+          34,
+          7,
+          14
+        ]
+      ]
+    }
+  ]
+}

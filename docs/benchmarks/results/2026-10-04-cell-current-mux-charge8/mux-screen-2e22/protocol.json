@@ -1,0 +1,16 @@
+{
+  "diagnostic_only": true,
+  "authorization": "User requested implementation of both diagnosed fixes; standing bounded recovery authorization.",
+  "conditions": 83,
+  "calls": 747,
+  "workers": 2,
+  "per_call_timeout_s": 120,
+  "awake_seconds": 3600,
+  "directory_cap_bytes": 12884901888,
+  "minimum_free_bytes": 8589934592,
+  "no_heldout": true,
+  "pass_limits_unchanged": true,
+  "only_deck_change": "CHGTOL",
+  "charge_override_c": 2e-22,
+  "no_retries": true
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://downloads.sourceforge.net/project/ngspice/ng-spice-rework/47/ngspice-47.tar.gz",
+  "archive_sha256": "894e649651f1838a14095e5a5439e7d3aa63e87ede14d283173fda4fcdef675f",
+  "selected_source_files": [
+    "src/spicelib/analysis/dctran.c",
+    "src/spicelib/analysis/ckttrunc.c",
+    "src/spicelib/analysis/cktterr.c",
+    "src/spicelib/devices/vsrc/vsrcload.c",
+    "src/spicelib/analysis/cktsopt.c"
+  ],
+  "selected_source_sha256": {
+    "vsrcload.c": "8e458485888d75159e9c9aa99a3e372c2dfc14a02bf9be0effffb4cc246fb0c9",
+    "cktterr.c": "e8c55f9f07b12e501eaa5113d9470ccf8304b8b1196563b2f7d36a9d6527c132",
+    "dctran.c": "382d523b08a843469d81b14e3c08c0cd2b11509ee3470b9e3b3bce6f27157a74",
+    "cktsopt.c": "e1cd823c707d45e3c8f8033c7fde6a1ce591497a3982234af2cb7830f7f66fcb",
+    "ckttrunc.c": "1ae5c196a7e4b672da62be20624f6bbafc3fca713b0ab12aa69ac22d6a1b4757"
+  }
+}

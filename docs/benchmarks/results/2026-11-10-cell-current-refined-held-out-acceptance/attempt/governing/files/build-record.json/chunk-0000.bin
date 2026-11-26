@@ -1,0 +1,20 @@
+{
+  "format": "powerscope-acceptance-build-v1",
+  "implementation_commit": "8b669f4d4b66e7483bab6e40ea3b349c0dd91519",
+  "build_inputs_sha256": "2d41103a44fedd6554a3f3b723d170ea3152f8a6a34e1e1f109b2cb685de9021",
+  "executable_sha256": "fbce6bf11d358b39cc85ed552b773445bf5a21182eb66a1592d416cd56aee3f6",
+  "executable_byte_len": 15009712,
+  "git_executable_sha256": "b8763cf250e607a778bb4603cecb5b90338814d0a3dfcba0d57b1de242f610e9",
+  "compiler_version_sha256": "e794146d99fad54562fdcbd4a7c8b22b0240d2b0312ff6d879d67939b3131850",
+  "cargo_version_sha256": "1aedaa9cce116919d39b1eb303a58865771582bc24fc259aa8e26cb212e0f59e",
+  "build_log_sha256": "dca16ba05f321cc282d1ddf8802b20993c85bf2be129603c9c9d0c5f6cb1590a",
+  "build_command": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "--offline",
+    "--bin",
+    "cell_current"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "archive_raw_files_are_not_ignored": true,
+  "text_and_diff_attributes_unset": true,
+  "git_blob_preserves_mixed_newlines_and_trailing_whitespace": true,
+  "temporary_probe_removed": true
+}
